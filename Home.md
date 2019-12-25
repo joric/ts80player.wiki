@@ -17,3 +17,5 @@ DAC pins (DAC is not used in this code) are [hardcoded](http://embedded-lab.com/
 Really have no idea if they could be redefined to A6, need more testing.
 
 Got it playing. Figures the right pin is A8.
+
+Got the right pin, had to move to TIM3_CH1 and DMA_Channel6 to get A6.
