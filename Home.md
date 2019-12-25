@@ -2,9 +2,9 @@ Welcome to the ts80player wiki!
 
 ## Issues
 
-There's no high quality sound so far, the only sound I'm getting is by bitbanging L2 pin (A6).
-
 I can only use A6 pin for the TS80 soldering tip.
+
+There's no high quality sound so far, the only sound I'm getting is by bitbanging L2 pin (A6).
 
 I'm supposed to get complimentary outputs on CH1 and CH1N. Those pins are usually hardcoded.
 
