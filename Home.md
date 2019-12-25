@@ -10,4 +10,6 @@ CH1 and CH1N [ought to be](https://community.st.com/s/question/0D50X00009XkeAvSA
 
 See https://www.aimagin.com/learn/index.php?title=Advanced_Timer/PWM
 
+DAC pins (DAC is not used in this code) are [hardcoded](http://embedded-lab.com/blog/stm32-digital-analogue-converter-dac/) as well (PA4 and PA5 respectively).
+
 Really have no idea if they could be redefined to A6, need more testing.
