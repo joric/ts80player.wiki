@@ -29,4 +29,4 @@ TIM8|Output Ch 3|	C8
 TIM8|Output Ch 3N|	B1
 TIM8|Output Ch 4|	C9
 
-Really have no idea if they could be redefined, need more testing.
+Really have no idea if they could be redefined to A6, need more testing.
