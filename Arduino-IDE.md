@@ -15,6 +15,14 @@ See stm32duino installation instructions here:
 Display worked as 128x64 i2c with standard Adafruit_SSD1306 samples without any changes (you can also try it on Bluepill).
 You need to install Adafruit_GFX and Adafruit_SSD1306 libraries.
 
+IDE Settings:
+
+* Board: "Generic STM32F1 Series" 
+* Board part number: "BluePill F103C8"
+* Upload method: "Maple DFU Bootloader 2.0"
+
+Mind that original TS80 MCU is STM32F103T8U6.
+
 ## Building
 
 I edited Maple bootloader 2.0 configuration for start vectors. You can also try adding your own.
