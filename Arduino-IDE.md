@@ -64,7 +64,8 @@ void startDMA()
   DMA1_Channel1->CCR = DMA_CCR1_MEM2MEM | DMA_CCR1_PL | DMA_CCR1_MINC | DMA_CCR1_CIRC | DMA_CCR1_DIR | DMA_CCR1_EN;
 }
 
-#define PIN_PA0 6 // speaker pin, you can choose 0..7, don't forgett to adjust the pin initializaion in setup when you change this value
+#define PIN_PA0 6 // speaker pin, you can choose 0..7, don't forget
+// to adjust the pin initializaion in setup when you change this value
 #define PORTA_PINMASK (1<<PIN_PA0) 
 
 #define MAXVALUE 255
