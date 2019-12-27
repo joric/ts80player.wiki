@@ -31,18 +31,18 @@ Files are either in %LOCALAPPDATA%\Arduino15 or in %USERPROFILE%\Documents\Ardui
 
 ### Current stm32duino version
 
-boards.txt:
+**boards.txt**
 ```ini
 GenF1.menu.upload_method.dfu2Method.build.flash_offset=0x4000
 ```
 
 ### Old stm32duino version
-bootloader_20.ld:
+**bootloader_20.ld**
 ```ini
   rom (rx)  : ORIGIN = 0x08004000, LENGTH = 47K
 ```
 
-boards.txt:
+**boards.txt**
 
 ```ini
 mapleMini.menu.bootloader_version.bootloader20.build.vect=VECT_TAB_ADDR=0x8004000
@@ -50,8 +50,9 @@ mapleMini.menu.bootloader_version.bootloader20.build.vect=VECT_TAB_ADDR=0x800400
 
 ## Uploading
 
-Semi-automatic uploading with TS80 bootloader is also possible, just edit uploading script in the library folder (maple_upload.bat). You'd still need to hold Button A (PB1) on reset to open USB drive.
+Semi-automatic uploading with TS80 bootloader is also possible, just edit uploading script in the library folder. You'd still need to hold Button A (PB1) on reset to open USB drive.
 
+**maple_upload.bat**
 ```bat
 @echo off
 rem file path was %4 in the old version
@@ -63,7 +64,7 @@ copy %tmpBinFilePath% E:\
 
 You also need to change file type to .hex (ts80 bootloader doesn't accept .bin):
 
-platform txt:
+**platform txt**
 ```ini
 tools.maple_upload.upload.pattern="{path}/{cmd}" {serial.port.file} {upload.altID} {upload.usbID} "{build.path}/{build.project_name}.hex"
 ```
@@ -77,13 +78,13 @@ You can get audio playing examples here:
 
 It's possible to remap sound pin from B0 to A6 (TS80 tip pin):
 
-stm32f103.h:
+**stm32f103.h**
 ```cpp
 #define GPIOA_BASE                           (APB2PERIPH_BASE + 0x0800)
 #define GPIOA                                ((GPIO_TypeDef *) GPIOA_BASE )
 ```
 
-main.ino:
+**main.ino**
 ```cpp
 void startDMA()
 {
