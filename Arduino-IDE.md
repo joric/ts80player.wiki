@@ -16,9 +16,9 @@ Display worked as 128x64 i2c with standard Adafruit_SSD1306 samples without any 
 
 ## Building
 
-Files are either in %LOCALAPPDATA%\Arduino15 or in %USERPROFILE%\Documents\Arduino.
-
 I edited Maple bootloader 2.0 configuration. You can also try adding your own.
+
+Files are either in %LOCALAPPDATA%\Arduino15 or in %USERPROFILE%\Documents\Arduino.
 
 bootloader_20.ld:
 ```
