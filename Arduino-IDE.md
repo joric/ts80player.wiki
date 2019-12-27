@@ -18,9 +18,9 @@ Display worked as 128x64 i2c with standard Adafruit_SSD1306 samples without any 
 
 Semi-automatic uploading is also possible you can just set the bootloader to Maple, edit its start vectors and edit uploader file.
 
-Files are either in %LOCALAPPDATA%\Arduino15 or in %USERPROFILE%\documents.
+Files are either in %LOCALAPPDATA%\Arduino15 or in %USERPROFILE%\Documents\Arduino.
 
-maple_upload.bat
+maple_upload.bat:
 ```
 @echo off
 set driverLetter=%~dp0
