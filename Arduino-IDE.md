@@ -31,7 +31,7 @@ boards.txt:
 mapleMini.menu.bootloader_version.bootloader20.build.vect=VECT_TAB_ADDR=0x8004000
 ```
 
-Semi-automatic uploading is also possible you can just set the bootloader to Maple, edit its start vectors and edit uploader file.
+Semi-automatic uploading is also possible, just edit uploader file.
 
 maple_upload.bat:
 ```
