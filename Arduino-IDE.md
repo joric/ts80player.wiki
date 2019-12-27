@@ -4,6 +4,10 @@ Download Arduino IDE here:
 
 * https://www.arduino.cc/en/main/software
 
+See stm32duino installation instructions here:
+
+* https://github.com/stm32duino/Arduino_Core_STM32
+
 Bootloader need to be set to the stock TS80 bootloader with start vector 0x02004000.
 
 Display worked as 128x64 i2c with standard Adafruit_SSD1306 samples without any changes (you can also try it on Bluepill).
