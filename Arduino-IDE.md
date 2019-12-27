@@ -14,11 +14,11 @@ See stm32duino installation instructions here:
 
 Display worked as 128x64 i2c with standard Adafruit_SSD1306 samples without any changes (you can also try it on Bluepill).
 
-## Start vectors
+## Building
 
 Files are either in %LOCALAPPDATA%\Arduino15 or in %USERPROFILE%\Documents\Arduino.
 
-I used Maple bootloader 2.0 configuration. You can also try adding your own.
+I edited Maple bootloader 2.0 configuration. You can also try adding your own.
 
 bootloader_20.ld:
 ```
