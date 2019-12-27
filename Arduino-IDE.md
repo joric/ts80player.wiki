@@ -50,11 +50,11 @@ mapleMini.menu.bootloader_version.bootloader20.build.vect=VECT_TAB_ADDR=0x800400
 
 ## Uploading
 
-Semi-automatic uploading with TS80 bootloader is also possible, just edit uploading script. File name is %3 (%4 in the old version). You'd still need to hold Button A (PB1) on reset to open USB drive.
+Semi-automatic uploading with TS80 bootloader is also possible, just edit uploading script in the library folder (maple_upload.bat). You'd still need to hold Button A (PB1) on reset to open USB drive.
 
-maple_upload.bat:
 ```
 @echo off
+rem file path was %4 in the old version
 set tmpBinFilePath=%3
 set tmpBinFilePath=%tmpBinFilePath:/=\%
 echo COPY %tmpBinFilePath% E:\
