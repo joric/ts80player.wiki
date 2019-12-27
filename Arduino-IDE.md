@@ -48,6 +48,8 @@ boards.txt:
 mapleMini.menu.bootloader_version.bootloader20.build.vect=VECT_TAB_ADDR=0x8004000
 ```
 
+## Uploading
+
 Semi-automatic uploading is also possible, just edit uploading script. File name is %3 (%4 in the old version).
 
 maple_upload.bat:
