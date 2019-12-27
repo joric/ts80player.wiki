@@ -16,7 +16,7 @@ Display worked as 128x64 i2c with standard Adafruit_SSD1306 samples without any 
 
 ## Building
 
-I edited Maple bootloader 2.0 configuration. You can also try adding your own.
+I edited Maple bootloader 2.0 configuration for start vectors. You can also try adding your own.
 
 Files are either in %LOCALAPPDATA%\Arduino15 or in %USERPROFILE%\Documents\Arduino.
 
