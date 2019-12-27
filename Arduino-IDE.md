@@ -52,7 +52,7 @@ mapleMini.menu.bootloader_version.bootloader20.build.vect=VECT_TAB_ADDR=0x800400
 
 Semi-automatic uploading with TS80 bootloader is also possible, just edit uploading script in the library folder (maple_upload.bat). You'd still need to hold Button A (PB1) on reset to open USB drive.
 
-```
+```bat
 @echo off
 rem file path was %4 in the old version
 set tmpBinFilePath=%3
@@ -64,7 +64,7 @@ copy %tmpBinFilePath% E:\
 You also need to change file type to .hex (ts80 bootloader doesn't accept .bin):
 
 platform txt:
-```
+```ini
 tools.maple_upload.upload.pattern="{path}/{cmd}" {serial.port.file} {upload.altID} {upload.usbID} "{build.path}/{build.project_name}.hex"
 ```
 
