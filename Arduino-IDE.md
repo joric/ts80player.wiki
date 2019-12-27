@@ -142,7 +142,7 @@ It works on Bluepill and it worked on TS80 (with adafruit display even, 128x32 c
 This basic sketch is suposed to drive TS80 pin (PA6) but I'm getting no sound now, it hangs on start.
 
 ```c
-#define LEDPIN     PA6 // Blue Pill LED
+#define LEDPIN     PA6 //PC13 // Blue Pill LED
 
 void setup() {
   pinMode(LEDPIN, OUTPUT);
