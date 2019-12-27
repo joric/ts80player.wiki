@@ -129,7 +129,7 @@ void writeDac( uint32_t sollwert )
 }
 ```
 
-You can get pt3 music player here:
+You can get a working pt3 music player here:
 * https://github.com/ESPboy-edu/ESPboy_PT3Play
 
 The only good result I could get is with `_080_dmaSigmaDelta` sample, the "fast" and "buffered" dma versions had terrible garbled sound.
