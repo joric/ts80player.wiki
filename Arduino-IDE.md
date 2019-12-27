@@ -137,5 +137,24 @@ It heavily depends on hardware, try `DMABUFFERLENGTH 32` for the 44100 sample ra
 
 ## Status
 
-It works on Bluepill and it worked on TS80 (with adafruit display even, cropped to 96x16) but it stopped working on TS80 for no apparent reason (just hangs after upload). I'm still figuring out why. TS80 stock firmware and CubeMX-based builds work fine.
+It works on Bluepill and it worked on TS80 (with adafruit display even, cropped to 96x16) but it stopped working on TS80 just today (2019-12-28) for no apparent reason (hangs after upload, even with a blink sample). I'm still figuring out why. TS80 stock firmware and CubeMX-based builds work fine.
+
+This basic sketch is suposed to drive TS80 pin (PA6) but I'm getting no sound now.
+
+```
+#define LEDPIN     PA6 // Blue Pill LED
+
+void setup() 
+{
+  pinMode(LEDPIN, OUTPUT);
+}
+
+void loop() 
+{
+  static uint8_t flag;
+  digitalWrite(LEDPIN, flag ? HIGH : LOW);
+  flag ^= 1;
+  delay(50);
+}
+```
 
