@@ -14,11 +14,24 @@ See stm32duino installation instructions here:
 
 Display worked as 128x64 i2c with standard Adafruit_SSD1306 samples without any changes (you can also try it on Bluepill).
 
-## Uploading
-
-Semi-automatic uploading is also possible you can just set the bootloader to Maple, edit its start vectors and edit uploader file.
+## Start vectors
 
 Files are either in %LOCALAPPDATA%\Arduino15 or in %USERPROFILE%\Documents\Arduino.
+
+I used Maple bootloader 2.0 configuration. You can also try adding your own.
+
+bootloader_20.ld:
+```
+  rom (rx)  : ORIGIN = 0x08004000, LENGTH = 47K
+```
+
+boards.txt:
+
+```
+mapleMini.menu.bootloader_version.bootloader20.build.vect=VECT_TAB_ADDR=0x8004000
+```
+
+Semi-automatic uploading is also possible you can just set the bootloader to Maple, edit its start vectors and edit uploader file.
 
 maple_upload.bat:
 ```
@@ -33,19 +46,6 @@ echo COPY %tmpBinFilePath% E:\
 copy %tmpBinFilePath% E:\
 
 ```
-
-bootloader_20.ld:
-```
-  rom (rx)  : ORIGIN = 0x08004000, LENGTH = 47K
-```
-
-boards.txt:
-
-```
-mapleMini.menu.bootloader_version.bootloader20.build.vect=VECT_TAB_ADDR=0x8004000
-```
-
-You can also try adding your own bootloader configuration instead of maple.
 
 ## Audio
 
