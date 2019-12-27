@@ -137,5 +137,5 @@ It heavily depends on hardware, try `DMABUFFERLENGTH 32` for the 44100 sample ra
 
 ## Status
 
-It works on Bluepill and it worked on TS80 (with adafruit display even, cropped to 96x16) but it stopped working for no apparent reason (just hangs after upload). I'm still figuring out why.
+It works on Bluepill and it worked on TS80 (with adafruit display even, cropped to 96x16) but it stopped working on TS80 for no apparent reason (just hangs after upload). I'm still figuring out why. TS80 stock firmware and CubeMX-based builds work fine.
 
