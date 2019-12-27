@@ -37,15 +37,10 @@ Semi-automatic uploading is also possible, just edit uploading script.
 maple_upload.bat:
 ```
 @echo off
-set driverLetter=%~dp0
-set driverLetter=%driverLetter:~0,2%
-%driverLetter%
-cd %~dp0
 set tmpBinFilePath=%4
 set tmpBinFilePath=%tmpBinFilePath:/=\%
 echo COPY %tmpBinFilePath% E:\
 copy %tmpBinFilePath% E:\
-
 ```
 
 ## Audio
