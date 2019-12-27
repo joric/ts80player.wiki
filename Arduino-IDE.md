@@ -71,11 +71,11 @@ tools.maple_upload.upload.pattern="{path}/{cmd}" {serial.port.file} {upload.altI
 
 ## Firmware
 
-You can get sound samples here:
+You can get audio playing examples here:
 
 * https://github.com/ChrisMicro/BluePillSound
 
-You can easily remap sound pin from B0 to A6 (TS80 tip pin):
+It's possible to remap sound pin from B0 to A6 (TS80 tip pin):
 
 stm32f103.h:
 ```
