@@ -59,6 +59,14 @@ echo COPY %tmpBinFilePath% E:\
 copy %tmpBinFilePath% E:\
 ```
 
+You also need to change file type to .hex (ts80 bootloader doesn't accept .bin):
+
+platform txt:
+```
+tools.maple_upload.upload.pattern="{path}/{cmd}" {serial.port.file} {upload.altID} {upload.usbID} "{build.path}/{build.project_name}.hex"
+```
+
+
 ## Audio
 
 You can get sound samples here:
