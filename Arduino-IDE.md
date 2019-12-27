@@ -6,7 +6,7 @@ Download Arduino IDE here:
 
 Bootloader need to be set to the stock TS80 bootloader with start vector 0x02004000.
 
-Display worked as 128x64 i2c with standard samples without any changes (you can also try it on Bluepill).
+Display worked as 128x64 i2c with standard Adafruit_SSD1306 samples without any changes (you can also try it on Bluepill).
 
 Semi-automatic uploading is also possible you can just set the bootloader to Maple, edit its start vectors and edit uploader file:
 
