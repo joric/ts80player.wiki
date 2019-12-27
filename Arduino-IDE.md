@@ -32,19 +32,19 @@ Files are either in %LOCALAPPDATA%\Arduino15 or in %USERPROFILE%\Documents\Ardui
 ### Current stm32duino version
 
 boards.txt:
-```
+```ini
 GenF1.menu.upload_method.dfu2Method.build.flash_offset=0x4000
 ```
 
 ### Old stm32duino version
 bootloader_20.ld:
-```
+```ini
   rom (rx)  : ORIGIN = 0x08004000, LENGTH = 47K
 ```
 
 boards.txt:
 
-```
+```ini
 mapleMini.menu.bootloader_version.bootloader20.build.vect=VECT_TAB_ADDR=0x8004000
 ```
 
