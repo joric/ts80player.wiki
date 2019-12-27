@@ -13,7 +13,6 @@ See stm32duino installation instructions here:
 * https://github.com/stm32duino/Arduino_Core_STM32
 
 Display worked as 128x64 i2c with standard Adafruit_SSD1306 samples without any changes (you can also try it on Bluepill).
-
 You need to install Adafruit_GFX and Adafruit_SSD1306 libraries.
 
 ## Building
