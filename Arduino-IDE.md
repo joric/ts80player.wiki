@@ -1,6 +1,6 @@
 It's also possible to build TS80 firmware in Arduino IDE using STM32Duino and Adafruit_SSD1306 library.
 
-Use Bluepill with [TS80-Bootloader.hex](https://github.com/Ralim/ts100/blob/master/Development%20Resources/TS80-Bootloader.hex) for debug.
+Use Bluepill with [TS80-Bootloader.hex](https://github.com/Ralim/ts100/blob/master/Development%20Resources/TS80-Bootloader.hex) with start vector 0x02004000 for debug.
 
 Download Arduino IDE here:
 
@@ -9,8 +9,6 @@ Download Arduino IDE here:
 See stm32duino installation instructions here:
 
 * https://github.com/stm32duino/Arduino_Core_STM32
-
-Bootloader need to be set to the stock TS80 bootloader with start vector 0x02004000.
 
 Display worked as 128x64 i2c with standard Adafruit_SSD1306 samples without any changes (you can also try it on Bluepill).
 
