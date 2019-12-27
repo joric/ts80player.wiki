@@ -48,12 +48,12 @@ boards.txt:
 mapleMini.menu.bootloader_version.bootloader20.build.vect=VECT_TAB_ADDR=0x8004000
 ```
 
-Semi-automatic uploading is also possible, just edit uploading script.
+Semi-automatic uploading is also possible, just edit uploading script. File name is %3 (%4 in the old version).
 
 maple_upload.bat:
 ```
 @echo off
-set tmpBinFilePath=%4
+set tmpBinFilePath=%3
 set tmpBinFilePath=%tmpBinFilePath:/=\%
 echo COPY %tmpBinFilePath% E:\
 copy %tmpBinFilePath% E:\
