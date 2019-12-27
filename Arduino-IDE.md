@@ -69,7 +69,7 @@ tools.maple_upload.upload.pattern="{path}/{cmd}" {serial.port.file} {upload.altI
 ```
 
 
-## Software
+## Firmware
 
 You can get sound samples here:
 
