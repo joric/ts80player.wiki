@@ -18,9 +18,9 @@ Display worked as 128x64 i2c with standard Adafruit_SSD1306 samples without any 
 
 Semi-automatic uploading is also possible you can just set the bootloader to Maple, edit its start vectors and edit uploader file.
 
-<STM32> path is either in documents\Arduino or in Users\User\AppData\Local\Arduino15\packages, depending on your setup.
+Files are either in %LOCALAPPDATA%\Arduino15 (or, rarely in %USERPROFILE%\documents, depending on your setup).
 
-<STM32>\hardware\Arduino_STM32\tools\win\maple_upload.bat
+maple_upload.bat
 ```
 @echo off
 set driverLetter=%~dp0
@@ -34,12 +34,12 @@ copy %tmpBinFilePath% E:\
 
 ```
 
-<STM32>\hardware\Arduino_STM32\STM32F1\variants\generic_stm32f103c\ld\bootloader_20.ld:
+bootloader_20.ld:
 ```
   rom (rx)  : ORIGIN = 0x08004000, LENGTH = 47K
 ```
 
-<STM32>\hardware\Arduino_STM32\STM32F1\boards.txt:
+boards.txt:
 
 ```
 mapleMini.menu.bootloader_version.bootloader20.build.vect=VECT_TAB_ADDR=0x8004000
