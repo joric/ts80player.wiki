@@ -1,3 +1,5 @@
+## Installation
+
 It's also possible to build TS80 firmware in Arduino IDE using STM32Duino and Adafruit_SSD1306 library.
 
 Use Bluepill with [TS80-Bootloader.hex](https://github.com/Ralim/ts100/blob/master/Development%20Resources/TS80-Bootloader.hex) for debug (user firmware should start from 0x02004000).
@@ -11,6 +13,8 @@ See stm32duino installation instructions here:
 * https://github.com/stm32duino/Arduino_Core_STM32
 
 Display worked as 128x64 i2c with standard Adafruit_SSD1306 samples without any changes (you can also try it on Bluepill).
+
+## Uploading
 
 Semi-automatic uploading is also possible you can just set the bootloader to Maple, edit its start vectors and edit uploader file:
 
@@ -41,6 +45,7 @@ mapleMini.menu.bootloader_version.bootloader20.build.vect=VECT_TAB_ADDR=0x800400
 
 You can also try adding your own bootloader configuration instead of maple.
 
+## Audio
 
 You can get sound samples here:
 
