@@ -36,7 +36,7 @@ boards.txt:
 GenF1.menu.upload_method.dfu2Method.build.flash_offset=0x4000
 ```
 
-### Old version
+### Old stm32duino version
 bootloader_20.ld:
 ```
   rom (rx)  : ORIGIN = 0x08004000, LENGTH = 47K
