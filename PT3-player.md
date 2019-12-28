@@ -1,0 +1,17 @@
+There are a few approaches of how to play AY sound on MCU's. You could stream (compressed) PSG (AY registers, 14 bytes at a time) or you could play PT3 modules. Useful links:
+
+## PT3 players
+
+* [pt3_player.c](https://github.com/joric/ts80player/blob/8cc473ffd760ed2dd8a7c7844969693563ea50db/firmware/STM32Cube/Src/pt3_player.c) my implementation in plain C
+* https://github.com/ESPboy-edu/ESPboy_PT3Play - Shiru implementation in plain C
+* https://sourceforge.net/projects/zxssk C++ implementation (all ported from AY_Emul code)
+
+## PSG compressors
+
+### TBK PSG Packer
+
+You could also play compressed PSG. I couldn't find a good streaming compressor except this one:
+
+* http://psndcj.blogspot.com/2014/03/tbk-psg-packer.html TBK PSG Packer
+
+It uses some kind of LZ-based codec with backreferences to the COMPRESSED SEQUENCE so you don't need extra memory to unpack it (no ring buffers, nothing). Compression is pretty good, about 10% of the file on average. Unfortunately there is no decompressors available just yet (the existing one is Z80 asm, so you could port it to C as an excercize). Compressor is closed source and win32 only.
