@@ -3,7 +3,7 @@ Use Bluepill with [TS80-Bootloader.hex](https://github.com/Ralim/ts100/blob/mast
 Display worked as 128x64 i2c with standard Adafruit_SSD1306 samples without any changes (you can also try it on Bluepill).
 You need to install Adafruit_GFX and Adafruit_SSD1306 libraries.
 
-It works on Bluepill and it worked on TS80 (with adafruit display even, 128x32 cropped to 96x16) but it recently stopped working on TS80 for no apparent reason (hangs after upload, even with a blink sample). I'm still figuring out why. TS80 stock firmware and CubeMX-based builds work fine. Maybe memory location glitch. Hardware is fine.
+It works on Bluepill and it worked on TS80 (with adafruit display even, 128x32 cropped to 96x16) but it recently stopped working on TS80 for no apparent reason (hangs after upload, even with a blink sample). I'm still figuring out why. TS80 stock firmware and CubeMX-based builds work fine. Maybe memory location glitch. Hardware is fine (it works and solders).
 
 This basic sketch is suposed to drive TS80 pin (PA6) but I'm getting no sound now, it hangs on start.
 
