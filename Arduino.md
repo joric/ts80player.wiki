@@ -18,7 +18,7 @@ There are two possible STM32 solutions for Arduino IDE:
 
 I'm using the latter. Both of them needs a specific setup for TS80. Neither work yet.
 
-## stm32duino
+## Arduino_Core_STM32
 
 See stm32duino installation instructions here:
 
