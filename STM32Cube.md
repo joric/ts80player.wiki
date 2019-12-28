@@ -24,3 +24,9 @@ To build that you need [STM32CubeF1](https://github.com/STMicroelectronics/STM32
 ```
 FIRMWARE = /mnt/c/SDK/STM32CubeF1
 ```
+
+## References
+* https://github.com/OBauck/stm32_wav_player
+* https://github.com/afiskon/stm32-ssd1306
+* https://github.com/STMicroelectronics/STM32CubeF1
+
