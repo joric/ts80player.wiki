@@ -68,14 +68,14 @@ I edited Maple bootloader 2.0 configuration for start vectors. You can also try 
 
 Files are in %LOCALAPPDATA%\Arduino15 or in %USERPROFILE%\Documents\Arduino.
 
-### Current stm32duino version
+### STM32duino settings
 
 **boards.txt**
 ```ini
 GenF1.menu.upload_method.dfu2Method.build.flash_offset=0x4000
 ```
 
-### Old stm32duino version
+### Arduino_STM32 settings
 **bootloader_20.ld**
 ```ini
   rom (rx)  : ORIGIN = 0x08004000, LENGTH = 47K
