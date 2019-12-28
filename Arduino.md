@@ -1,5 +1,3 @@
-* https://github.com/joric/ts80player/tree/master/arduino
-
 ## Installation
 
 It's also possible to build TS80 firmware in Arduino IDE using STM32Duino and Adafruit_SSD1306 library.
