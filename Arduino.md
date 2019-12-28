@@ -24,6 +24,8 @@ See stm32duino installation instructions here:
 
 * https://github.com/stm32duino/Arduino_Core_STM32
 
+I am not using this one at the moment but you could try it.
+
 IDE Settings:
 
 * Board: "Generic STM32F1 Series" 
