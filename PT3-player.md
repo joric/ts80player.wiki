@@ -8,7 +8,7 @@ There are a few approaches of how to play AY (ZX Spectrum) music on small MCU's.
 
 Modules are usually converted to .h files with `xxd -i file.pt3` (standard UNIX tool).
 
-PT3 players often implement PSG players (they need to render PSG stream to 16-bit sterero data, aside from converting PT3 module to PSG stream) so you also get PSG player (AY emulator) as well.
+PT3 players often implement PSG players (they need to render PSG stream to 16-bit stereo data, aside from converting PT3 module to PSG stream) so you also get PSG player (AY emulator) as well.
 
 ## PSG compressors
 
