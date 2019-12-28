@@ -1,4 +1,4 @@
-There are a few approaches of how to play AY sound on small MCU's. You could stream (compressed) PSG (AY registers, usually 14 bytes at a time) or you could play PT3 modules.
+There are a few approaches of how to play AY music on small MCU's. You could stream (compressed) PSG (AY registers, usually 14 bytes at a time) or you could play PT3 modules.
 
 ## PT3 players
 
