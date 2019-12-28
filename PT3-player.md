@@ -3,7 +3,7 @@ There are a few approaches of how to play AY sound on MCU's. You could stream (c
 ## PT3 players
 
 * https://github.com/ESPboy-edu/ESPboy_PT3Play - Shiru implementation in plain C (good!)
-* https://sourceforge.net/projects/zxssk C++ implementation (all ported from AY_Emul code)
+* https://sourceforge.net/projects/zxssk C++ implementation (ported from AY_Emul code)
 * [pt3_player.c](https://github.com/joric/ts80player/blob/8cc473ffd760ed2dd8a7c7844969693563ea50db/firmware/STM32Cube/Src/pt3_player.c) my implementation in plain C (ported from zxssk)
 
 ## PSG compressors
