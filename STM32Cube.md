@@ -1,3 +1,5 @@
+I am not using any IDE with this one. You could use port configurator - STM32CubeMX to generate new project.
+
 ## Player
 
 The player code is based on the [stm32 wav player](https://github.com/OBauck/stm32_wav_player) by [Ole Bauck](https://github.com/OBauck).
