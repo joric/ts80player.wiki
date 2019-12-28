@@ -1,5 +1,3 @@
-* https://github.com/joric/ts80player/tree/master/firmware
-
 ## Player
 
 The player code is based on the [stm32 wav player](https://github.com/OBauck/stm32_wav_player) by [Ole Bauck](https://github.com/OBauck).
