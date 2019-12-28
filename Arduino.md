@@ -7,6 +7,25 @@ Use Bluepill with [TS80-Bootloader.hex](https://github.com/Ralim/ts100/blob/mast
 Display worked as 128x64 i2c with standard Adafruit_SSD1306 samples without any changes (you can also try it on Bluepill).
 You need to install Adafruit_GFX and Adafruit_SSD1306 libraries.
 
+It works on Bluepill and it worked on TS80 (with adafruit display even, 128x32 cropped to 96x16) but it stopped working on TS80 just today (2019-12-28) for no apparent reason (hangs after upload, even with a blink sample). I'm still figuring out why. TS80 stock firmware and CubeMX-based builds work fine.
+
+This basic sketch is suposed to drive TS80 pin (PA6) but I'm getting no sound now, it hangs on start.
+
+```c
+#define LEDPIN     PA6 //PC13 // Blue Pill LED
+
+void setup() {
+  pinMode(LEDPIN, OUTPUT);
+}
+
+void loop() {
+  static uint8_t flag;
+  digitalWrite(LEDPIN, flag ? HIGH : LOW);
+  flag ^= 1;
+  delay(50);
+}
+```
+
 Download Arduino IDE here:
 
 * https://www.arduino.cc/en/main/software
@@ -157,25 +176,4 @@ You can get a working pt3 music player here:
 The only good result I could get is with `_080_dmaSigmaDelta` sample, the "fast" and "buffered" dma versions had terrible garbled sound.
 It heavily depends on hardware, try `DMABUFFERLENGTH 32` for the 44100 sample rate when writing directly to dma as `writeDac(amp)'. Samples are 8-bit unsigned.
 
-
-## Status
-
-It works on Bluepill and it worked on TS80 (with adafruit display even, 128x32 cropped to 96x16) but it stopped working on TS80 just today (2019-12-28) for no apparent reason (hangs after upload, even with a blink sample). I'm still figuring out why. TS80 stock firmware and CubeMX-based builds work fine.
-
-This basic sketch is suposed to drive TS80 pin (PA6) but I'm getting no sound now, it hangs on start.
-
-```c
-#define LEDPIN     PA6 //PC13 // Blue Pill LED
-
-void setup() {
-  pinMode(LEDPIN, OUTPUT);
-}
-
-void loop() {
-  static uint8_t flag;
-  digitalWrite(LEDPIN, flag ? HIGH : LOW);
-  flag ^= 1;
-  delay(50);
-}
-```
 
