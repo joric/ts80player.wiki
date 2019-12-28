@@ -8,7 +8,7 @@ There are a few approaches of how to play AY sound on small MCU's. You could str
 
 Modules are usually converted to C includes with `xxd -i file.pt3` (standard UNIX tool).
 
-PT3 players usually include PSG players as well (their sole purpose is to render PT3 module to PSG stream) so you can rip PSG renderer from their code.
+PT3 players usually include PSG players as well (their sole purpose is to convert PT3 module to PSG stream) so you can rip PSG renderer from their code.
 
 ## PSG compressors
 
