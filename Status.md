@@ -1,7 +1,3 @@
-
-
-## Issues
-
 I can only use A6 pin for the TS80 soldering tip.
 
 There's no high quality sound so far, the only sound I'm getting is by bitbanging L2 pin (A6).
