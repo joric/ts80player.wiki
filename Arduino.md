@@ -105,6 +105,12 @@ You also need to change file type to .hex (ts80 bootloader doesn't accept .bin):
 
 **platform txt**
 ```ini
+compiler.elf2hex.flags=-O ihex
+...
+## Save Compiled Binary
+recipe.output.tmp_file={build.project_name}.hex
+recipe.output.save_file={build.project_name}.{build.variant}.hex
+...
 tools.maple_upload.upload.pattern="{path}/{cmd}" {serial.port.file} {upload.altID} {upload.usbID} "{build.path}/{build.project_name}.hex"
 ```
 
