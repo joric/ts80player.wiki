@@ -41,6 +41,7 @@ See installation instructions here:
 I'm using this version because it works with bare-metal examples:
 
 * http://grauonline.de/wordpress/?page_id=1004
+* https://github.com/ChrisMicro/BluePillSound
 
 ## Building
 
