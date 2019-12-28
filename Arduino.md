@@ -5,7 +5,7 @@ You need to install Adafruit_GFX and Adafruit_SSD1306 libraries.
 
 It works on Bluepill and it worked on TS80 (with adafruit display even, 128x32 cropped to 96x16) but now it hangs after upload, even with a led blinking code. I'm still figuring out why. TS80 stock firmware and STM32Cube-based builds work fine.
 
-This basic sketch is suposed to drive TS80 pin (PA6) but I'm getting no sound, it hangs on start.
+This basic sketch drives pin PA6 on Bluepill but I'm getting no sound on TS80, it hangs on start.
 
 ```c
 #define LEDPIN     PA6 //PC13 // Blue Pill LED
