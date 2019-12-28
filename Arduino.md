@@ -172,6 +172,6 @@ You can get a working pt3 music player here:
 * https://github.com/ESPboy-edu/ESPboy_PT3Play
 
 The only good result I could get is with `_080_dmaSigmaDelta` sample, the "fast" and "buffered" dma versions had terrible garbled sound.
-It heavily depends on hardware, try `DMABUFFERLENGTH 32` for the 44100 sample rate when writing directly to dma as `writeDac(amp)'. Samples are 8-bit unsigned.
+It heavily depends on hardware, try `DMABUFFERLENGTH 32` for the 44100 sample rate when writing directly to dma as `writeDac(amp)`. Samples are 8-bit unsigned.
 
 
