@@ -94,7 +94,7 @@ Semi-automatic uploading with TS80 bootloader is also possible, just edit upload
 **maple_upload.bat**
 ```bat
 @echo off
-rem file path was %4 in the old version
+rem file path is %3 in STMDuino, %4 in Arduino_STM32
 set tmpBinFilePath=%3
 set tmpBinFilePath=%tmpBinFilePath:/=\%
 echo COPY %tmpBinFilePath% E:\
