@@ -4,16 +4,25 @@ It's also possible to build TS80 firmware in Arduino IDE using STM32Duino and Ad
 
 Use Bluepill with [TS80-Bootloader.hex](https://github.com/Ralim/ts100/blob/master/Development%20Resources/TS80-Bootloader.hex) for debug (user firmware should start from 0x02004000).
 
+Display worked as 128x64 i2c with standard Adafruit_SSD1306 samples without any changes (you can also try it on Bluepill).
+You need to install Adafruit_GFX and Adafruit_SSD1306 libraries.
+
 Download Arduino IDE here:
 
 * https://www.arduino.cc/en/main/software
 
+There are two possible STM32 solutions for Arduino IDE:
+
+* [Semi-official stm32duino/Arduino_Core_STM32](https://github.com/stm32duino/Arduino_Core_STM32)
+* [Arduino_STM32](https://github.com/rogerclarkmelbourne/Arduino_STM32) by [Roger Clark](https://github.com/rogerclarkmelbourne)
+
+I'm using the latter. Both of them needs a specific setup for TS80. Neither work yet.
+
+## stm32duino
+
 See stm32duino installation instructions here:
 
 * https://github.com/stm32duino/Arduino_Core_STM32
-
-Display worked as 128x64 i2c with standard Adafruit_SSD1306 samples without any changes (you can also try it on Bluepill).
-You need to install Adafruit_GFX and Adafruit_SSD1306 libraries.
 
 IDE Settings:
 
@@ -23,11 +32,21 @@ IDE Settings:
 
 Mind that original TS80 MCU is STM32F103T8U6.
 
+## Arduino_STM32
+
+See installation instructions here:
+
+* https://github.com/rogerclarkmelbourne/Arduino_STM32
+
+I'm using this version because it works with bare-metal examples:
+
+* http://grauonline.de/wordpress/?page_id=1004
+
 ## Building
 
 I edited Maple bootloader 2.0 configuration for start vectors. You can also try adding your own.
 
-Files are either in %LOCALAPPDATA%\Arduino15 or in %USERPROFILE%\Documents\Arduino.
+Files are in %LOCALAPPDATA%\Arduino15 or in %USERPROFILE%\Documents\Arduino.
 
 ### Current stm32duino version
 
