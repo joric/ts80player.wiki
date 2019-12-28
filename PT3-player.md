@@ -1,4 +1,4 @@
-There are a few approaches of how to play AY sound on MCU's. You could stream (compressed) PSG (AY registers, 14 bytes at a time) or you could play PT3 modules. Useful links:
+There are a few approaches of how to play AY sound on MCU's. You could stream (compressed) PSG (AY registers, 14 bytes at a time) or you could play PT3 modules.
 
 ## PT3 players
 
