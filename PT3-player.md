@@ -16,4 +16,4 @@ You could also play compressed PSG. I couldn't find a good streaming compressor 
 
 * http://psndcj.blogspot.com/2014/03/tbk-psg-packer.html TBK PSG Packer
 
-It uses some kind of LZ-based codec with backreferences to the COMPRESSED SEQUENCE (not the decompressed one) so you don't need extra memory to unpack it (no ring buffers, nothing). Compression is pretty good, about 10% of the file on average. Unfortunately there is no decompressors available just yet (the existing one is Z80 asm, so you could port it to C as an excercize). Compressor is closed source and win32 only.
+It uses some kind of LZ-based codec with backreferences to the COMPRESSED SEQUENCE (not the decompressed one) so you don't need extra memory to unpack it (no ring buffers, nothing). Compression is pretty good, about 10% of the file on average. Unfortunately there is no decompressors available just yet (the existing one is Z80 asm, so you could port it to C as an excercise). Compressor is closed source and win32 only.
