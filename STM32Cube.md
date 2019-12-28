@@ -1,4 +1,4 @@
-I am not using any IDE with this one. You could use STM32CubeMX to generate project with port mapping.
+I am not using any IDE with this one. You could use STM32CubeMX to generate new project.
 
 ## Player
 
