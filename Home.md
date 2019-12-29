@@ -2,7 +2,7 @@ Welcome to the ts80player wiki!
 
 This is an attempt to make a sound player out of T80. Mind that we're dealing with STM32F103T8U6 (20K RAM, 64K FLASH) with no DAC on board.
 
-TL;DR: there's no DAC on TS80 so the quality would be shitty anyway (maybe a little better than bitbanging because we still have PWM). We only could do PWM and mono because TS80 tip only uses two wires (the third one is unused).
+TL;DR: there's no DAC on STM32F103T8U6 so the quality would be shitty anyway (maybe a little better than bitbanging because we still have PWM). We only could do PWM and mono because TS80 tip only uses two wires (the third one is unused).
 
 There are two versions:
 
