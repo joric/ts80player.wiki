@@ -7,7 +7,7 @@ TL;DR: there's no DAC on STM32F103T8U6 so the quality would be shitty anyway (ma
 There are two versions:
 
 * [[Arduino]] (doesn't work on TS80 just yet)
-* [[STM32Cube]] (works but sound isn't good)
+* [[STM32Cube]] (works but sound isn't good, could be better though)
 
 ## Videos
 
