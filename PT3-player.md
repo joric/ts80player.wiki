@@ -2,7 +2,7 @@ There are a few approaches of how to play AY (ZX Spectrum) music on small MCU's.
 
 ## PT3 players
 
-* https://github.com/ESPboy-edu/ESPboy_PT3Play - Shiru implementation in simple C++ (good!)
+* https://github.com/ESPboy-edu/ESPboy_PT3Play - Shiru implementation in C++ (good!)
 * https://sourceforge.net/projects/zxssk C++ implementation (ported from AY_Emul code)
 * [pt3_player.c](https://github.com/joric/ts80player/blob/8cc473ffd760ed2dd8a7c7844969693563ea50db/firmware/STM32Cube/Src/pt3_player.c) my implementation in plain C (ported from zxssk)
 
