@@ -1,5 +1,7 @@
 Welcome to the ts80player wiki!
 
+This is an attempt to make a sound player out of T80. Mind that we're dealing with STM32F103T8U6 (20K RAM, 64K FLASH) with no DAC on board.
+
 There are two versions:
 
 * [[STM32Cube]] (works but sound isn't good)
