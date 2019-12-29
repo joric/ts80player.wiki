@@ -4,7 +4,7 @@ TL;DR: there's no DAC on STM32F103T8U6 so the quality would be shitty anyway (ma
 
 There are two versions:
 
-* [[Arduino]] (works on Bluepill, doesn't work on TS80 yet, the sound is probably the best we could get)
+* [[Arduino]] (works on Bluepill, doesn't work on TS80 yet, probably the best we could get)
 * [[STM32Cube]] (works but sound isn't that great, still figuring out writing to DMA)
 
 ## Videos
