@@ -14,7 +14,7 @@ It only plays mono sound now, but mind that the TS80 tip only uses two outermost
 ## Issues
 
 * no double buffering, `HAL_TIM_PWM_PulseHalfFinishedCallback` is never called for some reason
-* speed is off (underclocked MCU?)
+* speed is off comparing with Bluepill (underclocked MCU on TS80?)
 
 ## Display
 
