@@ -17,3 +17,7 @@ There are two versions:
 
 [![](http://img.youtube.com/vi/s3PXaiClfmE/maxresdefault.jpg)](https://youtu.be/s3PXaiClfmE)
 
+### Bluepill with ts80player 0.02
+
+[![](http://img.youtube.com/vi/KgbBdJpSk00/maxresdefault.jpg)](https://youtu.be/KgbBdJpSk00)
+
