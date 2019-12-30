@@ -11,6 +11,10 @@ TS80 needs TIM3_CH1 and DMA_Channel6 to play audio on PA6.
 The player is capable of playing high quality audio (not just beeping), I am still figuring out the details.
 It only plays mono sound now, but mind that the TS80 tip only uses two outermost pins (with the K-type thermocouple in series).
 
+## Issues
+
+* no double buffering, `HAL_TIM_PWM_PulseHalfFinishedCallback` is never called for some reason
+* speed is off (underclocked MCU?)
 
 ## Display
 
