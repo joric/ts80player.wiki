@@ -23,6 +23,4 @@ There are two versions:
 
 ## Pictures
 
-![](https://repository-images.githubusercontent.com/226308559/94a01a80-266e-11ea-9309-d9b10c81d233)
-
 * TS80player picture gallery: https://imgur.com/a/xO4b91r
