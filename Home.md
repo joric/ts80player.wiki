@@ -7,8 +7,6 @@ There are two versions:
 * [[Arduino]] (works on Bluepill, doesn't work on TS80 just yet, probably bad startup code)
 * [[STM32Cube]] (works on T80 but sound isn't that great, still figuring out DMA issues)
 
-![](https://repository-images.githubusercontent.com/226308559/94a01a80-266e-11ea-9309-d9b10c81d233)
-
 ## Videos
 
 ### TS80 Soldering Iron + Audio Player (Merry Xmas!)
@@ -23,3 +21,8 @@ There are two versions:
 
 [![](http://img.youtube.com/vi/KgbBdJpSk00/maxresdefault.jpg)](https://youtu.be/KgbBdJpSk00)
 
+## Pictures
+
+![](https://repository-images.githubusercontent.com/226308559/94a01a80-266e-11ea-9309-d9b10c81d233)
+
+* TS80player picture gallery: https://imgur.com/a/xO4b91r
