@@ -12,7 +12,7 @@ Modules are usually converted to .h files with `xxd -i file.pt3` (standard UNIX 
 PT3 players often implement PSG players (they need to render PSG stream to 16-bit stereo, aside from converting PT3 module to PSG stream) so you also get PSG player (AY emulator) as well.
 
 ### Turbo Sound
-Turbo Sound (TS, Turbo-AY) utilizes two AY processors in parallel so you have more channels but you essentially multiply processing time by two. Players above support Turbo Sound and there are a lot of 6-channel PT3 files in the wild so there's no sense in feature cutting this option.
+Turbo Sound (TS, Turbo-AY) utilizes two AY processors in parallel so you have more channels but you essentially multiply processing time by two. Players above support Turbo Sound and there are a lot of 6-channel PT3 files in the wild so there's no sense in feature cutting this option (it doesn't cost anything when it's off).
 
 ## PSG compressors
 
