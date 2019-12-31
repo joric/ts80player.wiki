@@ -1,4 +1,4 @@
-There are a few approaches of how to play AY (ZX Spectrum) music on small MCU's. You could play prerendered AY registers stream (usually 14 bytes at a time) or you get it from PT3 modules.
+There are a few approaches of how to play AY (ZX Spectrum) music on small MCU's. You could play precalculated AY registers stream (usually 14 bytes at a time) or you get it from PT3 modules.
 
 ## PT3 players
 
