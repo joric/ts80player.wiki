@@ -1,3 +1,4 @@
+* 2019-12-31 turbosound fix, drafted third release (0.03)
 * 2019-12-29 ported shiru player to plain c, drafted a second release (0.02)
 * 2019-12-27 new PT3 player, arduino version (doesn't work on TS80 just yet)
 * 2019-12-26 New version with digital audio, [procedural sound video](https://www.youtube.com/watch?v=s3PXaiClfmE)
