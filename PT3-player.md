@@ -7,7 +7,7 @@ There are a few approaches of how to play AY (ZX Spectrum) music on small MCU's.
 * [pt3_play_zxssk.h](https://github.com/joric/ts80player/blob/b44668c44a93c8e06efe4a3b926bda1b8962f2df/firmware/STM32Cube/Src/pt3_play_zxssk.h) my version in plain C, ported from zxssk and libayemu
 * [pt3_play_shiru.h](https://github.com/joric/ts80player/blob/b44668c44a93c8e06efe4a3b926bda1b8962f2df/firmware/STM32Cube/Src/pt3_play_shiru.h) my version in plain C, ported from shiru (smaller!)
 
-Modules are usually converted to .h files with `xxd -i file.pt3` (standard UNIX tool, part of vim). Add const modifier for STM32 and const with PROGMEM on AVR or you get RAM overflow.
+Modules are usually converted to .h files with `xxd -i file.pt3` (standard UNIX tool, part of vim). Add const modifier for STM32 and const with PROGMEM for AVR or you get RAM overflow.
 
 PT3 players often implement PSG players (they need to render PSG stream to 16-bit stereo, aside from converting PT3 module to PSG stream) so you also get PSG player (AY emulator) as well.
 
