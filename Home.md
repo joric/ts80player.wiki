@@ -1,6 +1,6 @@
 Welcome to the ts80player wiki!
 
-TL;DR: there's no DAC on STM32F103T8U6 so the quality would be shitty anyway (maybe a little better than bitbanging because we still have PWM). We only could do PWM and mono because TS80 tip only uses two wires with type K thermocouple in series (the third one is unused). OLED display works as 128x32 cropped to 96x16 and doesn't need reset pin.
+TL;DR: there's no DAC on STM32F103T8U6 so the quality would be shitty anyway (maybe a little better than bitbanging because we still have PWM). We only could do PWM and mono because TS80 tip only uses two wires with type K thermocouple in series (the third one is unused). OLED display works as 128x32 SSD1306 (visible area cropped to 96x16) and doesn't need reset pin.
 
 There are two versions:
 
