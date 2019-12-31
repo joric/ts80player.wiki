@@ -9,7 +9,7 @@ There are a few approaches of how to play AY (ZX Spectrum) music on small MCU's.
 
 Modules are usually converted to .h files with `xxd -i file.pt3` (standard UNIX tool, part of vim).
 
-You need to use const modifier on STM32 and const with PROGMEM on AVR to use flash memory instead of RAM.
+You need to use const modifier on STM32 and const with PROGMEM on AVR to use FLASH memory instead of RAM or you get RAM overflow.
 
 PT3 players often implement PSG players (they need to render PSG stream to 16-bit stereo, aside from converting PT3 module to PSG stream) so you also get PSG player (AY emulator) as well.
 
