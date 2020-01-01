@@ -7,7 +7,7 @@ There are two versions in the repository:
 * [[Arduino]] - Sigma-Delta example, Bluepill only, doesn't work on TS80 (configuration mismatch)
 * [[STM32Cube]] - works on Bluepill and TS80, but doesn't sound too great (DMA setup issues)
 
-It's probably worth to investigate sound output not only on the heater pin (PWM_OUT, PA6), but on the thermocouple pin (TIP_TEMP, PA3) as well (as a low-power output), but according to the [TS100 schematic](https://i.imgur.com/V8zQcMp.png) it is input only (see pin PB0, there's a 750K resistor and an amplifier on the way).
+It's probably worth to investigate sound output not only on the heater pin (PWM_OUT, PA6), but on the thermocouple pin (TIP_TEMP, PA3) as well (as a low-power output), but according to the [TS100 schematic](https://i.imgur.com/V8zQcMp.png) this pin is input only (see pin PB0, there's a 750K resistor and an amplifier on the way).
 
 Display works as SSD1306 OLED (128x32 with 96x16 visible area) and doesn't need a reset pin.
 
