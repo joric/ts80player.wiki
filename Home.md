@@ -1,6 +1,6 @@
 Welcome to the ts80player wiki!
 
-TL;DR: there's no DAC on STM32F103T8U6 so the quality would be bad anyway. We only could do PWM (maybe with software Sigma-Delta) and mono because TS80 tip (PWM_OUT, pin PA6) only uses two wires with type K thermocouple in series (the third one is unused). It's probably worth to try playing on TIP_TEMP (PA3) as well (low-power mode for the headphones) but it might be directional.
+TL;DR: there's no DAC on STM32F103T8U6 so the quality would be bad anyway. We only could do PWM (maybe with software Sigma-Delta) and mono because TS80 tip (PWM_OUT, pin PA6) only uses two wires with type K thermocouple in series (the third one is unused). It's probably worth to try playing on TIP_TEMP (PA3) as well (low-power mode for the headphones).
 
 Display works as 128x32 SSD1306 OLED (with 96x16 visible area) and doesn't need a reset pin.
 
