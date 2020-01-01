@@ -7,7 +7,7 @@ There are two versions in the repository:
 * [[Arduino]] - Sigma-Delta example, works on Bluepill, doesn't work on TS80 (wrong startup code)
 * [[STM32Cube]] - works on T80 but sound isn't that great (still figuring out DMA issues)
 
-It's probably worth to investigate sound output on the thermocouple (TIP_TEMP, PA3) as well (low-power mode for the headphones) but according to [TS100 schematic](https://i.imgur.com/V8zQcMp.png) (pin PB0) it might be directional, there's a 750K resistor and an operational amplifier (connected backwards) on the way.
+It's probably worth to investigate sound output on the thermocouple (TIP_TEMP, PA3) as well (low-power mode for the headphones) but according to the [TS100 schematic](https://i.imgur.com/V8zQcMp.png) (pin PB0) it might be directional, there's a 750K resistor and an operational amplifier (connected backwards) on the way.
 
 Display works as 128x32 SSD1306 OLED (with 96x16 visible area) and doesn't need a reset pin.
 
