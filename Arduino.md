@@ -54,6 +54,12 @@ See installation instructions here:
 
 * https://github.com/rogerclarkmelbourne/Arduino_STM32
 
+IDE Settings:
+
+* Board: "Generic STM32F1 Series" 
+* Variant: "STM32F103C8 (20K RAM, 64K FLASH"
+* Upload method: "STM32duino bootloader"
+
 I'm using this version because it works with bare-metal examples:
 
 * http://grauonline.de/wordpress/?page_id=1004
