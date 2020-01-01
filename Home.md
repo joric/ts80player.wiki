@@ -2,14 +2,14 @@ Welcome to the ts80player wiki!
 
 TL;DR: there's no DAC on STM32F103T8U6 so the quality would be bad anyway. We only could do PWM (maybe with software Sigma-Delta) and mono because TS80 tip (PWM_OUT, pin PA6) only uses two wires with type K thermocouple in series (the third contact is unused).
 
-It's probably worth to investigate sound output on the thermocouple, TIP_TEMP (PA3) as well (low-power mode for the headphones) but according to [TS100 schematic](https://i.imgur.com/V8zQcMp.png) (pin PB0) it might be directional (looks like there's a 750K resistor and an operational amplifier on the way).
-
-Display works as 128x32 SSD1306 OLED (with 96x16 visible area) and doesn't need a reset pin.
-
 There are two versions:
 
 * [[Arduino]] (works on Bluepill, doesn't work on TS80 just yet, probably bad startup code)
 * [[STM32Cube]] (works on T80 but sound isn't that great, still figuring out DMA issues)
+
+It's probably worth to investigate sound output on the thermocouple, TIP_TEMP (PA3) as well (low-power mode for the headphones) but according to [TS100 schematic](https://i.imgur.com/V8zQcMp.png) (pin PB0) it might be directional (looks like there's a 750K resistor and an operational amplifier on the way).
+
+Display works as 128x32 SSD1306 OLED (with 96x16 visible area) and doesn't need a reset pin.
 
 ## Videos
 
