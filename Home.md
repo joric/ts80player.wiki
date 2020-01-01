@@ -5,7 +5,7 @@ TL;DR: there's no DAC on STM32F103T8U6 so the quality would be bad anyway. We on
 There are two versions in the repository:
 
 * [[Arduino]] - Sigma-Delta example, works on Bluepill, doesn't work on TS80 (wrong startup code)
-* [[STM32Cube]] - works on Bluepill and T80, but sound isn't that great (figuring out DMA issues)
+* [[STM32Cube]] - works on Bluepill and TS80, but sound isn't that great (figuring out DMA issues)
 
 It's probably worth to investigate sound output on the thermocouple (TIP_TEMP, PA3) as well (low-power mode for the headphones) but according to the [TS100 schematic](https://i.imgur.com/V8zQcMp.png) (see pin PB0) it might be directional, there's a 750K resistor and an operational amplifier (connected backwards) on the way.
 
