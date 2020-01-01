@@ -1,6 +1,6 @@
 Welcome to the ts80player wiki!
 
-TL;DR: there's no DAC on STM32F103T8U6 so the quality would be bad anyway. We only could do PWM (maybe with software Sigma-Delta) and mono because TS80 tip only uses two wires with type K thermocouple in series (the third contact is unused).
+TL;DR: there's no DAC on STM32F103T8U6 so the quality would be bad anyway. We only could do PWM (maybe with software Sigma-Delta) and mono because TS80 tip (PWM_OUT, pin PA6) only uses two wires with type K thermocouple in series (the third contact is unused).
 
 There are two versions in the repository:
 
