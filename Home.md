@@ -5,7 +5,7 @@ TL;DR: there's no DAC on STM32F103T8U6 so the quality would be bad anyway. We co
 There are two versions in the repository:
 
 * [[Arduino]] - Sigma-Delta example, works on Bluepill, doesn't work on TS80 (wrong startup code)
-* [[STM32Cube]] - works on Bluepill and TS80, but doesn't sound great (figuring out DMA setup)
+* [[STM32Cube]] - works on Bluepill and TS80, but doesn't sound well (figuring out DMA setup)
 
 It's probably worth to investigate sound output not only on the heater pin (PWM_OUT, PA6), but on the thermocouple pin (TIP_TEMP, PA3) as well (as a low-power output), but according to the [TS100 schematic](https://i.imgur.com/V8zQcMp.png) it is input only (see pin PB0, there's a 750K resistor and an amplifier on the way).
 
