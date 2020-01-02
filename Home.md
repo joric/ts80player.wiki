@@ -2,7 +2,7 @@ Welcome to the ts80player wiki!
 
 TL;DR: there's no DAC on STM32F103T8U6, we only got PWM (maybe with software Sigma-Delta) so the quality wouldn't be perfect. Also it's mono sound only, because TS80 tip (unlike [Weller RT](https://i.imgur.com/hDjbl0P.jpg)) uses just two wires with type-K thermocouple connected in series (the middle contact is unused).
 
-There are two versions in the repository (there are also articles about each one):
+There are two player versions in the repository (there are also articles about each one):
 
 * [[Arduino]] - Sigma-Delta example, Bluepill only, doesn't work on TS80 (configuration mismatch)
 * [[STM32Cube]] - works on Bluepill and TS80, but doesn't sound too great (in progress)
