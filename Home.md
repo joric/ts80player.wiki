@@ -9,7 +9,7 @@ There are two versions in the repository (there are also articles about each one
 
 The only currently supported music format is PT3, see [[PT3 player]].
 
-It's probably worth to investigate low power output on the thermocouple pin (TIP_TEMP, PA3), along with the heater pin (PWM_OUT, PA6), but according to the [TS100 schematic](https://i.imgur.com/V8zQcMp.png) the thermocouple pin is input only (see pin PB0, there's a 750K resistor and a reversed amplifier on the way).
+It's probably worth to investigate low power output on the thermocouple pin (TIP_TEMP, PA3), along with the heater pin (PWM_OUT, PA6), but according to the [TS100 schematic](https://i.imgur.com/V8zQcMp.png) the thermocouple pin is input only (see pin PB0, there's a 750K resistor and a reversed operational amplifier on the way).
 
 Display works as I2C SSD1306 128x32 OLED (with 96x16 visible area) and doesn't need reset.
 
