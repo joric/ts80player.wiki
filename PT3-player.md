@@ -3,7 +3,7 @@ There are a few approaches of how to play AY-8912 music on small MCU's. You coul
 ## PT3 players
 
 * https://sourceforge.net/projects/zxssk C++ implementation (ported from AY_Emul code)
-* [ESPboy_PT3Play](https://github.com/ESPboy-edu/ESPboy_PT3Play) - Shiru C++ version ripped from [libayfly](https://github.com/l29ah/ayfly/tree/master/src/libayfly) (bad envelopes in prove_fatal.pt3)
+* [ESPboy_PT3Play](https://github.com/ESPboy-edu/ESPboy_PT3Play) - Shiru C++ version ported from [libayfly](https://github.com/l29ah/ayfly/tree/master/src/libayfly) (bad envelopes in prove_fatal.pt3)
 * [pt3_play_zxssk.h](https://github.com/joric/ts80player/blob/master/firmware/STM32Cube/Src/pt3_play_zxssk.h) plain C version, ported from zxssk and libayemu (slow but pretty accurate)
 * [pt3_play_shiru.h](https://github.com/joric/ts80player/blob/master/firmware/STM32Cube/Src/pt3_play_shiru.h) plain C, ported from shiru (faster than zxssk, but envelopes are messed up)
 
