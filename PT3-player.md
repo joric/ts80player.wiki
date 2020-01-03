@@ -9,8 +9,6 @@ There are a few approaches of how to play AY-8912 music on small MCU's. You coul
 
 Modules are usually converted to .h files with `xxd -i file.pt3` (standard UNIX tool, part of vim). Add const modifier for STM32 and const with PROGMEM for AVR to avoid RAM overflow.
 
-PT3 players often implement PSG players so you get PSG player (AY emulator) as well.
-
 ### Turbo Sound
 Turbo Sound (TS, Turbo-AY) utilizes two AY сoprocessors so you get 6 channels instead of 3. Players support Turbo Sound and there are a lot of 6-channel PT3 files in the wild so there's no sense in stripping this option (it doesn't cost anything when you're playing 3-channel files).
 
