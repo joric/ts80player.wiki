@@ -1,6 +1,6 @@
 Welcome to the ts80player wiki!
 
-TL;DR: there's [no DAC on STM32F103T8U6](https://i.imgur.com/UG8OYIR.png), we only got PWM (maybe with software Sigma-Delta) so the sound quality wouldn't be perfect. Also it's monophonic only, because TS80 tip (unlike [Weller RT](https://i.imgur.com/hDjbl0P.jpg)) uses just two wires with type-K thermocouple connected in series (the middle contact is unused).
+TL;DR: there's [no DAC on STM32F103T8U6](https://i.imgur.com/UG8OYIR.png), we only got PWM (maybe with software Sigma-Delta) so the sound quality wouldn't be perfect. Also it's only monaural, because TS80 tip (unlike [Weller RT](https://i.imgur.com/hDjbl0P.jpg)) uses just two wires with type-K thermocouple connected in series (the middle contact is unused).
 
 ![](https://i.imgur.com/lBSthH9.jpg)
 
