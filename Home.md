@@ -11,8 +11,6 @@ The only currently supported music format is PT3, see [[PT3 player]].
 
 I am playing on the heater pin (PWM_OUT, PA6), it's probably worth to investigate low power output on the sensor pin (TIP_TEMP, PA3) as well, but according to the [TS100 schematic](https://i.imgur.com/V8zQcMp.png) (see pin PB0) it's input only (it ends in the same place but there's a 750K resistor and a reverse amplifier on the way).
 
-![](https://i.imgur.com/B8zMQe9.jpg)
-
 Display works as I2C SSD1306 128x32 OLED (with 96x16 visible area) and doesn't need reset.
 
 ## Videos
@@ -30,5 +28,7 @@ Display works as I2C SSD1306 128x32 OLED (with 96x16 visible area) and doesn't n
 [![](http://img.youtube.com/vi/KgbBdJpSk00/maxresdefault.jpg)](https://youtu.be/KgbBdJpSk00)
 
 ## Pictures
+
+![](https://i.imgur.com/B8zMQe9.jpg)
 
 * TS80player picture gallery: https://imgur.com/a/xO4b91r
