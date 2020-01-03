@@ -31,6 +31,4 @@ Display works as I2C SSD1306 128x32 OLED (with 96x16 visible area) and doesn't n
 
 ## Pictures
 
-![](https://i.imgur.com/70C7PEZ.jpg)
-
 * TS80player picture gallery: https://imgur.com/a/xO4b91r
