@@ -7,7 +7,7 @@ There are two player versions in the repository, see corresponding articles in t
 * [[Arduino]] - Sigma-Delta example, Bluepill only, doesn't work on TS80 (configuration mismatch)
 * [[STM32Cube]] - works on Bluepill and TS80, but doesn't sound too well (in progress)
 
-The only currently supported music format is PT3, see [[PT3 player]]. There's no USB, so music is hardcoded.
+The only currently supported music format is PT3, see [[PT3 player]].
 
 I am playing on the heater pin (PWM_OUT, PA6), it's probably worth to investigate low power output on the sensor pin (TIP_TEMP, PA3) as well, but according to the [TS100 schematic](https://i.imgur.com/V8zQcMp.png) (see pin PB0) it's input only (it ends the same but there's a 750K resistor and a reverse amplifier on the way).
 
