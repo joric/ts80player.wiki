@@ -9,7 +9,7 @@ There are a few approaches of how to play AY-8912 music on small MCU's. You coul
 
 Modules are usually converted to .h files with `xxd -i file.pt3` (standard UNIX tool, part of vim). Add const modifier for STM32 and const with PROGMEM for AVR to avoid RAM overflow.
 
-I've also started my own library to test out and benchmark AY emulation code:
+I've also started writing my own library to test out and benchmark AY emulation code:
 
 * https://github.com/joric/libpt3
 
