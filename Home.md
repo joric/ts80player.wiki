@@ -30,3 +30,8 @@ Display works as I2C SSD1306 128x32 OLED (with 96x16 visible area) and doesn't n
 ## Pictures
 
 * TS80player picture gallery: https://imgur.com/a/xO4b91r
+
+## References
+* [A music player for the TS80 soldering iron](https://news.ycombinator.com/item?id=21923148) (Hacker News)
+* [Your TS80 – Music Player](https://hackaday.com/2019/12/31/your-ts80-music-player/) (Hackaday)
+* [Is Your TS80 Soldering Iron Too Quiet? Turn It Into a Music Player!](https://www.hackster.io/news/is-your-ts80-soldering-iron-too-quiet-turn-it-into-a-music-player-31e2b05f08a2) (Hackster.io)
