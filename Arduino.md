@@ -30,7 +30,7 @@ There are two possible STM32 solutions for Arduino IDE:
 * [Semi-official stm32duino/Arduino_Core_STM32](https://github.com/stm32duino/Arduino_Core_STM32)
 * [Arduino_STM32](https://github.com/rogerclarkmelbourne/Arduino_STM32) by [Roger Clark](https://github.com/rogerclarkmelbourne)
 
-I'm using the latter. Both of them need a specific setup for TS80. Neither work yet.
+I'm using the latter. Both of them need a specific setup for TS80. Neithers work just yet.
 
 ## STM32duino
 
