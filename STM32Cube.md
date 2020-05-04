@@ -15,6 +15,7 @@ It only plays mono sound, because TS80 tip only uses two outermost pins (with th
 
 * no double buffering, `HAL_TIM_PWM_PulseHalfFinishedCallback` is never called for some reason
 * speed is off comparing with Bluepill (underclocked MCU on TS80?)
+* doesn't sound too well on the iron, looks like the heater adds distortion to the signal
 
 ## Display
 
