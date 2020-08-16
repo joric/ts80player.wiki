@@ -19,19 +19,19 @@ Display works as I2C SSD1306 128x32 OLED (with 96x16 visible area) and doesn't n
 
 ### TS80 Soldering Iron + Audio Player (Merry Xmas!)
 
-[![](http://img.youtube.com/vi/aose7zWV1fM/maxresdefault.jpg)](https://youtu.be/aose7zWV1fM)
+[![](http://img.youtube.com/vi/aose7zWV1fM/hqdefault.jpg)](https://youtu.be/aose7zWV1fM)
 
 ### TS80 playing one-liner synthetized music
 
-[![](http://img.youtube.com/vi/s3PXaiClfmE/maxresdefault.jpg)](https://youtu.be/s3PXaiClfmE)
+[![](http://img.youtube.com/vi/s3PXaiClfmE/hqdefault.jpg)](https://youtu.be/s3PXaiClfmE)
 
 ### Bluepill with ts80player 0.02
 
-[![](http://img.youtube.com/vi/KgbBdJpSk00/maxresdefault.jpg)](https://youtu.be/KgbBdJpSk00)
+[![](http://img.youtube.com/vi/KgbBdJpSk00/hqdefault.jpg)](https://youtu.be/KgbBdJpSk00)
 
 ### TS80 Soldering Iron playing AY-8912 music (ts80player 0.03)
 
-[![](http://img.youtube.com/vi/0EphCEhBtQM/maxresdefault.jpg)](https://youtu.be/0EphCEhBtQM)
+[![](http://img.youtube.com/vi/0EphCEhBtQM/hqdefault.jpg)](https://youtu.be/0EphCEhBtQM)
 
 ## Pictures
 
