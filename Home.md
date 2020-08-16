@@ -29,6 +29,10 @@ Display works as I2C SSD1306 128x32 OLED (with 96x16 visible area) and doesn't n
 
 [![](http://img.youtube.com/vi/KgbBdJpSk00/maxresdefault.jpg)](https://youtu.be/KgbBdJpSk00)
 
+### TS80 Soldering Iron playing AY-8912 music (ts80player 0.03)
+
+[![](http://img.youtube.com/vi/0EphCEhBtQM/maxresdefault.jpg)](https://youtu.be/0EphCEhBtQM)
+
 ## Pictures
 
 * TS80player picture gallery: https://imgur.com/a/xO4b91r
