@@ -46,6 +46,10 @@ Specs from https://www.st.com/resource/en/datasheet/stm32f103c8.pdf
 
 ![](https://i.imgur.com/78mx4e9.jpg)
 
+Note there's no DAC on those MCUs:
+
+![](https://i.imgur.com/UG8OYIR.png)
+
 ## Videos
 
 ### TS80 Soldering Iron + Audio Player (Merry Xmas!)
