@@ -1,3 +1,8 @@
+I tried to use this version because it works with bare-metal examples:
+
+* http://grauonline.de/wordpress/?page_id=1004
+* https://github.com/ChrisMicro/BluePillSound
+
 See installation instructions here:
 
 * https://github.com/rogerclarkmelbourne/Arduino_STM32
@@ -8,10 +13,6 @@ IDE Settings:
 * Variant: "STM32F103C8 (20K RAM, 64K FLASH)"
 * Upload method: "STM32duino bootloader"
 
-This version because it works with bare-metal examples:
-
-* http://grauonline.de/wordpress/?page_id=1004
-* https://github.com/ChrisMicro/BluePillSound
 
 ## Building
 
