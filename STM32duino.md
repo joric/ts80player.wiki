@@ -18,7 +18,7 @@ IDE Settings:
 
 Display works as 128x64 i2c with standard Adafruit_SSD1306 samples without any changes. You just need to install Adafruit_GFX and Adafruit_SSD1306 libraries.
 
-### STM32duino settings
+### Bootloader settings
 
 These settings are mostly for TS80 and the default TS80 bootloader. If you don't have TS80 you may download the bootloader here: [TS80-Bootloader.hex](https://github.com/Ralim/ts100/blob/master/Development%20Resources/TS80-Bootloader.hex) and flash to the STM32 development board of your choice.
 This bootloader only accepts .hex files with user code starting from 0x4000. To jump to bootloader, connect pin B1 to ground and power cycle the board.
