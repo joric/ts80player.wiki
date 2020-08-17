@@ -1,4 +1,4 @@
-This unofficial platform only works on Bluepill, doesn't work with TS80 just yet.
+This unofficial platform only works on Bluepill, doesn't work with TS80 just yet. See [[STM32duino]] for working stuff.
 
 I tried to use it because it works with bare-metal examples:
 
