@@ -4,6 +4,12 @@ TL;DR: there's [no DAC on STM32F103T8U6](https://i.imgur.com/UG8OYIR.png), it's 
 
 ![](https://i.imgur.com/B8zMQe9.jpg)
 
+I am playing on the heater pin (PWM_OUT, PA6), it's probably worth to investigate low power output on the sensor pin (TIP_TEMP, PA3) as well, but according to the schematic it's input only (same contact, but there's a 750K resistor and a reversed amplifier on the way), as it's supposed to measure temperature in power surges when the heater is off.
+
+Display works as I2C SSD1306 128x32 OLED (with 96x16 visible area) and doesn't need a reset pin.
+
+TS80 sound is still very garbled, either performance problems or wrong FR (there's ~5Khz RC filter with C=10 nF and R=2.7K). Current limiting resistor (volume knob on the headphones) doesn't help. Also looks like there's no external XTAL on TS80 so frequencies may differ. Probably fixable in software.
+
 ## Releases
 
 See releases section: https://github.com/joric/ts80player/releases
@@ -21,12 +27,6 @@ There are multiple platforms in the repository, see corresponding articles in th
 * [[Arduino_STM32]] - Sigma-Delta example on the unofficial SDK, works on Bluepill just yet
 
 The only currently supported music format is PT3, see [[PT3 player]].
-
-I am playing on the heater pin (PWM_OUT, PA6), it's probably worth to investigate low power output on the sensor pin (TIP_TEMP, PA3) as well, but according to the schematic it's input only (same contact, but there's a 750K resistor and a reversed amplifier on the way), as it's supposed to measure temperature in power surges when the heater is off.
-
-Display works as I2C SSD1306 128x32 OLED (with 96x16 visible area) and doesn't need a reset pin.
-
-TS80 sound is still very garbled, either performance problems or wrong FR (there's ~5Khz RC filter with C=10 nF and R=2.7K). Current limiting resistor (volume knob on the headphones) doesn't help. Also looks like there's no external XTAL on TS80 so frequencies may differ. Probably fixable in software.
 
 ## Schematic
 
