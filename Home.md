@@ -23,7 +23,7 @@ There are 3 releases currently. To upload, hold the button closest to the heater
 * https://github.com/joric/ts80player/releases/download/0.02/TS80_rage.hex (Plays RAGE by LAV)
 * https://github.com/joric/ts80player/releases/download/0.03/TS80_fatal.hex (Plays Prove Fatal by Fatal Snipe)
 
-TS80 sound is very garbled, either performance problems or wrong frequency response (some hysteresis maybe, on the power mosfet). Current limiting resistor (volume knob on the headphones) doesn't help. Probably still fixable in software.
+TS80 sound is very garbled, either performance problems or wrong frequency response (some hysteresis/distortion on the power mosfet, maybe). Current limiting resistor (volume knob on the headphones) doesn't help. Probably still fixable in software.
 
 ## Videos
 
