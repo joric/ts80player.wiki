@@ -1,4 +1,4 @@
-This is the official STM32 Arduino platform, and it's very easy to set up.
+This is the official STM32 Arduino platform, the easiest way to start.
 
 ## Setup
 
