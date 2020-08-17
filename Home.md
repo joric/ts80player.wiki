@@ -40,7 +40,7 @@ TS80 Schematic (hosted on http://www.minidso.com/forum.php?mod=viewthread&tid=32
 
 * [TS80 V1.7 Schematic.pdf](http://www.minidso.com/forum.php?mod=attachment&aid=ODIwNnw0YjVkZDI3NXwxNTk3NjQyMjQ2fDB8MzIwOA%3D%3D)
 
-![](https://i.imgur.com/BQPkZo0.png)
+![](https://i.imgur.com/3YEh7W8.png)
 
 Specs from https://www.st.com/resource/en/datasheet/stm32f103c8.pdf
 
