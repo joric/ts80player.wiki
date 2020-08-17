@@ -27,7 +27,7 @@ TS80 sound is very garbled, either performance problems or wrong frequency respo
 
 ## Schematic
 
-Bluepill and TS80 MCU a little bit different (maybe also different XTAL settings), Arduino setup hangs on TS80:
+TS80 and Bluepill MCUs are a little bit different (maybe also different XTAL settings), Arduino setup hangs on TS80:
 
 Name| MCU | Flash | SRAM | SPI | I2C | USART | GPIO | Package
 |:--|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:--|
