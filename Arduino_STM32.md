@@ -1,4 +1,4 @@
-This platform doesn't work with TS80 just yet. I tried to use it because it works with bare-metal examples:
+This unofficial platform doesn't work with TS80 just yet. I tried to use it because it works with bare-metal examples:
 
 * http://grauonline.de/wordpress/?page_id=1004
 * https://github.com/ChrisMicro/BluePillSound
