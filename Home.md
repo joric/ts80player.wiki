@@ -39,8 +39,10 @@ TS80 and Bluepill MCUs are a little bit different, current Arduino IDE setup wor
 
 Name| MCU | Flash | SRAM | SPI | I2C | USART | GPIO | Package
 |:--|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:--|
-TS80    | STM32F103T8U6 | 64K | 20K | 1 | 1 | 2 | 26 | VFQFPN36 (U6, Small Outline)
-Bluepill| STM32F103C8T6 | 64K | 20K | 2 | 2 | 3 | 37 | LQFP48 (T6, Flat Pack)
+TS80    | STM32F103T8U6 | 64K | 20K | 1 | 1 | 2 | 26 | VFQFPN36 (U, Small Outline)
+Bluepill| STM32F103C8T6 | 64K | 20K | 2 | 2 | 3 | 37 | LQFP48 (T, Flat Pack)
+
+T8 vs C8: 
 
 ![](https://i.imgur.com/LKBbxJy.jpg)
 
