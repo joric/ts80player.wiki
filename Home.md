@@ -31,6 +31,10 @@ TS80 Schematic (hosted on http://www.minidso.com/forum.php?mod=viewthread&tid=32
 
 * [TS80 V1.7 Schematic.pdf](http://www.minidso.com/forum.php?mod=attachment&aid=ODIwNnw0YjVkZDI3NXwxNTk3NjQyMjQ2fDB8MzIwOA%3D%3D)
 
+![TS80 Schematic](https://i.imgur.com/3YEh7W8.png)
+
+## TS80 vs Bluepill
+
 TS80 and Bluepill MCUs are a little bit different, Arduino setup works on Bluepill but hangs on TS80:
 
 Name| MCU | Flash | SRAM | SPI | I2C | USART | GPIO | Package
@@ -39,9 +43,6 @@ TS80    | STM32F103T8U6 | 64K | 20K | 1 | 1 | 2 | 26 | VFQFPN36 (U6, Small Outli
 Bluepill| STM32F103C8T6 | 64K | 20K | 2 | 2 | 3 | 37 | LQFP48 (T6, Flat Pack)
 
 ![](https://i.imgur.com/LKBbxJy.jpg)
-
-
-![](https://i.imgur.com/3YEh7W8.png)
 
 Specs from https://www.st.com/resource/en/datasheet/stm32f103c8.pdf
 
