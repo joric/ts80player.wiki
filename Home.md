@@ -42,6 +42,10 @@ Name| MCU | Flash | SRAM | SPI | I2C | USART | GPIO | Package
 TS80    | STM32F103T8U6 | 64K | 20K | 1 | 1 | 2 | 26 | VFQFPN36 (U, Small Outline)
 Bluepill| STM32F103C8T6 | 64K | 20K | 2 | 2 | 3 | 37 | LQFP48 (T, Flat Pack)
 
+From Cube32mx:
+
+![](https://i.imgur.com/zwH37Ty.png)
+
 T8 vs C8: 
 
 ![](https://i.imgur.com/LKBbxJy.jpg)
