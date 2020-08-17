@@ -54,6 +54,8 @@ Edit `%LOCALAPPDATA%\Arduino15\packages\STM32\hardware\stm32\1.9.0\platform.txt`
 tools.maple_upload.upload.pattern="{path}/{cmd}" {serial.port.file} {upload.altID} {upload.usbID} "{build.path}/{build.project_name}.hex"
 ```
 
+## Sample sketch
+
 This basic sketch drives pin PA6 both on Bluepill and TS80:
 
 ```c
