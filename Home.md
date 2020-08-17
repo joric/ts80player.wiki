@@ -29,18 +29,6 @@ TS80 sound is very garbled, either performance problems or wrong FR (there's ~5K
 
 Also looks like there's no external XTAL on TS80 so frequences may differ.
 
-See http://sim.okawa-denshi.jp/en/CRtool.php
-
-RC filter:
-
-![RC](https://i.imgur.com/No6PpLo.png)
-
-Frequency response:
-
-![RF](https://i.imgur.com/VVzdNxv.png)
-
-(There's also a second RC-filter after the power mosfet.)
-
 ## Schematic
 
 TS80 Schematic (hosted on http://www.minidso.com/forum.php?mod=viewthread&tid=3208):
@@ -73,6 +61,18 @@ T8 vs C8:
 Note there's no DAC on those MCUs:
 
 ![](https://i.imgur.com/UG8OYIR.png)
+
+See http://sim.okawa-denshi.jp/en/CRtool.php
+
+RC filter:
+
+![RC](https://i.imgur.com/No6PpLo.png)
+
+Frequency response:
+
+![RF](https://i.imgur.com/VVzdNxv.png)
+
+(There's also a second RC-filter after the power mosfet.)
 
 ## Videos
 
