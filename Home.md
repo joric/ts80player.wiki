@@ -44,7 +44,7 @@ Bluepill| STM32F103C8T6 | 64K | 20K | 2 | 2 | 3 | 37 | LQFP48 (T, Flat Pack)
 
 From Cube32mx:
 
-![](https://i.imgur.com/zwH37Ty.png)
+![](https://i.imgur.com/bYuC4kp.png)
 
 T8 vs C8: 
 
