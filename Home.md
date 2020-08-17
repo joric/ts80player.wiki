@@ -25,6 +25,15 @@ There are 3 releases currently (in the [Releases](https://github.com/joric/ts80p
 
 TS80 sound is very garbled, either performance problems or wrong frequency response (some hysteresis/distortion on the power mosfet). Current limiting resistor (volume knob on the headphones) doesn't help. Probably still fixable in software.
 
+MCUs also a little bit different (maybe different XTAL/RAM settings), Arduino setup hangs on TS80:
+
+Name| MCU
+--|--
+TS80| STM32F103T8U6|
+Bluepill| STM32F103C8T6
+
+![](https://i.imgur.com/LKBbxJy.jpg)
+
 ## Videos
 
 ### TS80 Soldering Iron + Audio Player (Merry Xmas!)
