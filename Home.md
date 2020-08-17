@@ -14,7 +14,7 @@ For the Bluepill, you will need to upload [TS80-Bootloader.hex](https://github.c
 
 ## Players
 
-There are three platforms in the repository, see corresponding articles in this wiki:
+There are multiple platforms in the repository, see corresponding articles in this wiki:
 
 * [[STM32duino]] - Simple Arduino IDE sketch, works both on TS80 and on Bluepill (in progress)
 * [[STM32Cube]] - Works on Bluepill and TS80, but doesn't sound too well (in progress)
