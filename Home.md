@@ -27,6 +27,10 @@ TS80 sound is very garbled, either performance problems or wrong frequency respo
 
 ## Schematic
 
+TS80 Schematic (hosted on http://www.minidso.com/forum.php?mod=viewthread&tid=3208):
+
+* [TS80 V1.7 Schematic.pdf](http://www.minidso.com/forum.php?mod=attachment&aid=ODIwNnw0YjVkZDI3NXwxNTk3NjQyMjQ2fDB8MzIwOA%3D%3D)
+
 TS80 and Bluepill MCUs are a little bit different, Arduino setup works on Bluepill but hangs on TS80:
 
 Name| MCU | Flash | SRAM | SPI | I2C | USART | GPIO | Package
@@ -36,9 +40,6 @@ Bluepill| STM32F103C8T6 | 64K | 20K | 2 | 2 | 3 | 37 | LQFP48 (T6, Flat Pack)
 
 ![](https://i.imgur.com/LKBbxJy.jpg)
 
-TS80 Schematic (hosted on http://www.minidso.com/forum.php?mod=viewthread&tid=3208):
-
-* [TS80 V1.7 Schematic.pdf](http://www.minidso.com/forum.php?mod=attachment&aid=ODIwNnw0YjVkZDI3NXwxNTk3NjQyMjQ2fDB8MzIwOA%3D%3D)
 
 ![](https://i.imgur.com/3YEh7W8.png)
 
