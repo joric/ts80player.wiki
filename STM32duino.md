@@ -61,3 +61,8 @@ set tmpBinFilePath=%tmpBinFilePath:/=\%
 echo COPY %tmpBinFilePath% E:\
 copy %tmpBinFilePath% E:\
 ```
+
+Edit `%LOCALAPPDATA%\Arduino15\packages\STM32\hardware\stm32\1.9.0\platform.txt`:
+```
+tools.maple_upload.upload.pattern="{path}/{cmd}" {serial.port.file} {upload.altID} {upload.usbID} "{build.path}/{build.project_name}.hex"
+```
