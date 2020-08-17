@@ -11,7 +11,7 @@ There are two player versions in the repository, see corresponding articles in t
 
 The only currently supported music format is PT3, see [[PT3 player]].
 
-I am playing on the heater pin (PWM_OUT, PA6), it's probably worth to investigate low power output on the sensor pin (TIP_TEMP, PA3) as well, but according to the [TS100 schematic](https://i.imgur.com/V8zQcMp.png) (see pin PB0) it's input only (it uses the same contact, but there's a 750K resistor and a reversed amplifier on the way). It measures resistance beetween the impulses when the heater is off.
+I am playing on the heater pin (PWM_OUT, PA6), it's probably worth to investigate low power output on the sensor pin (TIP_TEMP, PA3) as well, but according to the [TS100 schematic](https://i.imgur.com/V8zQcMp.png) (see pin PB0) it's input only (it uses the same contact, but there's a 750K resistor and a reversed amplifier on the way). It usually works beetween the impulses when the heater is off.
 
 Display works as I2C SSD1306 128x32 OLED (with 96x16 visible area) and doesn't need a reset pin.
 
