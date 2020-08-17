@@ -1,45 +1,4 @@
-This basic sketch drives pin PA6 on Bluepill but I'm getting no sound on TS80, it hangs on start.
-
-```c
-#define LEDPIN     PA6 //PC13 // Blue Pill LED
-
-void setup() {
-  pinMode(LEDPIN, OUTPUT);
-}
-
-void loop() {
-  static uint8_t flag;
-  digitalWrite(LEDPIN, flag ? HIGH : LOW);
-  flag ^= 1;
-  delay(50);
-}
-```
-
-## Setup
-
-
-There are two possible STM32 solutions for Arduino IDE:
-
-* [Semi-official stm32duino/Arduino_Core_STM32](https://github.com/stm32duino/Arduino_Core_STM32)
 * [Arduino_STM32](https://github.com/rogerclarkmelbourne/Arduino_STM32) by [Roger Clark](https://github.com/rogerclarkmelbourne)
-
-I'm using the latter. Both of them need a specific setup for TS80. Neither works just yet.
-
-## STM32duino
-
-See STM32duino installation instructions here:
-
-* https://github.com/stm32duino/Arduino_Core_STM32
-
-I am not using this one at the moment but you could try it.
-
-IDE Settings:
-
-* Board: "Generic STM32F1 Series" 
-* Board part number: "BluePill F103C8"
-* Upload method: "Maple DFU Bootloader 2.0"
-
-Mind that original TS80 MCU is STM32F103T8U6.
 
 ## Arduino_STM32
 
@@ -64,12 +23,6 @@ I edited Maple bootloader 2.0 configuration for start vectors. You can also try 
 
 Files are in %LOCALAPPDATA%\Arduino15 or in %USERPROFILE%\Documents\Arduino.
 
-### STM32duino settings
-
-**boards.txt**
-```ini
-GenF1.menu.upload_method.dfu2Method.build.flash_offset=0x4000
-```
 
 ### Arduino_STM32 settings
 **bootloader_20.ld**
