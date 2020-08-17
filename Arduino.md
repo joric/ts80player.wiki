@@ -4,5 +4,5 @@ Display works as 128x64 i2c with standard Adafruit_SSD1306 samples without any c
 
 There are two possible STM32 solutions for Arduino IDE:
 
-* Official STM32duino/Arduino_Core_STM32, see [[STM32duino]] (works on TS80)
-* Arduino_STM32 by Roger Clark, see [[Arduino_STM32]] (works on Bluepill, doesn't work on TS80 just yet)
+* [[STM32duino]], Official STM32duino/Arduino_Core_STM32 (works on TS80)
+* [[Arduino_STM32]], Arduino_STM32 by Roger Clark (works on Bluepill, doesn't work on TS80 just yet)
