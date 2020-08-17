@@ -42,17 +42,17 @@ Name| MCU | Flash | SRAM | SPI | I2C | USART | GPIO | Package
 TS80    | STM32F103T8U6 | 64K | 20K | 1 | 1 | 2 | 26 | VFQFPN36 (U, Small Outline)
 Bluepill| STM32F103C8T6 | 64K | 20K | 2 | 2 | 3 | 37 | LQFP48 (T, Flat Pack)
 
-[STM32F103T]-name, [8]-flash size (4/6/8/B = 16/32/64/128), [U]-package (U/T), [6]-temperature range
-
 ![TS80 vs Bluepill](https://i.imgur.com/LKBbxJy.jpg)
 
-From Cube32mx:
+Download specs from https://www.st.com/resource/en/datasheet/stm32f103c8.pdf
 
-![](https://i.imgur.com/bYuC4kp.png)
+Name encoding:
 
-Specs from https://www.st.com/resource/en/datasheet/stm32f103c8.pdf
+![Name encoding](https://i.imgur.com/TexSJl7.png)
 
-![](https://i.imgur.com/78mx4e9.jpg)
+T8 vs C8:
+
+![T8 vs C8](https://i.imgur.com/78mx4e9.jpg)
 
 Note there's no DAC on those MCUs:
 
