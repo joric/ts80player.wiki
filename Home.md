@@ -27,6 +27,8 @@ There are 3 releases currently (in the [Releases](https://github.com/joric/ts80p
 
 TS80 sound is very garbled, either performance problems or wrong FR (there's ~5Khz RC filter with C=10 nF and R=2.7K). Current limiting resistor (volume knob on the headphones) doesn't help. Probably still partially fixable in software.
 
+Also looks like there's no external XTAL on TS80 so frequences may differ.
+
 See http://sim.okawa-denshi.jp/en/CRtool.php
 
 RC filter:
