@@ -19,9 +19,9 @@ Display works as I2C SSD1306 128x32 OLED (with 96x16 visible area) and doesn't n
 
 There are 3 releases currently (in the [Releases](https://github.com/joric/ts80player/releases/) section). To upload, hold the button closest to the heater, plug in usb, copy one of the .hex files to the USB drive, wait it renames to RDY, let the button go and replug the cable.
 
-* https://github.com/joric/ts80player/releases/download/0.01/TS80_xmas.hex (Plays Marry Xmas, simple 1-bit beeper)
-* https://github.com/joric/ts80player/releases/download/0.02/TS80_rage.hex (Plays RAGE by LAV)
-* https://github.com/joric/ts80player/releases/download/0.03/TS80_fatal.hex (Plays Prove Fatal by Fatal Snipe)
+* https://github.com/joric/ts80player/releases/download/0.01/TS80_xmas.hex (simple 1-bit beeper, plays Marry Xmas)
+* https://github.com/joric/ts80player/releases/download/0.02/TS80_rage.hex (PT3 player, plays RAGE by LAV)
+* https://github.com/joric/ts80player/releases/download/0.03/TS80_fatal.hex (PT3 player, plays Prove Fatal by Fatal Snipe)
 
 TS80 sound is very garbled, either performance problems or wrong frequency response (some hysteresis/distortion on the power mosfet). Current limiting resistor (volume knob on the headphones) doesn't help. Probably still fixable in software.
 
