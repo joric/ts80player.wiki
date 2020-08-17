@@ -1,3 +1,5 @@
+This is the official STM32 Arduino platform, and it's very easy to set up.
+
 ## Setup
 
 Download Arduino IDE here:
