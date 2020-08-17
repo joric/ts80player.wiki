@@ -108,6 +108,8 @@ You also need to change file type to .hex (ts80 bootloader doesn't accept .bin):
 
 **platform txt**
 ```ini
+build.preferred_out_format=hex
+...
 compiler.elf2hex.flags=-O ihex
 ...
 ## Create hex
