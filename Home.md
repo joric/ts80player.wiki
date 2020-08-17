@@ -12,6 +12,8 @@ To upload to TS80, hold button A (closest to the soldering tip), plug in USB, co
 
 For the Bluepill, you will need to upload [TS80-Bootloader.hex](https://github.com/Ralim/ts100/blob/master/Development%20Resources/TS80-Bootloader.hex) first, via SWD or UART (user firmware will start from 0x02004000). Use pin B1 for the DFU button (button A), pin A6 for the sound output.
 
+## Players
+
 There are three platforms in the repository, see corresponding articles in this wiki:
 
 * [[STM32duino]] - Simple Arduino IDE sketch, works both on TS80 and on Bluepill (in progress)
