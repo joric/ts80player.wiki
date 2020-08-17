@@ -17,9 +17,6 @@ void loop() {
 
 ## Setup
 
-Download Arduino IDE here:
-
-* https://www.arduino.cc/en/main/software
 
 There are two possible STM32 solutions for Arduino IDE:
 
