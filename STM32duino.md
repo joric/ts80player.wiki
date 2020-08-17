@@ -54,7 +54,7 @@ Edit `%LOCALAPPDATA%\Arduino15\packages\STM32\tools\STM32Tools\1.4.0\tools\win\m
 
 ```bat
 @echo off
-rem file path is %3 in STM32Duino, %4 in Arduino_STM32
+rem file path is %3 in STM32duino, %4 in Arduino_STM32
 set tmpBinFilePath=%3
 set tmpBinFilePath=%tmpBinFilePath:/=\%
 echo COPY %tmpBinFilePath% E:\
