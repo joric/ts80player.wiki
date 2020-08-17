@@ -15,6 +15,10 @@ I am playing on the heater pin (PWM_OUT, PA6), it's probably worth to investigat
 
 Display works as I2C SSD1306 128x32 OLED (with 96x16 visible area) and doesn't need a reset pin.
 
+## Issues
+
+TS80 sound is still garbled, either performance problems or wrong frequency response (some hysteresis maybe) on the power mosfet. Current limiting resistor doesn't help. Probably fixable in software.
+
 ## Videos
 
 ### TS80 Soldering Iron + Audio Player (Merry Xmas!)
