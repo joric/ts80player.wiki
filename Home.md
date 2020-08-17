@@ -17,7 +17,7 @@ Display works as I2C SSD1306 128x32 OLED (with 96x16 visible area) and doesn't n
 
 ## Usage
 
-There are 3 releases currently. Hold the button closes to the header, plug in usb, copy one of the files to the USB drive, wait it renames to RDY, let the button go and replug the cable.
+There are 3 releases currently. To upload, hold the button closest to the heater, plug in usb, copy one of the files to the USB drive, wait it renames to RDY, let the button go and replug the cable.
 
 * https://github.com/joric/ts80player/releases/download/0.01/TS80_xmas.hex (Marry Xmas, simple beeper)
 * https://github.com/joric/ts80player/releases/download/0.02/TS80_rage.hex (RAGE by LAV)
