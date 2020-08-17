@@ -1,10 +1,11 @@
-
-
-
-This basic sketch drives pin PA6 on Bluepill but I'm getting no sound on TS80, it hangs on start.
+This basic sketch drives pin PA6 both on Bluepill and TS80:
 
 ```c
 #define LEDPIN     PA6 //PC13 // Blue Pill LED
+
+extern "C" void SystemClock_Config(void) {
+  // there's no external clock on TS80, we need this handler empty
+}
 
 void setup() {
   pinMode(LEDPIN, OUTPUT);
