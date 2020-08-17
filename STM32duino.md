@@ -1,4 +1,4 @@
-This is the official STM32 Arduino platform, the easiest way to start.
+This is the official STM32 Arduino platform, the easiest way to start. And it works with TS80!
 
 ## Setup
 
