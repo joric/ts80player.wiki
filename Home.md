@@ -16,8 +16,8 @@ For the Bluepill, you will need to upload [TS80-Bootloader.hex](https://github.c
 
 There are two player versions in the repository, see corresponding articles in this wiki:
 
-* [[STM32duino]] - Simple sketch, works both on TS80 and on Bluepill (in progress)
-* [[STM32Cube]] - works on Bluepill and TS80, but doesn't sound too well (in progress)
+* [[STM32duino]] - Simple Arduino IDE sketch, works both on TS80 and on Bluepill (in progress)
+* [[STM32Cube]] - Works on Bluepill and TS80, but doesn't sound too well (in progress)
 * [[Arduino_STM32]] - Sigma-Delta example on the unofficial SDK, works on Bluepill just yet
 
 The only currently supported music format is PT3, see [[PT3 player]].
