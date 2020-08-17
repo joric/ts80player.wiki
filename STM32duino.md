@@ -32,9 +32,7 @@ Edit `%LOCALAPPDATA%\Arduino15\packages\STM32\hardware\stm32\1.9.0\platform.txt`
 GenF1.menu.upload_method.dfu2Method.build.flash_offset=0x4000
 ```
 
-Use Sketch->Export Compiled binary to save hex in the sketch folder.
-
-Upload via DFU bootloader, make sure it renames to RDY, power cycle the iron.
+Use Sketch->Export Compiled binary to save hex in the sketch folder. Upload via USB drive bootloader, make sure it renames to RDY, power cycle the iron.
 
 Semi-automatic uploading with TS80 bootloader is also possible, just edit uploading script in the library folder. You still need to hold Button A (PB1) on reset to open USB drive.
 
