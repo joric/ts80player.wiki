@@ -23,7 +23,7 @@ There are 3 releases currently (in the [Releases](https://github.com/joric/ts80p
 * https://github.com/joric/ts80player/releases/download/0.02/TS80_rage.hex (PT3 player, plays RAGE by LAV)
 * https://github.com/joric/ts80player/releases/download/0.03/TS80_fatal.hex (PT3 player, plays Prove Fatal by Fatal Snipe)
 
-TS80 sound is very garbled, either performance problems or wrong frequency response (some hysteresis/distortion on the power mosfet). Current limiting resistor (volume knob on the headphones) doesn't help. Probably still fixable in software.
+TS80 sound is very garbled, either performance problems or wrong FR (there's ~5Khz RC filter with C=10 nF and R=2.7K). Current limiting resistor (volume knob on the headphones) doesn't help. Probably partially fixable in software.
 
 ## Schematic
 
