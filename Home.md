@@ -25,14 +25,22 @@ There are 3 releases currently (in the [Releases](https://github.com/joric/ts80p
 
 TS80 sound is very garbled, either performance problems or wrong frequency response (some hysteresis/distortion on the power mosfet). Current limiting resistor (volume knob on the headphones) doesn't help. Probably still fixable in software.
 
-MCUs also a little bit different (maybe different XTAL/RAM settings), Arduino setup hangs on TS80:
+## Schematic
 
-Name| MCU | Flash | SRAM | SPI | I2C | USART | GPIO
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-TS80    | STM32F103T8U6 | 64K | 20K | 1 | 1 | 2 | 26 
-Bluepill| STM32F103C8T6 | 64K | 20K | 2 | 2 | 3 | 37
+Bluepill and TS80 MCU a little bit different (maybe also different XTAL settings), Arduino setup hangs on TS80:
+
+Name| MCU | Flash | SRAM | SPI | I2C | USART | GPIO | Package
+|:--|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+TS80    | STM32F103T8U6 | 64K | 20K | 1 | 1 | 2 | 26 | VFQFPN36
+Bluepill| STM32F103C8T6 | 64K | 20K | 2 | 2 | 3 | 37 | LQFP48
 
 ![](https://i.imgur.com/LKBbxJy.jpg)
+
+TS80 Schematic (hosted on http://www.minidso.com/forum.php?mod=viewthread&tid=3208):
+
+* [TS80 V1.7 Schematic.pdf](http://www.minidso.com/forum.php?mod=attachment&aid=ODIwNnw0YjVkZDI3NXwxNTk3NjQyMjQ2fDB8MzIwOA%3D%3D)
+
+![](https://i.imgur.com/BQPkZo0.png)
 
 Specs from https://www.st.com/resource/en/datasheet/stm32f103c8.pdf
 
