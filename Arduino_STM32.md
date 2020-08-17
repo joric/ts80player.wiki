@@ -38,6 +38,7 @@ You also need to change file type to .hex (ts80 bootloader doesn't accept .bin):
 compiler.elf2hex.flags=-O ihex
 ```
 
+```
 ## Create hex
 recipe.objcopy.hex.pattern="{compiler.path}{compiler.elf2hex.cmd}" {compiler.elf2hex.flags} {compiler.elf2hex.extra_flags} "{build.path}/{build.project_name}.elf" "{build.path}/{build.project_name}.hex"
 ...
@@ -47,6 +48,7 @@ recipe.output.save_file={build.project_name}.{build.variant}.hex
 ...
 tools.maple_upload.upload.pattern="{path}/{cmd}" {serial.port.file} {upload.altID} {upload.usbID} "{build.path}/{build.project_name}.hex"
 ```
+
 ## Firmware
 
 You can get audio playing examples here:
