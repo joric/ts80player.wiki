@@ -19,7 +19,7 @@ Display works as I2C SSD1306 128x32 OLED (with 96x16 visible area) and doesn't n
 
 For the Bluepill, you will need to upload [TS80-Bootloader.hex](https://github.com/Ralim/ts100/blob/master/Development%20Resources/TS80-Bootloader.hex) first, via SWD or UART (user firmware starts from 0x02004000). Use pin B1 for the DFU button, pin A6 for the sound output.
 
-There are 3 releases currently (in the [Releases](https://github.com/joric/ts80player/releases/) section). To upload, hold the button closest to the heater, plug in USB, copy one of the .hex files to the USB drive, wait it renames to RDY, let the button go and replug the cable.
+There are 3 releases currently (in the [Releases](https://github.com/joric/ts80player/releases/) section). To upload, hold button A (closest to the heater), plug in USB, copy one of the .hex files to the USB drive, wait it renames to RDY, let the button go and replug the cable.
 
 * https://github.com/joric/ts80player/releases/download/0.01/TS80_xmas.hex (simple 1-bit beeper, plays Marry Xmas)
 * https://github.com/joric/ts80player/releases/download/0.02/TS80_rage.hex (PT3 player, plays RAGE by LAV)
