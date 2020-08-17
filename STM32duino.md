@@ -10,7 +10,7 @@ Read STM32duino installation instructions here:
 
 * https://github.com/stm32duino/Arduino_Core_STM32
 
-TL;DR: add this URL to File-Preferences-Additional Boards Manager URL (separate with a comma):
+TL;DR: add this URL to File-Preferences-Additional Boards Manager URL (separate URLs with a comma):
 
 https://github.com/stm32duino/BoardManagerFiles/raw/master/STM32/package_stm_index.json
 
