@@ -15,7 +15,7 @@ I am playing on the heater pin (PWM_OUT, PA6), it's probably worth to investigat
 
 Display works as I2C SSD1306 128x32 OLED (with 96x16 visible area) and doesn't need a reset pin.
 
-## Usage
+## Releases
 
 There are 3 releases currently. To upload, hold the button closest to the heater, plug in usb, copy one of the files to the USB drive, wait it renames to RDY, let the button go and replug the cable.
 
