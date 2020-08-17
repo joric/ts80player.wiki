@@ -1,6 +1,6 @@
-This unofficial platform only works on Bluepill, doesn't work with TS80 just yet. See [[STM32duino]] for working stuff.
+This unofficial platform by Roger Clark only works on Bluepill, doesn't work with TS80 just yet. See [[STM32duino]] for working stuff.
 
-I tried to use it because it works with bare-metal examples:
+I used it because it works with bare-metal examples:
 
 * http://grauonline.de/wordpress/?page_id=1004
 * https://github.com/ChrisMicro/BluePillSound
