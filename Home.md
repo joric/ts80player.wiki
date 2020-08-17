@@ -15,7 +15,13 @@ I am playing on the heater pin (PWM_OUT, PA6), it's probably worth to investigat
 
 Display works as I2C SSD1306 128x32 OLED (with 96x16 visible area) and doesn't need a reset pin.
 
-## Issues
+## Usage
+
+There are 3 releases currently. Hold the button closes to the header, plug in usb, copy one of the files to the USB drive, wait it renames to RDY, replug the cable without holding the button.
+
+* https://github.com/joric/ts80player/releases/download/0.01/TS80_xmas.hex (Marry Xmas, simple beeper)
+* https://github.com/joric/ts80player/releases/download/0.02/TS80_rage.hex (RAGE by LAV)
+* https://github.com/joric/ts80player/releases/download/0.03/TS80_fatal.hex (Prove Fatal by Fatal Snipe)
 
 TS80 sound is still garbled, either performance problems or wrong frequency response (some hysteresis maybe) on the power mosfet. Current limiting resistor doesn't help. Probably fixable in software.
 
