@@ -6,7 +6,7 @@ TL;DR: there's [no DAC on STM32F103T8U6](https://i.imgur.com/UG8OYIR.png), it's 
 
 There are two player versions in the repository, see corresponding articles in this wiki:
 
-* [[Arduino]] - Sigma-Delta example, Bluepill only, doesn't work on TS80 (configuration mismatch)
+* [[Arduino]] - Sigma-Delta example, simple sketch works on TS80 (in progress)
 * [[STM32Cube]] - works on Bluepill and TS80, but doesn't sound too well (in progress)
 
 The only currently supported music format is PT3, see [[PT3 player]].
