@@ -4,8 +4,6 @@ Download Arduino IDE here:
 
 * https://www.arduino.cc/en/main/software
 
-Display works as 128x64 i2c with standard Adafruit_SSD1306 samples without any changes. You just need to install Adafruit_GFX and Adafruit_SSD1306 libraries.
-
 Read STM32duino installation instructions here:
 
 * https://github.com/stm32duino/Arduino_Core_STM32
@@ -16,7 +14,7 @@ IDE Settings:
 * Board part number: "Generic F103T8"
 * Upload method: "Maple DFU Bootloader 2.0"
 
-Mind that original TS80 MCU is STM32F103T8U6.
+Display works as 128x64 i2c with standard Adafruit_SSD1306 samples without any changes. You just need to install Adafruit_GFX and Adafruit_SSD1306 libraries.
 
 ### STM32duino settings
 
