@@ -15,6 +15,10 @@ I am playing on the heater pin (PWM_OUT, PA6), it's probably worth to investigat
 
 Display works as I2C SSD1306 128x32 OLED (with 96x16 visible area) and doesn't need a reset pin.
 
+TS80 sound is still very garbled, either performance problems or wrong FR (there's ~5Khz RC filter with C=10 nF and R=2.7K). Current limiting resistor (volume knob on the headphones) doesn't help. Probably this is fixable in software.
+
+Also looks like there's no external XTAL on TS80 so frequencies may differ.
+
 ## Releases
 
 For the Bluepill, you will need to upload [TS80-Bootloader.hex](https://github.com/Ralim/ts100/blob/master/Development%20Resources/TS80-Bootloader.hex) first, via SWD or UART (user firmware starts from 0x02004000). Use pin B1 for the DFU button (button A), pin A6 for the sound output.
@@ -24,10 +28,6 @@ There are 3 releases currently (in the [Releases](https://github.com/joric/ts80p
 * https://github.com/joric/ts80player/releases/download/0.01/TS80_xmas.hex (simple 1-bit beeper, plays Marry Xmas)
 * https://github.com/joric/ts80player/releases/download/0.02/TS80_rage.hex (PT3 player, plays RAGE by LAV)
 * https://github.com/joric/ts80player/releases/download/0.03/TS80_fatal.hex (PT3 player, plays Prove Fatal by Fatal Snipe)
-
-TS80 sound is very garbled, either performance problems or wrong FR (there's ~5Khz RC filter with C=10 nF and R=2.7K). Current limiting resistor (volume knob on the headphones) doesn't help. Probably still partially fixable in software.
-
-Also looks like there's no external XTAL on TS80 so frequencies may differ.
 
 ## Schematic
 
