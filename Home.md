@@ -11,7 +11,7 @@ There are two player versions in the repository, see corresponding articles in t
 
 The only currently supported music format is PT3, see [[PT3 player]].
 
-I am playing on the heater pin (PWM_OUT, PA6), it's probably worth to investigate low power output on the sensor pin (TIP_TEMP, PA3) as well, but according to the schematic it's input only (same contact, but there's a 750K resistor and a reversed amplifier on the way), as it's supposed to measure temperature beetween power surges when the heater is off.
+I am playing on the heater pin (PWM_OUT, PA6), it's probably worth to investigate low power output on the sensor pin (TIP_TEMP, PA3) as well, but according to the schematic it's input only (same contact, but there's a 750K resistor and a reversed amplifier on the way), as it's supposed to measure temperature between power surges when the heater is off.
 
 Display works as I2C SSD1306 128x32 OLED (with 96x16 visible area) and doesn't need a reset pin.
 
