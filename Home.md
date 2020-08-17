@@ -56,7 +56,7 @@ Bluepill| STM32F103C8T6 | 64K | 20K | 2 | 2 | 3 | 37 | LQFP48
 
 ![TS80 vs Bluepill](https://i.imgur.com/LKBbxJy.jpg)
 
-STM32F103 specs: from https://www.st.com/resource/en/datasheet/stm32f103c8.pdf
+STM32F103 specs: https://www.st.com/resource/en/datasheet/stm32f103c8.pdf
 
 Name encoding:
 
