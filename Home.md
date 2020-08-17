@@ -35,6 +35,8 @@ Frequency response:
 
 ![RF](https://i.imgur.com/VVzdNxv.png)
 
+(There's also a second RC-filter after the power mosfet.)
+
 ## Schematic
 
 TS80 Schematic (hosted on http://www.minidso.com/forum.php?mod=viewthread&tid=3208):
