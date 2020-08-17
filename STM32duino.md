@@ -4,6 +4,8 @@ Download Arduino IDE here:
 
 * https://www.arduino.cc/en/main/software
 
+Display works as 128x64 i2c with standard Adafruit_SSD1306 samples without any changes. You just need to install Adafruit_GFX and Adafruit_SSD1306 libraries.
+
 Read STM32duino installation instructions here:
 
 * https://github.com/stm32duino/Arduino_Core_STM32
@@ -70,5 +72,3 @@ void loop() {
   delay(50);
 }
 ```
-
-Display works as 128x64 i2c with standard Adafruit_SSD1306 samples without any changes. You just need to install Adafruit_GFX and Adafruit_SSD1306 libraries.
