@@ -1,26 +1,3 @@
-This basic sketch drives pin PA6 both on Bluepill and TS80:
-
-```c
-// #define LEDPIN     PC13 // Blue Pill LED
-#define LEDPIN     PA6 // PWM_OUT (TS80 heater pin)
-
-extern "C" void SystemClock_Config(void) {
-  // there's no external clock on TS80, we need this handler empty
-}
-
-void setup() {
-  pinMode(LEDPIN, OUTPUT);
-}
-
-void loop() {
-  static uint8_t flag;
-  digitalWrite(LEDPIN, flag ? HIGH : LOW);
-  flag ^= 1;
-  delay(50);
-}
-```
-Display works as 128x64 i2c with standard Adafruit_SSD1306 samples without any changes. You just need to install Adafruit_GFX and Adafruit_SSD1306 libraries.
-
 ## Setup
 
 Download Arduino IDE here:
@@ -30,6 +7,8 @@ Download Arduino IDE here:
 Read STM32duino installation instructions here:
 
 * https://github.com/stm32duino/Arduino_Core_STM32
+
+Display works as 128x64 i2c with standard Adafruit_SSD1306 samples without any changes. You just need to install Adafruit_GFX and Adafruit_SSD1306 libraries.
 
 IDE Settings:
 
@@ -70,4 +49,26 @@ copy %tmpBinFilePath% E:\
 Edit `%LOCALAPPDATA%\Arduino15\packages\STM32\hardware\stm32\1.9.0\platform.txt`:
 ```
 tools.maple_upload.upload.pattern="{path}/{cmd}" {serial.port.file} {upload.altID} {upload.usbID} "{build.path}/{build.project_name}.hex"
+```
+
+This basic sketch drives pin PA6 both on Bluepill and TS80:
+
+```c
+// #define LEDPIN     PC13 // Blue Pill LED
+#define LEDPIN     PA6 // PWM_OUT (TS80 heater pin)
+
+extern "C" void SystemClock_Config(void) {
+  // there's no external clock on TS80, we need this handler empty
+}
+
+void setup() {
+  pinMode(LEDPIN, OUTPUT);
+}
+
+void loop() {
+  static uint8_t flag;
+  digitalWrite(LEDPIN, flag ? HIGH : LOW);
+  flag ^= 1;
+  delay(50);
+}
 ```
