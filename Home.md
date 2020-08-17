@@ -62,9 +62,9 @@ Note there's no DAC on those MCUs:
 
 ![](https://i.imgur.com/UG8OYIR.png)
 
-See http://sim.okawa-denshi.jp/en/CRtool.php
+## RC filter
 
-RC filter:
+According to TS80 schematic there's an RC filters on the PWM_OUT pin (PA6), 10 uF + 4.7K. There's also a second RC-filter after the power mosfet.
 
 ![RC](https://i.imgur.com/No6PpLo.png)
 
@@ -72,7 +72,7 @@ Frequency response:
 
 ![RF](https://i.imgur.com/VVzdNxv.png)
 
-(There's also a second RC-filter after the power mosfet.)
+See http://sim.okawa-denshi.jp/en/CRtool.php
 
 ## Videos
 
