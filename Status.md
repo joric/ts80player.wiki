@@ -1,4 +1,4 @@
-* 2020-08-17 managed to run arduino sketch on TS80 (finally!)
+* 2020-08-17 managed to run arduino sketch on TS80 (finally!) see [[STM32duino]]
 * 2020-08-16 added new video https://youtu.be/0EphCEhBtQM
 * 2019-12-31 turbosound fix, more comments, drafted third release (0.03)
 * 2019-12-30 ported shiru player to c, second release (0.02), https://youtu.be/KgbBdJpSk00
