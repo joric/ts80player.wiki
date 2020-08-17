@@ -35,7 +35,7 @@ TS80 Schematic (hosted on http://www.minidso.com/forum.php?mod=viewthread&tid=32
 
 ## TS80 vs Bluepill
 
-TS80 and Bluepill MCUs are a little bit different, Arduino setup works on Bluepill but hangs on TS80:
+TS80 and Bluepill MCUs are a little bit different, current Arduino IDE setup works on Bluepill but hangs on TS80:
 
 Name| MCU | Flash | SRAM | SPI | I2C | USART | GPIO | Package
 |:--|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:--|
