@@ -15,9 +15,7 @@ I am playing on the heater pin (PWM_OUT, PA6), it's probably worth to investigat
 
 Display works as I2C SSD1306 128x32 OLED (with 96x16 visible area) and doesn't need a reset pin.
 
-TS80 sound is still very garbled, either performance problems or wrong FR (there's ~5Khz RC filter with C=10 nF and R=2.7K). Current limiting resistor (volume knob on the headphones) doesn't help. Probably this is fixable in software.
-
-Also looks like there's no external XTAL on TS80 so frequencies may differ.
+TS80 sound is still very garbled, either performance problems or wrong FR (there's ~5Khz RC filter with C=10 nF and R=2.7K). Current limiting resistor (volume knob on the headphones) doesn't help. Also looks like there's no external XTAL on TS80 so frequencies may differ. Probably fixable in software.
 
 ## Releases
 
