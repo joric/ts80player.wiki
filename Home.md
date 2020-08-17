@@ -27,12 +27,16 @@ TS80 sound is very garbled, either performance problems or wrong frequency respo
 
 MCUs also a little bit different (maybe different XTAL/RAM settings), Arduino setup hangs on TS80:
 
-Name| MCU
+Name| MCU | Flash | RAM | 
 --|--
-TS80| STM32F103T8U6|
-Bluepill| STM32F103C8T6
+TS80| STM32F103T8U6 | 
+Bluepill| STM32F103C8T6 |
 
 ![](https://i.imgur.com/LKBbxJy.jpg)
+
+Specs from https://www.st.com/resource/en/datasheet/stm32f103c8.pdf
+
+![](https://i.imgur.com/78mx4e9.jpg)
 
 ## Videos
 
