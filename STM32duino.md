@@ -18,7 +18,7 @@ Display works as 128x64 i2c with standard Adafruit_SSD1306 samples without any c
 
 ### STM32duino settings
 
-These settings are mostly for TS80 and the default TS80 bootloader (you may download it here: [TS80-Bootloader.hex](https://github.com/Ralim/ts100/blob/master/Development%20Resources/TS80-Bootloader.hex) and flash to the STM32 development board as well).
+These settings are mostly for TS80 and the default TS80 bootloader. If you don't have TS80 you may download the bootloader here: [TS80-Bootloader.hex](https://github.com/Ralim/ts100/blob/master/Development%20Resources/TS80-Bootloader.hex) and flash to the STM32 development board of your choice.
 
 Edit `%LOCALAPPDATA%\Arduino15\packages\STM32\hardware\stm32\1.9.0\boards.txt`:
 ```ini
