@@ -74,7 +74,7 @@ Frequency response:
 
 See http://sim.okawa-denshi.jp/en/CRtool.php
 
-There's also a second RC-filter after the power mosfet.
+There's also apparently a high pass filter after the power mosfet.
 
 ## Videos
 
