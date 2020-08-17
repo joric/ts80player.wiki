@@ -8,7 +8,7 @@ TL;DR: there's [no DAC on STM32F103T8U6](https://i.imgur.com/UG8OYIR.png), it's 
 
 See releases section: https://github.com/joric/ts80player/releases
 
-To upload to TS80, hold button A (closest to the soldering tip), plug in USB, copy one of the .hex files to the USB drive, wait it renames to RDY, let the button go and replug the cable.
+To upload to TS80, hold button A (closest to the soldering tip), plug in USB, copy .hex file to the USB drive, wait it renames to RDY, let the button go and replug the cable.
 
 For the Bluepill, you will need to upload [TS80-Bootloader.hex](https://github.com/Ralim/ts100/blob/master/Development%20Resources/TS80-Bootloader.hex) first, via SWD or UART (user firmware starts from 0x02004000). Use pin B1 for the DFU button (button A), pin A6 for the sound output.
 
