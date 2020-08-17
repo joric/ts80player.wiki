@@ -42,6 +42,8 @@ Name| MCU | Flash | SRAM | SPI | I2C | USART | GPIO | Package
 TS80    | STM32F103T8U6 | 64K | 20K | 1 | 1 | 2 | 26 | VFQFPN36 (U, Small Outline)
 Bluepill| STM32F103C8T6 | 64K | 20K | 2 | 2 | 3 | 37 | LQFP48 (T, Flat Pack)
 
+[STM32F103T]-name, [8]-flash size (4/6/8/B = 16/32/64/128), [U]-package(U/T), [6]-temperature range
+
 From Cube32mx:
 
 ![](https://i.imgur.com/bYuC4kp.png)
