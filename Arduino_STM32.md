@@ -8,10 +8,6 @@ See installation instructions here:
 
 * http://grauonline.de/wordpress/?page_id=1004
 
-Bare metal examples:
-
-* https://github.com/ChrisMicro/BluePillSound
-
 IDE Settings:
 
 * Board: "Generic STM32F1 Series" 
