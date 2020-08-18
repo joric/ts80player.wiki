@@ -24,7 +24,7 @@ There are multiple platforms in the repository, see corresponding articles in th
 
 * [[STM32duino]] - Simple Arduino IDE sketch, works both on TS80 and on Bluepill (in progress)
 * [[STM32Cube]] - Works on Bluepill and TS80, but doesn't sound too well (in progress)
-* [[Arduino_STM32]] - Sigma-Delta example on the unofficial SDK, works on Bluepill just yet
+* [[Arduino_STM32]] - Sigma-Delta example on the unofficial SDK, only works on Bluepill (maybe disable XTAL?)
 
 Currently supported music format is PT3 (AY-8912 music), see [[PT3 player]]. See [[MIDI Player]] for MIDI files.
 
