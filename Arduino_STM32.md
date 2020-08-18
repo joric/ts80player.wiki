@@ -1,13 +1,16 @@
 This unofficial platform by Roger Clark only works on Bluepill, doesn't work with TS80 yet. See [[STM32duino]] for working stuff.
 
-I used it because it works with bare-metal examples:
+Repository:
 
-* http://grauonline.de/wordpress/?page_id=1004
-* https://github.com/ChrisMicro/BluePillSound
+* https://github.com/rogerclarkmelbourne/Arduino_STM32
 
 See installation instructions here:
 
-* https://github.com/rogerclarkmelbourne/Arduino_STM32
+* http://grauonline.de/wordpress/?page_id=1004
+
+Bare metal examples:
+
+* https://github.com/ChrisMicro/BluePillSound
 
 IDE Settings:
 
