@@ -11,7 +11,7 @@ See installation instructions here:
 IDE Settings:
 
 * Board: "Generic STM32F1 Series" 
-* Variant: "STM32F103C8 (20K RAM, 64K FLASH)"
+* Variant: "STM32F103T8 (20K RAM, 64K FLASH)"
 * Upload method: "STM32duino bootloader"
 
 
@@ -30,6 +30,7 @@ I copied files into %USERPROFILE%\Documents\Arduino:
 
 ```ini
 mapleMini.menu.bootloader_version.bootloader20.build.vect=VECT_TAB_ADDR=0x8004000
+genericSTM32F103T.menu.upload_method.DFUUploadMethod.build.vect=VECT_TAB_ADDR=0x8004000
 ```
 
 You also need to change file type to .hex (ts80 bootloader doesn't accept .bin):
