@@ -1,6 +1,8 @@
 This unofficial platform by Roger Clark only works on Bluepill, doesn't work with TS80 yet. See [[STM32duino]] for working stuff.
 
-Repository:
+* https://github.com/joric/ts80player/tree/master/firmware/Arduino_STM32/
+
+## Setup
 
 * https://github.com/rogerclarkmelbourne/Arduino_STM32
 
