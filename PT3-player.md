@@ -1,4 +1,4 @@
-There are a few approaches of how to play 3 or 6-channel AY-8912 music on small MCU's. You could render PSG stream (AY registers, usually 14 bytes at a time at 50 Hz) or you could parse PT3 modules.
+There are a few ways to play 3 or 6-channel AY-8912 music on small MCU's. You could render PSG stream (AY registers, usually 14 bytes at a time at 50 Hz) or you could parse PT3 modules.
 
 ## PT3 players
 
