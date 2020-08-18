@@ -4,4 +4,4 @@ You can try VST plugin by [shiru8bit](https://shiru.untergrund.net) from his [so
 
 * https://shiru.untergrund.net/files/pcspe.zip (VSTi plugin that allows to create the oldschool monophonic PC speaker music, with arpeggios and stuff. Source code included.)
 
-Then you can feed the beeper data output to the [[STM32duino]] sketch.
+Then you can feed the beeper data to the [[STM32duino]] sketch.
