@@ -4,4 +4,4 @@ You can try VST plugin by [shiru8bit](https://shiru.untergrund.net) from his [so
 
 * https://shiru.untergrund.net/files/pcspe.zip (VSTi plugin that allows to create the oldschool monophonic PC speaker music, with arpeggios and stuff. Source code included.)
 
-E.g. for the free [Cakewalk](https://www.cakewalk.com) editor, add path to VST, select channel, select "replace instrument" in the context menu, replace it with PCSPE, use its UI to record beeper data. Then you can feed the beeper data to the [[STM32duino]] sketch.
+E.g. for the free [Cakewalk](https://www.cakewalk.com) editor, add path to VST, select channel, select "Replace Synth" in the context menu, replace it with PCSPE, use its UI to record beeper data. Then you can feed the beeper data to the [[STM32duino]] sketch.
