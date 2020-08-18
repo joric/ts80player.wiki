@@ -1,7 +1,5 @@
 MIDI player is under construction.
 
-## VST plugin
-
 You can try VST plugin by [shiru8bit](https://shiru.untergrund.net) from his [software page](https://shiru.untergrund.net/software.shtml):
 
 * https://shiru.untergrund.net/files/pcspe.zip
