@@ -82,8 +82,6 @@ There's also apparently a high pass filter after the power mosfet.
 [![](http://img.youtube.com/vi/aose7zWV1fM/hqdefault.jpg)](https://youtu.be/aose7zWV1fM)
 
 
-## Videos
-
 ### TS80 Soldering Iron + Audio Player (Merry Xmas!)
 
 [![](http://img.youtube.com/vi/aose7zWV1fM/hqdefault.jpg)](https://youtu.be/aose7zWV1fM)
