@@ -11,8 +11,6 @@ Arduino IDE settings for TS80 (also works for Bluepill):
 * Board: "STM Nucleo F103RB (STLink)"
 * Variant: "Nucleo F103 at 64 MHz"
 
-The "Nucleo F103 at 64 MHz" configuration doesn't initialize external crystal so it doesn't hang on start.
-
 This patch works for TS80 (essentially just modifies offset to 0x4000 and uses hex instead of bin):
 
 ```patch
