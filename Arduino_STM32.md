@@ -105,7 +105,7 @@ The only good result I could get is with [_080_dmaSigmaDelta](https://github.com
 
 Miniware irons don't have XTAL, so firmware just hangs on initialization. There's no weak `SystemClock_Config` handler as with [[STM32duino]], so I used a modified Nucleo_F103rb configuration (this board doesn't have external crystal).
 
-Arduino IDE settings for TS80:
+Arduino IDE settings for TS80 (also works for Bluepill):
 
 * Board: "STM Nucleo F103RB (STLink)"
 * Variant: "Nucleo F103 at 64 MHz"
