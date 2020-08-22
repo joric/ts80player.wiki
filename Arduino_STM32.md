@@ -6,7 +6,7 @@ Uses unofficial STM32 arduino platform by Roger Clark. Relatively easy to set up
 
 Copy repository to %USERPROFILE%\Documents\Arduino\hardware\Arduino_STM32-master, restart Arduino IDE.
 
-IDE Settings:
+IDE Settings for Bluepill:
 
 * Board: "Generic STM32F1 Series" 
 * Variant: "STM32F103C8 (20K RAM, 64K FLASH)"
