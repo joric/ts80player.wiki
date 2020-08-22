@@ -4,7 +4,7 @@ The unofficial platform by Roger Clark.
 
 ## Setup
 
-TL;DR I've just copied files to %USERPROFILE%\Documents\Arduino\hardware\Arduino_STM32-master and it worked.
+Copy repository to %USERPROFILE%\Documents\Arduino\hardware\Arduino_STM32-master, restart Arduino IDE.
 
 IDE Settings:
 
