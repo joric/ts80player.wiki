@@ -1,10 +1,8 @@
 The unofficial platform by Roger Clark.
 
-* https://github.com/joric/ts80player/tree/master/firmware/Arduino_STM32
+* https://github.com/rogerclarkmelbourne/Arduino_STM32
 
 ## Setup
-
-* https://github.com/rogerclarkmelbourne/Arduino_STM32
 
 See installation instructions here:
 
