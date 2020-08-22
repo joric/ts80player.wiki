@@ -15,14 +15,14 @@ Arduino IDE settings for TS80 (also works for Bluepill with TS80 bootloader):
 
 You have to modify ROM offset to 0x4000 and use hex instead of bin:
 
-`STM32F1/boards txt`:
+Edit `STM32F1/boards txt`:
 ```ini
 nucleo_f103rb.upload.tool=maple_upload
 nucleo_f103rb.upload.file_type=hex
 nucleo_f103rb.build.vect=VECT_TAB_ADDR=0x8004000
 ```
 
-`STM32F1/platform.txt`:
+Edit `STM32F1/platform.txt`:
 ```ini
 compiler.elf2hex.flags=-O ihex
 recipe.objcopy.hex.pattern="{compiler.path}{compiler.elf2hex.cmd}" {compiler.elf2hex.flags} {compiler.elf2hex.extra_flags} "{build.path}/{build.project_name}.elf" "{build.path}/{build.project_name}.hex"
@@ -31,12 +31,12 @@ recipe.output.save_file={build.project_name}.{build.variant}.hex
 tools.maple_upload.upload.pattern="{path}/{cmd}" {serial.port.file} {upload.altID} {upload.usbID} "{build.path}/{build.project_name}.hex"
 ```
 
-`STM32F1/variants/nucleo_f103rb/ld/mem-jtag.in`:
+Edit `STM32F1/variants/nucleo_f103rb/ld/mem-jtag.in`:
 ```ini
 rom (rx)  : ORIGIN = 0x08004000, LENGTH = 128K
 ```
 
-`tools/win/maple_upload.bat`:
+Edit `tools/win/maple_upload.bat`:
 ```bat
 set tmpBinFilePath=%4
 set tmpBinFilePath=%tmpBinFilePath:/=\%
