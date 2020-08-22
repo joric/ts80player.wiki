@@ -32,7 +32,7 @@ SDA     |  B7  |  B7
 You could use a cheap Bluepill board for debugging.
 Upload [TS80-Bootloader.hex](https://github.com/Ralim/ts100/blob/master/Development%20Resources/TS80-Bootloader.hex)
 to the Bluepill the usual way, e.g. [via UART](https://github.com/joric/bluetosis/wiki/Uploading).
-Connect B1 to GND for the USB Mass Storage bootloader, use pins B6/B7 for I2C display.
+Connect B1 to GND as button A for resetting into the bootloader, use pins B6/B7 for I2C display.
 You can upload your own firmware in hex format (use 0x08004000 offset and 0x4000 start vector)
 and file extension will change to .RDY.
 You can press reset instead of unplugging USB each time.
