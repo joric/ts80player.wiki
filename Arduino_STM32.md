@@ -8,6 +8,8 @@ See installation instructions here:
 
 * http://grauonline.de/wordpress/?page_id=1004
 
+(TL;DR I've just copied files to %USERPROFILE%\Documents\Arduino\hardware\Arduino_STM32-master and it worked.)
+
 IDE Settings:
 
 * Board: "Generic STM32F1 Series" 
