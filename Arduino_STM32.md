@@ -44,9 +44,8 @@ tools.maple_upload.upload.pattern="{path}/{cmd}" {serial.port.file} {upload.altI
 
 ## Firmware
 
-You can get audio playing examples here:
-
-* https://github.com/ChrisMicro/BluePillSound
+* https://github.com/joric/ts80player/tree/master/firmware/Arduino_STM32 (this repository)
+* https://github.com/ChrisMicro/BluePillSound (audio examples I used)
 
 It's possible to remap sound pin from B0 to A6 (TS80 tip pin):
 
