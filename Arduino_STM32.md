@@ -19,10 +19,10 @@ IDE Settings:
 ## Issues
 
 Miniware irons don't have any external XTAL, so firmware just hangs on initialization. With stm32duino I can just skip clock initialization like so it runs fine:
-
+```cpp
 extern "C" void SystemClock_Config(void) {
 }
-
+```
 Maybe it could work with Nucleo_F103rb configuration.
 
 * https://github.com/rogerclarkmelbourne/Arduino_STM32/issues/426#issuecomment-678579581
