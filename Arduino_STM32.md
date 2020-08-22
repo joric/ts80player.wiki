@@ -297,10 +297,10 @@ index 61368ce..902b7a2 100644
  #define USER_ADDR_RAM 0x20000C00
  extern char __text_start__;
 diff --git a/Arduino_STM32-master-orig/tools/win/maple_upload.bat b/Arduino_STM32-master/tools/win/maple_upload.bat
-index 7d59bf5..4e14692 100644
+index 7d59bf5..9ee34a8 100644
 --- a/Arduino_STM32-master-orig/tools/win/maple_upload.bat
 +++ b/Arduino_STM32-master/tools/win/maple_upload.bat
-@@ -1,18 +1,6 @@
+@@ -1,18 +1,5 @@
 -@echo off
 -rem: Note %~dp0 get path of this batch file
 -rem: Need to change drive if My Documents is on a drive other than C:
@@ -320,12 +320,12 @@ index 7d59bf5..4e14692 100644
 -
 -:comPortFound
 +@echo off
-+rem file path is %4 in STM32duino, %3 in Arduino_STM32
 +set tmpBinFilePath=%4
 +set tmpBinFilePath=%tmpBinFilePath:/=\%
 +echo COPY %tmpBinFilePath% E:\
 +copy %tmpBinFilePath% E:\
 \ No newline at end of file
+
 ```
 
 ## References
