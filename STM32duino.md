@@ -47,7 +47,9 @@ echo COPY %tmpBinFilePath% E:\
 copy %tmpBinFilePath% E:\
 ```
 
-## Sample sketch
+## Firmware
+
+* https://github.com/joric/ts80player/tree/master/firmware/Arduino_STM32
 
 This basic sketch drives pin PA6 both on Bluepill and TS80:
 
