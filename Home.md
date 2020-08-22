@@ -16,6 +16,8 @@ TS80 still sounds pretty bad, either performance or schematic issues (there's ~5
 * MMA8652FC (3-Axis, 12-bit Digital Accelerometer)
 * SSD1306 (White 96x16 OLED Display)
 
+## Pinout
+
 Pin Name|TS100 | TS80
 :-------|:----:|:----:
 KEY_A   |  A9  |  B1
