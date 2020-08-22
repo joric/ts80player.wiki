@@ -117,7 +117,7 @@ extern "C" void SystemClock_Config(void) {
 }
 ```
 
-With Arduino_STM32 I had to use a modified Nucleo_F103rb configuration:
+But it doesn't affect Arduino_STM32 at all. With Arduino_STM32 I had to use a modified Nucleo_F103rb configuration:
 
 * Board: "STM Nucleo F103RB (STLink)"
 * Variant: "Nucleo F103 at 64 MHz"
