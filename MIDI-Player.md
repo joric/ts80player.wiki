@@ -1,4 +1,4 @@
-MIDI player is under construction. You can try PCSPE VSTi plugin by [shiru8bit](https://shiru.untergrund.net) from his [software page](https://shiru.untergrund.net/software.shtml) to convert MIDI for TS80.
+MIDI player is in progress. You can try PCSPE VSTi plugin by [shiru8bit](https://shiru.untergrund.net) from his [software page](https://shiru.untergrund.net/software.shtml) to convert MIDI for TS80.
 
 ## PCSPE VSTi plugin
 
