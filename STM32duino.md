@@ -1,18 +1,10 @@
 This is the official STM32 Arduino platform, the easiest way to start. And it works with TS80!
 
-* https://github.com/joric/ts80player/tree/master/firmware/STM32duino
+* https://github.com/stm32duino/Arduino_Core_STM32
 
 ## Setup
 
-Download Arduino IDE here:
-
-* https://www.arduino.cc/en/main/software
-
-Read STM32duino installation instructions here:
-
-* https://github.com/stm32duino/Arduino_Core_STM32
-
-TL;DR: add this URL to File-Preferences-Additional Boards Manager URL (separate URLs with a comma):
+Add this URL to File-Preferences-Additional Boards Manager URL (separate URLs with a comma):
 
 * https://github.com/stm32duino/BoardManagerFiles/raw/master/STM32/package_stm_index.json
 
