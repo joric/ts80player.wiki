@@ -5,3 +5,8 @@ MIDI player is under construction. You can try VST plugin by [shiru8bit](https:/
 E.g. for the free [Cakewalk](https://www.cakewalk.com) editor, add PCSPE path to VST instruments, load MIDI file, select track, select "Replace Synth" in the track context menu, replace it with PCSPE, use its UI ("Log start") to record beeper data (you can select .h format in the file save dialog). Then you can feed the beeper data to the [[STM32duino]] sketch.
 
 See https://github.com/joric/ts80player/tree/master/firmware/STM32duino/ts80midi
+
+## References
+
+* https://shiru.untergrund.net/software.shtml
+* https://github.com/olemb/nanomidi (very minimal MIDI parser in C, could be useful)
