@@ -4,7 +4,7 @@ Uses unofficial STM32 arduino platform by Roger Clark. Relatively easy to set up
 
 ## Setup
 
-Copy Arduino_STM32 repository to %USERPROFILE%\Documents\Arduino\hardware\Arduino_STM32-master, restart Arduino IDE.
+Copy Arduino_STM32 repository to %USERPROFILE%\Documents\Arduino\hardware\Arduino_STM32-master, restart IDE.
 
 Miniware irons don't have XTAL, so firmware just hangs on initialization. There's no weak `SystemClock_Config` handler as with [[STM32duino]], so I used a modified Nucleo_F103rb configuration (this board doesn't have external crystal).
 
