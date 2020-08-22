@@ -15,7 +15,7 @@ Arduino IDE settings for TS80 (also works for Bluepill with TS80 bootloader):
 
 ### Bootloader settings
 
-You also have to modify ROM offset to 0x4000 and use hex instead of bin:
+You have to modify ROM offset to 0x4000 and use hex instead of bin:
 
 Edit `STM32F1/boards txt`:
 ```ini
