@@ -107,13 +107,7 @@ The only good result I could get is with [_080_dmaSigmaDelta](https://github.com
 
 ## TS80 configuration
 
-Miniware irons don't have any external XTAL, so firmware just hangs on initialization. With [[STM32duino]] I can just skip clock initialization like so it runs fine:
-```cpp
-extern "C" void SystemClock_Config(void) {
-}
-```
-
-But it doesn't affect Arduino_STM32 at all. With Arduino_STM32 I had to use a modified Nucleo_F103rb configuration:
+Miniware irons don't have any external XTAL, so firmware just hangs on initialization. There's no weak SystemClock_Config handler as With [[STM32duino]], so I used a modified Nucleo_F103rb configuration.
 
 * Board: "STM Nucleo F103RB (STLink)"
 * Variant: "Nucleo F103 at 64 MHz"
