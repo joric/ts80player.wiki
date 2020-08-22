@@ -6,7 +6,7 @@ This unofficial platform by Roger Clark only works on Bluepill, doesn't work wit
 
 * https://github.com/rogerclarkmelbourne/Arduino_STM32/issues/426#issuecomment-678579581
 * https://github.com/joric/ts80player/wiki/Arduino_STM32
-https://github.com/Ralim/ts100/issues/630#issuecomment-675606359
+* https://github.com/Ralim/ts100/issues/630#issuecomment-675606359
 
 Miniware irons don't have any external XTAL, so firmware just hangs on initialization. With stm32duino I can just skip clock initialization like so it runs fine:
 
