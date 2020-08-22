@@ -27,9 +27,11 @@ Edit `%LOCALAPPDATA%\Arduino15\packages\STM32\hardware\stm32\1.9.0\boards.txt`:
 ```ini
 build.preferred_out_format=hex
 ```
+
 Edit `%LOCALAPPDATA%\Arduino15\packages\STM32\hardware\stm32\1.9.0\platform.txt`:
 ```ini
 GenF1.menu.upload_method.dfu2Method.build.flash_offset=0x4000
+tools.maple_upload.upload.pattern="{path}/{cmd}" {serial.port.file} {upload.altID} {upload.usbID} "{build.path}/{build.project_name}.hex"
 ```
 
 Use Sketch->Export Compiled binary to save hex in the sketch folder. Upload via USB drive bootloader, make sure it renames to RDY, power cycle the iron.
@@ -39,17 +41,10 @@ Semi-automatic uploading with TS80 bootloader is also possible, just edit upload
 Edit `%LOCALAPPDATA%\Arduino15\packages\STM32\tools\STM32Tools\1.4.0\tools\win\maple_upload.bat`:
 
 ```bat
-@echo off
-rem file path is %4 in STM32duino, %3 in Arduino_STM32
 set tmpBinFilePath=%4
 set tmpBinFilePath=%tmpBinFilePath:/=\%
 echo COPY %tmpBinFilePath% E:\
 copy %tmpBinFilePath% E:\
-```
-
-Edit `%LOCALAPPDATA%\Arduino15\packages\STM32\hardware\stm32\1.9.0\platform.txt`:
-```
-tools.maple_upload.upload.pattern="{path}/{cmd}" {serial.port.file} {upload.altID} {upload.usbID} "{build.path}/{build.project_name}.hex"
 ```
 
 ## Sample sketch
