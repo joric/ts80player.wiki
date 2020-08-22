@@ -1,4 +1,4 @@
-Uses unofficial STM32 arduino platform by Roger Clark. Relatively easy to set up and the best sound quality so far.
+Uses unofficial STM32 arduino platform by Roger Clark. Relatively easy to set up and the best sound quality yet.
 
 * https://github.com/rogerclarkmelbourne/Arduino_STM32
 
