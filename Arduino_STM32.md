@@ -232,7 +232,7 @@ diff -ru Arduino_STM32-master-orig/tools/win/maple_upload.bat Arduino_STM32-mast
 
 ## Issues
 
-writeDac() examples turn off OLED, because they write to all A registers and writing 0 to A15 hits OLED reset, need a proper mask:
+writeDac() examples turn off OLED, because they write to all A registers and writing 0 to A15 hits OLED reset, needs some kind of a mask:
 ```diff
 -DmaBuffer[n] = 0;
 +DmaBuffer[n] = 0xff;
