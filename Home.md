@@ -34,9 +34,7 @@ Upload [TS80-Bootloader.hex](https://github.com/Ralim/ts100/blob/master/Developm
 to the Bluepill the usual way, e.g. [via UART](https://github.com/joric/bluetosis/wiki/Uploading).
 Connect B1 to GND as button A for resetting into the bootloader, use pins B6/B7 for I2C display.
 You can upload your own firmware in hex format (use 0x08004000 offset and 0x4000 start vector)
-and file extension will change to .RDY.
-You can press reset instead of unplugging USB each time.
-Stock TS80 firmware works as well.
+and file extension will change to .RDY. Stock TS80 firmware works as well.
 
 ![](https://i.imgur.com/1jMHb4J.jpg)
 
