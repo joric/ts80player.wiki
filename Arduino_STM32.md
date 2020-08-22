@@ -17,15 +17,12 @@ IDE Settings for Bluepill:
 
 I edited Maple bootloader 2.0 configuration for start vectors. You can also try adding your own.
 
-I copied files into %USERPROFILE%\Documents\Arduino\hardware\Arduino_STM32-master:
-
-**bootloader_20.ld**
+Edit `bootloader_20.ld`:
 ```ini
   rom (rx)  : ORIGIN = 0x08004000, LENGTH = 47K
 ```
 
-**boards.txt**
-
+Edit `boards.txt`:
 ```ini
 mapleMini.menu.bootloader_version.bootloader20.build.vect=VECT_TAB_ADDR=0x8004000
 genericSTM32F103C.menu.upload_method.DFUUploadMethod.build.vect=VECT_TAB_ADDR=0x8004000
@@ -33,7 +30,7 @@ genericSTM32F103C.menu.upload_method.DFUUploadMethod.build.vect=VECT_TAB_ADDR=0x
 
 You also need to change file type to .hex (ts80 bootloader doesn't accept .bin):
 
-**platform txt**
+Edit `platform txt`:
 ```ini
 compiler.elf2hex.flags=-O ihex
 ...
