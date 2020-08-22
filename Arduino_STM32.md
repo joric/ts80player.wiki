@@ -123,6 +123,42 @@ diff -ru Arduino_STM32-master-orig/tools/win/maple_upload.bat Arduino_STM32-mast
 
 ```
 
+
+## Bluepill configuration (obsolete)
+
+Arduino IDE Settings for Bluepill:
+
+* Board: "Generic STM32F1 Series" 
+* Variant: "STM32F103C8 (20K RAM, 64K FLASH)"
+* Upload method: "STM32duino bootloader"
+
+I edited Maple bootloader 2.0 configuration for start vectors. You can also try adding your own.
+
+Edit `bootloader_20.ld`:
+```ini
+  rom (rx)  : ORIGIN = 0x08004000, LENGTH = 47K
+```
+
+Edit `boards.txt`:
+```ini
+mapleMini.menu.bootloader_version.bootloader20.build.vect=VECT_TAB_ADDR=0x8004000
+genericSTM32F103C.menu.upload_method.DFUUploadMethod.build.vect=VECT_TAB_ADDR=0x8004000
+```
+
+You also need to change file type to .hex (ts80 bootloader doesn't accept .bin):
+
+Edit `platform txt`:
+```ini
+compiler.elf2hex.flags=-O ihex
+...
+recipe.objcopy.hex.pattern="{compiler.path}{compiler.elf2hex.cmd}" {compiler.elf2hex.flags} {compiler.elf2hex.extra_flags} "{build.path}/{build.project_name}.elf" "{build.path}/{build.project_name}.hex"
+...
+recipe.output.tmp_file={build.project_name}.hex
+recipe.output.save_file={build.project_name}.{build.variant}.hex
+...
+tools.maple_upload.upload.pattern="{path}/{cmd}" {serial.port.file} {upload.altID} {upload.usbID} "{build.path}/{build.project_name}.hex"
+```
+
 ## Firmware
 
 * https://github.com/joric/ts80player/tree/master/firmware/Arduino_STM32 (this repository)
@@ -181,42 +217,6 @@ void writeDac( uint32_t sollwert )
 }
 ```
 The only good result I could get is with [_080_dmaSigmaDelta](https://github.com/ChrisMicro/BluePillSound/tree/master/_080_dmaSigmaDelta) sample, the "fast" and "buffered" dma versions had terrible garbled sound. It heavily depends on hardware, try `DMABUFFERLENGTH 32` for the 44100 sample rate when writing directly to dma as `writeDac(amp)`. Samples should be converted to 8-bit mono.
-
-
-## Bluepill configuration (obsolete)
-
-Arduino IDE Settings for Bluepill:
-
-* Board: "Generic STM32F1 Series" 
-* Variant: "STM32F103C8 (20K RAM, 64K FLASH)"
-* Upload method: "STM32duino bootloader"
-
-I edited Maple bootloader 2.0 configuration for start vectors. You can also try adding your own.
-
-Edit `bootloader_20.ld`:
-```ini
-  rom (rx)  : ORIGIN = 0x08004000, LENGTH = 47K
-```
-
-Edit `boards.txt`:
-```ini
-mapleMini.menu.bootloader_version.bootloader20.build.vect=VECT_TAB_ADDR=0x8004000
-genericSTM32F103C.menu.upload_method.DFUUploadMethod.build.vect=VECT_TAB_ADDR=0x8004000
-```
-
-You also need to change file type to .hex (ts80 bootloader doesn't accept .bin):
-
-Edit `platform txt`:
-```ini
-compiler.elf2hex.flags=-O ihex
-...
-recipe.objcopy.hex.pattern="{compiler.path}{compiler.elf2hex.cmd}" {compiler.elf2hex.flags} {compiler.elf2hex.extra_flags} "{build.path}/{build.project_name}.elf" "{build.path}/{build.project_name}.hex"
-...
-recipe.output.tmp_file={build.project_name}.hex
-recipe.output.save_file={build.project_name}.{build.variant}.hex
-...
-tools.maple_upload.upload.pattern="{path}/{cmd}" {serial.port.file} {upload.altID} {upload.usbID} "{build.path}/{build.project_name}.hex"
-```
 
 ## Issues
 
