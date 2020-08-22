@@ -240,6 +240,8 @@ writeDac() examples turn off OLED, because they apparently write 0 (GND) to A15 
 +DmaBuffer[n] = 0xff ^ PORTA_PINMASK; // this doesn't reset OLED
 ```
 
+DMA examples apparently write all 16 pins in a bank, so it needs to be dealt with as well.
+
 ## References
 
 * https://github.com/rogerclarkmelbourne/Arduino_STM32/issues/426#issuecomment-678579581
