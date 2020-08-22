@@ -6,7 +6,7 @@ This VSTi plugin allows to create the oldschool monophonic PC speaker music, wit
 
 * https://shiru.untergrund.net/files/pcspe.zip
 
-### Cakewalk
+### Cakewalk setup
 
 * https://www.cakewalk.com
 
