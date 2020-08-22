@@ -111,7 +111,7 @@ The only good result I could get is with `_080_dmaSigmaDelta` sample, the "fast"
 
 ## TS80 configuration
 
-Miniware irons don't have any external XTAL, so firmware just hangs on initialization. With stm32duino I can just skip clock initialization like so it runs fine:
+Miniware irons don't have any external XTAL, so firmware just hangs on initialization. With [[STM32duino]] I can just skip clock initialization like so it runs fine:
 ```cpp
 extern "C" void SystemClock_Config(void) {
 }
