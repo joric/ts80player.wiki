@@ -10,6 +10,16 @@ Display works as I2C SSD1306 128x32 OLED (with 96x16 visible area) and doesn't n
 
 TS80 still sounds pretty bad, either performance or schematic issues (there's ~5Khz RC filter with C=10 nF and R=2.7K). Current limiting resistor (volume knob) doesn't help. Also there's no external XTAL on TS80 so frequencies might be off.
 
+## Players
+
+There are multiple platforms in the repository, see corresponding articles in this wiki:
+
+* [[STM32duino]] - Simple Arduino IDE sketch, works both on TS80 and on Bluepill (in progress)
+* [[STM32Cube]] - Works on Bluepill and TS80, but doesn't sound too well (in progress)
+* [[Arduino_STM32]] - Sigma-Delta example, unofficial SDK, works on TS80 with a modified Nucleo configuration
+
+Currently supported music format is PT3 (AY-8912 music), see [[PT3 player]]. See [[MIDI Player]] for MIDI files.
+
 ## Hardware
 
 * STM32F103T8U6 (ARM Cortex M3, clock frequency 72 MHz, 20K RAM, 64K FLASH)
@@ -48,16 +58,6 @@ See releases section: https://github.com/joric/ts80player/releases
 To upload to TS80, hold button A (closest to the soldering tip), plug in USB, let the button go, copy .hex file to the USB drive, wait it renames to RDY, replug the cable.
 
 For the Bluepill, you will need to upload [TS80-Bootloader.hex](https://github.com/Ralim/ts100/blob/master/Development%20Resources/TS80-Bootloader.hex) first, via SWD or UART (user firmware will start from 0x02004000). Use pin B1 for the DFU button (button A), pin A6 for the sound output.
-
-## Players
-
-There are multiple platforms in the repository, see corresponding articles in this wiki:
-
-* [[STM32duino]] - Simple Arduino IDE sketch, works both on TS80 and on Bluepill (in progress)
-* [[STM32Cube]] - Works on Bluepill and TS80, but doesn't sound too well (in progress)
-* [[Arduino_STM32]] - Sigma-Delta example, unofficial SDK, works on TS80 with a modified Nucleo configuration
-
-Currently supported music format is PT3 (AY-8912 music), see [[PT3 player]]. See [[MIDI Player]] for MIDI files.
 
 ## Schematic
 
