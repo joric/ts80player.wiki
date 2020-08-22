@@ -4,11 +4,7 @@ The unofficial platform by Roger Clark.
 
 ## Setup
 
-See installation instructions here:
-
-* http://grauonline.de/wordpress/?page_id=1004
-
-(TL;DR I've just copied files to %USERPROFILE%\Documents\Arduino\hardware\Arduino_STM32-master and it worked.)
+TL;DR I've just copied files to %USERPROFILE%\Documents\Arduino\hardware\Arduino_STM32-master and it worked.
 
 IDE Settings:
 
