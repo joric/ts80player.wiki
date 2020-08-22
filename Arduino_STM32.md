@@ -117,9 +117,6 @@ extern "C" void SystemClock_Config(void) {
 }
 ```
 
-* https://github.com/rogerclarkmelbourne/Arduino_STM32/issues/426#issuecomment-678579581
-* https://github.com/Ralim/ts100/issues/630#issuecomment-675606359
-
 With Arduino_STM32 I had to use a modified Nucleo_F103rb configuration:
 
 * Board: "STM Nucleo F103RB (STLink)"
@@ -330,3 +327,8 @@ index 7d59bf5..4e14692 100644
 +copy %tmpBinFilePath% E:\
 \ No newline at end of file
 ```
+
+## References
+
+* https://github.com/rogerclarkmelbourne/Arduino_STM32/issues/426#issuecomment-678579581
+* https://github.com/Ralim/ts100/issues/630#issuecomment-675606359
