@@ -120,9 +120,9 @@ extern "C" void SystemClock_Config(void) {
 But it doesn't affect Arduino_STM32 at all. With Arduino_STM32 I had to use a modified Nucleo_F103rb configuration:
 
 * Board: "STM Nucleo F103RB (STLink)"
-* Variant: "Nucleo F103 at 64 MHz"
+* Variant: "Nucleo F103 at 64 MHz" (this one doesn't have external crystal so it doesn't hang)
 
-This patch works for TS80 (essentially just modify offset to 0x4000 and use hex instead of bin):
+This patch works for TS80 (essentially just modifies offset to 0x4000 and uses hex instead of bin):
 
 ```patch
 diff -ru Arduino_STM32-master-orig/STM32F1/boards.txt Arduino_STM32-master/STM32F1/boards.txt
