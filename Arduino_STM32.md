@@ -16,17 +16,6 @@ IDE Settings:
 * Variant: "STM32F103C8 (20K RAM, 64K FLASH)"
 * Upload method: "STM32duino bootloader"
 
-## Issues
-
-Miniware irons don't have any external XTAL, so firmware just hangs on initialization. With stm32duino I can just skip clock initialization like so it runs fine:
-```cpp
-extern "C" void SystemClock_Config(void) {
-}
-```
-Maybe it could work with a modified Nucleo_F103rb configuration.
-
-* https://github.com/rogerclarkmelbourne/Arduino_STM32/issues/426#issuecomment-678579581
-* https://github.com/Ralim/ts100/issues/630#issuecomment-675606359
 
 ## Building
 
@@ -122,9 +111,16 @@ The only good result I could get is with `_080_dmaSigmaDelta` sample, the "fast"
 
 ## TS80 configuration
 
-TS80 doesn't have any external crystal, so I had to use nucleo configuration.
+Miniware irons don't have any external XTAL, so firmware just hangs on initialization. With stm32duino I can just skip clock initialization like so it runs fine:
+```cpp
+extern "C" void SystemClock_Config(void) {
+}
+```
 
-Arduino IDE configuration:
+* https://github.com/rogerclarkmelbourne/Arduino_STM32/issues/426#issuecomment-678579581
+* https://github.com/Ralim/ts100/issues/630#issuecomment-675606359
+
+With Arduino_STM32 I had to use a modified Nucleo_F103rb configuration:
 
 * Board: "STM Nucleo F103RB (STLink)"
 * Variant: "Nucleo F103 at 64 MHz"
