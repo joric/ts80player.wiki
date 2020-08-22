@@ -8,7 +8,7 @@ Copy Arduino_STM32 repository to %USERPROFILE%\Documents\Arduino\hardware\Arduin
 
 Miniware irons don't have XTAL, and there's no weak `SystemClock_Config` handler as in [[STM32duino]], so I used a modified Nucleo_F103rb configuration (this board doesn't have external crystal as well).
 
-Arduino IDE settings for TS80 (also works for Bluepill with TS80 bootloader):
+Arduino IDE settings for TS80 (also works for Bluepill with [TS80 bootloader](https://github.com/Ralim/ts100/blob/master/Development%20Resources/TS80-Bootloader.hex)):
 
 * Board: "STM Nucleo F103RB (STLink)"
 * Variant: "Nucleo F103 at 64 MHz"
