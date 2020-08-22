@@ -125,16 +125,15 @@ But it doesn't affect Arduino_STM32 at all. With Arduino_STM32 I had to use a mo
 This patch works for TS80 (still turns off OLED for some reason, in DMA mode):
 
 ```patch
-diff --git a/Arduino_STM32-master-orig/STM32F1/boards.txt b/Arduino_STM32-master/STM32F1/boards.txt
-index d9be235..d7aadc1 100644
---- a/Arduino_STM32-master-orig/STM32F1/boards.txt
+diff --git "a/C:\\Downloads\\Arduino_STM32-master-orig/STM32F1/boards.txt" b/Arduino_STM32-master/STM32F1/boards.txt
+index d9be235..d4490c3 100644
+--- "a/C:\\Downloads\\Arduino_STM32-master-orig/STM32F1/boards.txt"
 +++ b/Arduino_STM32-master/STM32F1/boards.txt
-@@ -266,12 +266,13 @@ microduino32_flash.menu.opt.ogstd.build.flags.ldspecs=
+@@ -266,12 +266,12 @@ microduino32_flash.menu.opt.ogstd.build.flags.ldspecs=
  ##############################################################
  nucleo_f103rb.name=STM Nucleo F103RB (STLink)
  
 -nucleo_f103rb.upload.tool=stlink_upload
-+# nucleo_f103rb.upload.tool=stlink_upload
 +nucleo_f103rb.upload.tool=maple_upload
  nucleo_f103rb.upload.protocol=maple_dfu
  nucleo_f103rb.upload.maximum_size=108000
@@ -145,22 +144,18 @@ index d9be235..d7aadc1 100644
  nucleo_f103rb.upload.params.quiet=no
  
  nucleo_f103rb.upload.usbID=1EAF:0003
-@@ -288,7 +289,11 @@ nucleo_f103rb.build.density=STM32_MEDIUM_DENSITY
+@@ -288,7 +288,7 @@ nucleo_f103rb.build.density=STM32_MEDIUM_DENSITY
  nucleo_f103rb.build.error_led_port=GPIOB
  nucleo_f103rb.build.error_led_pin=1
  nucleo_f103rb.build.gcc_ver=gcc-arm-none-eabi-4.8.3-2014q1
 -nucleo_f103rb.build.vect=VECT_TAB_ADDR=0x8000000
 +nucleo_f103rb.build.vect=VECT_TAB_ADDR=0x8004000
-+
-+
-+nucleo_f103rb.menu.bootloader_version.bootloader20.build.vect=VECT_TAB_ADDR=0x8004000
-+nucleo_f103rb.menu.upload_method.DFUUploadMethod.build.vect=VECT_TAB_ADDR=0x8004000
  
  ## internal oscillator (HSI), running at 64 MHz
  nucleo_f103rb.menu.device_variant.NucleoF103_HSI=Nucleo F103 @ 64 MHz
-diff --git a/Arduino_STM32-master-orig/STM32F1/platform.txt b/Arduino_STM32-master/STM32F1/platform.txt
+diff --git "a/C:\\Downloads\\Arduino_STM32-master-orig/STM32F1/platform.txt" b/Arduino_STM32-master/STM32F1/platform.txt
 index 0f51c6c..8acb634 100644
---- a/Arduino_STM32-master-orig/STM32F1/platform.txt
+--- "a/C:\\Downloads\\Arduino_STM32-master-orig/STM32F1/platform.txt"
 +++ b/Arduino_STM32-master/STM32F1/platform.txt
 @@ -27,7 +27,7 @@ compiler.ar.cmd=arm-none-eabi-ar
  compiler.ar.flags=rcs
@@ -200,51 +195,9 @@ index 0f51c6c..8acb634 100644
  
  #Added tool for generic STM32 upload via serial to Serial Port 1 (pins PA9 and PA10) - note. Boot0 line needs to high on board reset to enable upload via serial
  # at the end up the upload the program is automatically run, without the board being reset
-diff --git a/Arduino_STM32-master-orig/STM32F1/variants/nucleo_f103rb/ld/flash_c8.ld b/Arduino_STM32-master/STM32F1/variants/nucleo_f103rb/ld/flash_c8.ld
-index d34736b..be62722 100644
---- a/Arduino_STM32-master-orig/STM32F1/variants/nucleo_f103rb/ld/flash_c8.ld
-+++ b/Arduino_STM32-master/STM32F1/variants/nucleo_f103rb/ld/flash_c8.ld
-@@ -18,8 +18,8 @@
- 
- MEMORY
- {
--  ram (rwx) : ORIGIN = 0x20000C00, LENGTH = 17K
--  rom (rx)  : ORIGIN = 0x08005000, LENGTH = 44K
-+  ram (rwx) : ORIGIN = 0x20000000, LENGTH = 17K
-+  rom (rx)  : ORIGIN = 0x08004000, LENGTH = 44K
- }
- 
- 
-diff --git a/Arduino_STM32-master-orig/STM32F1/variants/nucleo_f103rb/ld/jtag_c8.ld b/Arduino_STM32-master/STM32F1/variants/nucleo_f103rb/ld/jtag_c8.ld
-index d32be36..f20ea58 100644
---- a/Arduino_STM32-master-orig/STM32F1/variants/nucleo_f103rb/ld/jtag_c8.ld
-+++ b/Arduino_STM32-master/STM32F1/variants/nucleo_f103rb/ld/jtag_c8.ld
-@@ -22,8 +22,8 @@
- /*INCLUDE mem-jtag.inc*/
- MEMORY
- {
--  ram (rwx) : ORIGIN = 0x20000C00, LENGTH = 20K
--  rom (rx)  : ORIGIN = 0x08005000, LENGTH = 64K
-+  ram (rwx) : ORIGIN = 0x20000000, LENGTH = 20K
-+  rom (rx)  : ORIGIN = 0x08004000, LENGTH = 64K
- }
- 
- 
-diff --git a/Arduino_STM32-master-orig/STM32F1/variants/nucleo_f103rb/ld/mem-flash.inc b/Arduino_STM32-master/STM32F1/variants/nucleo_f103rb/ld/mem-flash.inc
-index a9091ca..9556f5b 100644
---- a/Arduino_STM32-master-orig/STM32F1/variants/nucleo_f103rb/ld/mem-flash.inc
-+++ b/Arduino_STM32-master/STM32F1/variants/nucleo_f103rb/ld/mem-flash.inc
-@@ -1,5 +1,5 @@
- MEMORY
- {
--  ram (rwx) : ORIGIN = 0x20000C00, LENGTH = 17K
--  rom (rx)  : ORIGIN = 0x08005000, LENGTH = 108K
-+  ram (rwx) : ORIGIN = 0x20000000, LENGTH = 17K
-+  rom (rx)  : ORIGIN = 0x08004000, LENGTH = 108K
- }
-diff --git a/Arduino_STM32-master-orig/STM32F1/variants/nucleo_f103rb/ld/mem-jtag.inc b/Arduino_STM32-master/STM32F1/variants/nucleo_f103rb/ld/mem-jtag.inc
+diff --git "a/C:\\Downloads\\Arduino_STM32-master-orig/STM32F1/variants/nucleo_f103rb/ld/mem-jtag.inc" b/Arduino_STM32-master/STM32F1/variants/nucleo_f103rb/ld/mem-jtag.inc
 index 20fbec0..8cc429d 100644
---- a/Arduino_STM32-master-orig/STM32F1/variants/nucleo_f103rb/ld/mem-jtag.inc
+--- "a/C:\\Downloads\\Arduino_STM32-master-orig/STM32F1/variants/nucleo_f103rb/ld/mem-jtag.inc"
 +++ b/Arduino_STM32-master/STM32F1/variants/nucleo_f103rb/ld/mem-jtag.inc
 @@ -1,5 +1,5 @@
  MEMORY
@@ -253,54 +206,11 @@ index 20fbec0..8cc429d 100644
 -  rom (rx)  : ORIGIN = 0x08000000, LENGTH = 128K
 +  rom (rx)  : ORIGIN = 0x08004000, LENGTH = 128K
  }
-diff --git a/Arduino_STM32-master-orig/STM32F1/variants/nucleo_f103rb/ld/mem-ram.inc b/Arduino_STM32-master/STM32F1/variants/nucleo_f103rb/ld/mem-ram.inc
-index f02453b..d464c74 100644
---- a/Arduino_STM32-master-orig/STM32F1/variants/nucleo_f103rb/ld/mem-ram.inc
-+++ b/Arduino_STM32-master/STM32F1/variants/nucleo_f103rb/ld/mem-ram.inc
-@@ -1,5 +1,5 @@
- MEMORY
- {
--  ram (rwx) : ORIGIN = 0x20000C00, LENGTH = 17K
--  rom (rx)  : ORIGIN = 0x08005000, LENGTH = 0K
-+  ram (rwx) : ORIGIN = 0x20000000, LENGTH = 17K
-+  rom (rx)  : ORIGIN = 0x08004000, LENGTH = 0K
- }
-diff --git a/Arduino_STM32-master-orig/STM32F1/variants/nucleo_f103rb/ld/ram_c8.ld b/Arduino_STM32-master/STM32F1/variants/nucleo_f103rb/ld/ram_c8.ld
-index 71e081e..f0f53f8 100644
---- a/Arduino_STM32-master-orig/STM32F1/variants/nucleo_f103rb/ld/ram_c8.ld
-+++ b/Arduino_STM32-master/STM32F1/variants/nucleo_f103rb/ld/ram_c8.ld
-@@ -16,8 +16,8 @@
- /*INCLUDE mem-ram.inc*/
- MEMORY
- {
--  ram (rwx) : ORIGIN = 0x20000C00, LENGTH = 17K
--  rom (rx)  : ORIGIN = 0x08005000, LENGTH = 0
-+  ram (rwx) : ORIGIN = 0x20000000, LENGTH = 17K
-+  rom (rx)  : ORIGIN = 0x08004000, LENGTH = 0
- }
- 
- 
-diff --git a/Arduino_STM32-master-orig/STM32F1/variants/nucleo_f103rb/wirish/boards.cpp b/Arduino_STM32-master/STM32F1/variants/nucleo_f103rb/wirish/boards.cpp
-index 61368ce..902b7a2 100644
---- a/Arduino_STM32-master-orig/STM32F1/variants/nucleo_f103rb/wirish/boards.cpp
-+++ b/Arduino_STM32-master/STM32F1/variants/nucleo_f103rb/wirish/boards.cpp
-@@ -147,9 +147,9 @@ static void setup_clocks(void) {
-  * at the Flash base address, 0x08000000.
-  */
- #if defined(BOOTLOADER_maple)
--	#define USER_ADDR_ROM 0x08005000
-+	#define USER_ADDR_ROM 0x08004000
- #else
--	#define USER_ADDR_ROM 0x08000000
-+	#define USER_ADDR_ROM 0x08004000
- #endif
- #define USER_ADDR_RAM 0x20000C00
- extern char __text_start__;
-diff --git a/Arduino_STM32-master-orig/tools/win/maple_upload.bat b/Arduino_STM32-master/tools/win/maple_upload.bat
-index 7d59bf5..9ee34a8 100644
---- a/Arduino_STM32-master-orig/tools/win/maple_upload.bat
+diff --git "a/C:\\Downloads\\Arduino_STM32-master-orig/tools/win/maple_upload.bat" b/Arduino_STM32-master/tools/win/maple_upload.bat
+index 7d59bf5..a6dfd7d 100644
+--- "a/C:\\Downloads\\Arduino_STM32-master-orig/tools/win/maple_upload.bat"
 +++ b/Arduino_STM32-master/tools/win/maple_upload.bat
-@@ -1,18 +1,5 @@
+@@ -1,18 +1,4 @@
 -@echo off
 -rem: Note %~dp0 get path of this batch file
 -rem: Need to change drive if My Documents is on a drive other than C:
@@ -319,12 +229,10 @@ index 7d59bf5..9ee34a8 100644
 -echo timeout waiting for %1 serial
 -
 -:comPortFound
-+@echo off
 +set tmpBinFilePath=%4
 +set tmpBinFilePath=%tmpBinFilePath:/=\%
 +echo COPY %tmpBinFilePath% E:\
 +copy %tmpBinFilePath% E:\
-\ No newline at end of file
 
 ```
 
