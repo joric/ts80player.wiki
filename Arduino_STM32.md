@@ -235,7 +235,7 @@ diff -ru Arduino_STM32-master-orig/tools/win/maple_upload.bat Arduino_STM32-mast
 ## Issues
 
 DMA examples turn off OLED, because writing 0 to A15 hits OLED reset, need a proper mask:
-```
+```cpp
 DmaBuffer[n] = 0xff;//PORTA_PINMASK; // this doesn't reset OLED
 ```
 
