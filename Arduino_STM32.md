@@ -4,6 +4,8 @@ Uses unofficial STM32 arduino platform by Roger Clark. Relatively easy to set up
 
 ## Setup
 
+Copy repository to %USERPROFILE%\Documents\Arduino\hardware\Arduino_STM32-master, restart Arduino IDE.
+
 Miniware irons don't have XTAL, so firmware just hangs on initialization. There's no weak `SystemClock_Config` handler as with [[STM32duino]], so I used a modified Nucleo_F103rb configuration (this board doesn't have external crystal).
 
 Arduino IDE settings for TS80 (also works for Bluepill):
@@ -182,8 +184,6 @@ The only good result I could get is with [_080_dmaSigmaDelta](https://github.com
 
 
 ## Bluepill configuration (obsolete)
-
-Copy repository to %USERPROFILE%\Documents\Arduino\hardware\Arduino_STM32-master, restart Arduino IDE.
 
 Arduino IDE Settings for Bluepill:
 
