@@ -1,4 +1,4 @@
-The unofficial platform by Roger Clark.
+Uses unofficial STM32 arduino platform by Roger Clark.
 
 * https://github.com/rogerclarkmelbourne/Arduino_STM32
 
