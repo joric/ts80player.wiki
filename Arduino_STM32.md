@@ -6,7 +6,7 @@ Uses unofficial STM32 arduino platform by Roger Clark. Relatively easy to set up
 
 Copy repository to %USERPROFILE%\Documents\Arduino\hardware\Arduino_STM32-master, restart Arduino IDE.
 
-IDE Settings for Bluepill:
+Arduino IDE Settings for Bluepill:
 
 * Board: "Generic STM32F1 Series" 
 * Variant: "STM32F103C8 (20K RAM, 64K FLASH)"
@@ -104,6 +104,8 @@ The only good result I could get is with [_080_dmaSigmaDelta](https://github.com
 ## TS80 configuration
 
 Miniware irons don't have XTAL, so firmware just hangs on initialization. There's no weak `SystemClock_Config` handler as with [[STM32duino]], so I used a modified Nucleo_F103rb configuration (this board doesn't have external crystal).
+
+Arduino IDE settings for TS80:
 
 * Board: "STM Nucleo F103RB (STLink)"
 * Variant: "Nucleo F103 at 64 MHz"
