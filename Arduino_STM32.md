@@ -32,7 +32,7 @@ Maybe it could work with a modified Nucleo_F103rb configuration.
 
 I edited Maple bootloader 2.0 configuration for start vectors. You can also try adding your own.
 
-I copied files into %USERPROFILE%\Documents\Arduino:
+I copied files into %USERPROFILE%\Documents\Arduino\hardware\Arduino_STM32-master:
 
 **bootloader_20.ld**
 ```ini
