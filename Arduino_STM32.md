@@ -23,7 +23,7 @@ Miniware irons don't have any external XTAL, so firmware just hangs on initializ
 extern "C" void SystemClock_Config(void) {
 }
 ```
-Maybe it could work with Nucleo_F103rb configuration.
+Maybe it could work with a modified Nucleo_F103rb configuration.
 
 * https://github.com/rogerclarkmelbourne/Arduino_STM32/issues/426#issuecomment-678579581
 * https://github.com/Ralim/ts100/issues/630#issuecomment-675606359
