@@ -122,7 +122,7 @@ But it doesn't affect Arduino_STM32 at all. With Arduino_STM32 I had to use a mo
 * Board: "STM Nucleo F103RB (STLink)"
 * Variant: "Nucleo F103 at 64 MHz"
 
-This patch works for TS80 (still turns off OLED in DMA mode, because writing 0 to A15 hits reset pin):
+This patch works for TS80 (still turns off OLED in DMA mode, writing 0 to A15 hits OLED reset, need proper mask):
 
 ```patch
 diff -ru Arduino_STM32-master-orig/STM32F1/boards.txt Arduino_STM32-master/STM32F1/boards.txt
