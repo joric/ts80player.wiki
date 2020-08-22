@@ -125,11 +125,10 @@ But it doesn't affect Arduino_STM32 at all. With Arduino_STM32 I had to use a mo
 This patch works for TS80 (still turns off OLED for some reason, in DMA mode):
 
 ```patch
-diff --git "a/C:\\Downloads\\Arduino_STM32-master-orig/STM32F1/boards.txt" b/Arduino_STM32-master/STM32F1/boards.txt
-index d9be235..d4490c3 100644
---- "a/C:\\Downloads\\Arduino_STM32-master-orig/STM32F1/boards.txt"
-+++ b/Arduino_STM32-master/STM32F1/boards.txt
-@@ -266,12 +266,12 @@ microduino32_flash.menu.opt.ogstd.build.flags.ldspecs=
+diff -ru Arduino_STM32-master-orig/STM32F1/boards.txt Arduino_STM32-master/STM32F1/boards.txt
+--- Arduino_STM32-master-orig/STM32F1/boards.txt	2020-08-08 19:15:58.000000000 +0500
++++ Arduino_STM32-master/STM32F1/boards.txt	2020-08-22 08:55:12.376298500 +0500
+@@ -266,12 +266,12 @@
  ##############################################################
  nucleo_f103rb.name=STM Nucleo F103RB (STLink)
  
@@ -144,7 +143,7 @@ index d9be235..d4490c3 100644
  nucleo_f103rb.upload.params.quiet=no
  
  nucleo_f103rb.upload.usbID=1EAF:0003
-@@ -288,7 +288,7 @@ nucleo_f103rb.build.density=STM32_MEDIUM_DENSITY
+@@ -288,7 +288,7 @@
  nucleo_f103rb.build.error_led_port=GPIOB
  nucleo_f103rb.build.error_led_pin=1
  nucleo_f103rb.build.gcc_ver=gcc-arm-none-eabi-4.8.3-2014q1
@@ -153,11 +152,10 @@ index d9be235..d4490c3 100644
  
  ## internal oscillator (HSI), running at 64 MHz
  nucleo_f103rb.menu.device_variant.NucleoF103_HSI=Nucleo F103 @ 64 MHz
-diff --git "a/C:\\Downloads\\Arduino_STM32-master-orig/STM32F1/platform.txt" b/Arduino_STM32-master/STM32F1/platform.txt
-index 0f51c6c..8acb634 100644
---- "a/C:\\Downloads\\Arduino_STM32-master-orig/STM32F1/platform.txt"
-+++ b/Arduino_STM32-master/STM32F1/platform.txt
-@@ -27,7 +27,7 @@ compiler.ar.cmd=arm-none-eabi-ar
+diff -ru Arduino_STM32-master-orig/STM32F1/platform.txt Arduino_STM32-master/STM32F1/platform.txt
+--- Arduino_STM32-master-orig/STM32F1/platform.txt	2020-08-08 19:15:58.000000000 +0500
++++ Arduino_STM32-master/STM32F1/platform.txt	2020-08-22 09:02:54.289560000 +0500
+@@ -27,7 +27,7 @@
  compiler.ar.flags=rcs
  compiler.objcopy.cmd=arm-none-eabi-objcopy
  compiler.objcopy.eep.flags=-O ihex -j .eeprom --set-section-flags=.eeprom=alloc,load --no-change-warnings --change-section-lma .eeprom=0
@@ -166,7 +164,7 @@ index 0f51c6c..8acb634 100644
  compiler.elf2hex.cmd=arm-none-eabi-objcopy
  compiler.ldflags={build.flags.ldspecs}
  compiler.size.cmd=arm-none-eabi-size
-@@ -95,7 +95,7 @@ recipe.c.combine.pattern="{compiler.path}{compiler.c.elf.cmd}" {compiler.c.elf.f
+@@ -95,7 +95,7 @@
  recipe.objcopy.eep.pattern=
  
  ## Create hex
@@ -175,7 +173,7 @@ index 0f51c6c..8acb634 100644
  
  ## Compute size
  recipe.size.pattern="{compiler.path}{compiler.size.cmd}" -A "{build.path}/{build.project_name}.elf"
-@@ -103,8 +103,8 @@ recipe.size.regex=^(?:\.text|\.data|\.rodata|\.text.align|\.ARM.exidx)\s+([0-9]+
+@@ -103,8 +103,8 @@
  recipe.size.regex.data=^(?:\.data|\.bss|\.noinit)\s+([0-9]+).*
  
  ## Save Compiled Binary
@@ -186,7 +184,7 @@ index 0f51c6c..8acb634 100644
  
  # Uploader tools
  # -------------------
-@@ -118,7 +118,7 @@ tools.maple_upload.path.linux={runtime.hardware.path}/tools/linux
+@@ -118,7 +118,7 @@
  tools.maple_upload.path.linux64={runtime.hardware.path}/tools/linux64    
  tools.maple_upload.upload.params.verbose=-d
  tools.maple_upload.upload.params.quiet=
@@ -195,10 +193,9 @@ index 0f51c6c..8acb634 100644
  
  #Added tool for generic STM32 upload via serial to Serial Port 1 (pins PA9 and PA10) - note. Boot0 line needs to high on board reset to enable upload via serial
  # at the end up the upload the program is automatically run, without the board being reset
-diff --git "a/C:\\Downloads\\Arduino_STM32-master-orig/STM32F1/variants/nucleo_f103rb/ld/mem-jtag.inc" b/Arduino_STM32-master/STM32F1/variants/nucleo_f103rb/ld/mem-jtag.inc
-index 20fbec0..8cc429d 100644
---- "a/C:\\Downloads\\Arduino_STM32-master-orig/STM32F1/variants/nucleo_f103rb/ld/mem-jtag.inc"
-+++ b/Arduino_STM32-master/STM32F1/variants/nucleo_f103rb/ld/mem-jtag.inc
+diff -ru Arduino_STM32-master-orig/STM32F1/variants/nucleo_f103rb/ld/mem-jtag.inc Arduino_STM32-master/STM32F1/variants/nucleo_f103rb/ld/mem-jtag.inc
+--- Arduino_STM32-master-orig/STM32F1/variants/nucleo_f103rb/ld/mem-jtag.inc	2020-08-08 19:15:58.000000000 +0500
++++ Arduino_STM32-master/STM32F1/variants/nucleo_f103rb/ld/mem-jtag.inc	2020-08-22 09:05:45.966135800 +0500
 @@ -1,5 +1,5 @@
  MEMORY
  {
@@ -206,10 +203,9 @@ index 20fbec0..8cc429d 100644
 -  rom (rx)  : ORIGIN = 0x08000000, LENGTH = 128K
 +  rom (rx)  : ORIGIN = 0x08004000, LENGTH = 128K
  }
-diff --git "a/C:\\Downloads\\Arduino_STM32-master-orig/tools/win/maple_upload.bat" b/Arduino_STM32-master/tools/win/maple_upload.bat
-index 7d59bf5..a6dfd7d 100644
---- "a/C:\\Downloads\\Arduino_STM32-master-orig/tools/win/maple_upload.bat"
-+++ b/Arduino_STM32-master/tools/win/maple_upload.bat
+diff -ru Arduino_STM32-master-orig/tools/win/maple_upload.bat Arduino_STM32-master/tools/win/maple_upload.bat
+--- Arduino_STM32-master-orig/tools/win/maple_upload.bat	2020-08-08 19:15:58.000000000 +0500
++++ Arduino_STM32-master/tools/win/maple_upload.bat	2020-08-22 08:56:21.342438000 +0500
 @@ -1,18 +1,4 @@
 -@echo off
 -rem: Note %~dp0 get path of this batch file
