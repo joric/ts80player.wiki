@@ -50,13 +50,13 @@ You can get audio playing examples here:
 
 It's possible to remap sound pin from B0 to A6 (TS80 tip pin):
 
-**stm32f103.h**
+Edit `stm32f103.h`:
 ```cpp
 #define GPIOA_BASE                           (APB2PERIPH_BASE + 0x0800)
 #define GPIOA                                ((GPIO_TypeDef *) GPIOA_BASE )
 ```
 
-**main.ino**
+Edit `main.ino`:
 ```cpp
 void startDMA()
 {
