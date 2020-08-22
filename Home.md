@@ -60,9 +60,9 @@ and file extension will change to .RDY. Stock TS80 firmware works as well.
 
 ## Schematic
 
-TS80 Schematic (hosted on http://www.minidso.com/forum.php?mod=viewthread&tid=3208):
+TS80 Schematic (from http://www.minidso.com/forum.php?mod=viewthread&tid=3208):
 
-* [TS80 V1.7 Schematic.pdf](http://www.minidso.com/forum.php?mod=attachment&aid=ODIwNnw0YjVkZDI3NXwxNTk3NjQyMjQ2fDB8MzIwOA%3D%3D)
+* [TS80 V1.7 Schematic.pdf](https://github.com/joric/ts80player/releases/download/0.01/TS80.V1.7.Schematic.pdf)
 
 ![TS80 Schematic](https://i.imgur.com/3YEh7W8.png)
 
