@@ -13,7 +13,7 @@ Arduino IDE settings for TS80 (also works for Bluepill with TS80 bootloader):
 * Board: "STM Nucleo F103RB (STLink)"
 * Variant: "Nucleo F103 at 64 MHz"
 
-You have to modify ROM offset to 0x4000 and use hex instead of bin:
+You also have to modify ROM offset to 0x4000 and use hex instead of bin:
 
 Edit `STM32F1/boards txt`:
 ```ini
