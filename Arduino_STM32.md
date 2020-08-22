@@ -236,7 +236,7 @@ diff -ru Arduino_STM32-master-orig/tools/win/maple_upload.bat Arduino_STM32-mast
 
 ## Issues
 
-DMA examples turn off OLED, because it writes to all A registers and writing 0 to A15 hits OLED reset, need a proper mask:
+DMA example turns off OLED, because it writes to all A registers and writing 0 to A15 hits OLED reset, need a proper mask:
 ```diff
 -DmaBuffer[n] = 0;
 +DmaBuffer[n] = 0xff;
