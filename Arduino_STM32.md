@@ -240,7 +240,7 @@ writeDac() [examples](https://github.com/ChrisMicro/BluePillSound) turn off OLED
 +DmaBuffer[n] = 0xff ^ PORTA_PINMASK; // this doesn't reset OLED
 ```
 
-DMA examples apparently write all 16 pins in a bank, so it needs to be dealt with as well.
+Sigma-delta DMA examples apparently write all 16 pins in a bank, so it needs to be dealt with as well.
 
 ## References
 
