@@ -152,6 +152,7 @@ void loop() {
 
 ## References
 
+* https://github.com/ChrisMicro/BluePillSound
 * https://github.com/rogerclarkmelbourne/Arduino_STM32/issues/426#issuecomment-678579581
 * https://github.com/Ralim/ts100/issues/630#issuecomment-675606359
 * https://www.stm32duino.com/viewtopic.php?f=3&p=4066
