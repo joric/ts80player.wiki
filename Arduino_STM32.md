@@ -154,3 +154,4 @@ The mask 0xff somehow fixes that (maybe A15 is shorted to lower pins). Sigma-del
 
 * https://github.com/rogerclarkmelbourne/Arduino_STM32/issues/426#issuecomment-678579581
 * https://github.com/Ralim/ts100/issues/630#issuecomment-675606359
+* https://www.stm32duino.com/viewtopic.php?f=3&p=4066
