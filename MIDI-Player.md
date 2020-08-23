@@ -8,7 +8,7 @@ This VSTi plugin allows to create the oldschool monophonic PC speaker music, wit
 
 ### Cakewalk setup
 
-* https://www.cakewalk.com (it's completely free now)
+* https://www.cakewalk.com (it's a free software now)
 
 Add PCSPE path to VST instruments, load MIDI file, select track, select "Replace Synth" in the track context menu, replace it with PCSPE, use its UI ("Log start") to record beeper data (you can select .h format in the file save dialog). Then you can feed the beeper data to the arduino sketch. See https://github.com/joric/ts80player/tree/master/firmware/STM32duino/ts80midi
 
