@@ -1,3 +1,4 @@
+* 2020-08-23 made USB mass storage work with 48Mhz cpu, PLLMUL 12 and DIV1, see [[Arduino_STM32]]
 * 2020-08-22 made Arduino_STM32 work (with a patched STM Nucleo F103RB configuration)
 * 2020-08-17 managed to run arduino sketch on TS80 (finally!) see [[STM32duino]]
 * 2020-08-16 added new video https://youtu.be/0EphCEhBtQM
