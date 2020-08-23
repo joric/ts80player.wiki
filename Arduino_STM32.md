@@ -105,6 +105,39 @@ void writeDac( uint32_t sollwert )
 ```
 The only good result I could get is with [_080_dmaSigmaDelta](https://github.com/ChrisMicro/BluePillSound/tree/master/_080_dmaSigmaDelta) sample, the "fast" and "buffered" dma versions had terrible garbled sound. It heavily depends on hardware, try `DMABUFFERLENGTH 32` for the 44100 sample rate when writing directly to dma as `writeDac(amp)`. Samples should be converted to 8-bit mono.
 
+## USB Mass storage
+
+For the USB mass storage to work, you need to set f_cpu=48000000L, BOARD_RCC_PLLMUL RCC_PLLMUL_12 and RCC_USB_SYSCLK_DIV_1 so (USB needs 48Mhz). At least for the F103, the HSI is unfortunately divided by 2 before it goes to the PLL. The PLL can then multiply that by 12 to create 48MHz. Both SYSCLK and USB will then be 48MHz. Unfortunately, the USB Prescaler 1.5 cannot be used, as the PLL cannot multiply by 18. Then we could have both 72MHz SYSCLK and 48MHz USB.
+
+```cpp
+#include <USBMassStorage.h>
+
+USBMassStorage MassStorage;
+
+#include "image.h"
+
+bool write(const uint8_t *writebuff, uint32_t memoryOffset, uint16_t transferLength) {
+  memcpy(image+SCSI_BLOCK_SIZE*memoryOffset, writebuff, SCSI_BLOCK_SIZE*transferLength);
+  return true;
+}
+
+bool read(uint8_t *readbuff, uint32_t memoryOffset, uint16_t transferLength) {
+  memcpy(readbuff, image+SCSI_BLOCK_SIZE*memoryOffset, SCSI_BLOCK_SIZE*transferLength);  
+  return true;
+}
+
+void setup() {
+  MassStorage.setDriveData(0, sizeof(image)/SCSI_BLOCK_SIZE, read, write);
+  MassStorage.registerComponent();  
+  MassStorage.begin();
+  delay(2000);
+}
+
+void loop() {
+  MassStorage.loop();
+}
+```
+
 ## Issues
 
 writeDac() [examples](https://github.com/ChrisMicro/BluePillSound) turn off OLED, because they apparently write 0 (GND) to A15 (OLED_RST), need some kind of a mask:
