@@ -140,7 +140,7 @@ void loop() {
 
 ## Issues
 
-writeDac() [examples](https://github.com/ChrisMicro/BluePillSound) turn off OLED, because they apparently write 0 (GND) to A15 (OLED_RST), need some kind of a mask:
+writeDac [examples](https://github.com/ChrisMicro/BluePillSound) turn off OLED, because they apparently write 0 (GND) to A15 (OLED_RST), need some kind of a mask:
 ```diff
 -DmaBuffer[n] = 0;
 +DmaBuffer[n] = 0xff;
