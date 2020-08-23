@@ -107,7 +107,7 @@ The only good result I could get is with [_080_dmaSigmaDelta](https://github.com
 
 ## USB Mass storage
 
-For the USB mass storage to work, you need to set f_cpu=48000000L, BOARD_RCC_PLLMUL RCC_PLLMUL_12 and RCC_USB_SYSCLK_DIV_1 so (USB needs 48Mhz). At least for the F103, the HSI is unfortunately divided by 2 before it goes to the PLL. The PLL can then multiply that by 12 to create 48MHz. Both SYSCLK and USB will then be 48MHz. Unfortunately, the USB Prescaler 1.5 cannot be used, as the PLL cannot multiply by 18. Then we could have both 72MHz SYSCLK and 48MHz USB.
+For the USB mass storage to work without the external crystal (HCE) and use internal crystal only (HCI), you need to set f_cpu=48000000L, BOARD_RCC_PLLMUL RCC_PLLMUL_12 and RCC_USB_SYSCLK_DIV_1 so (USB needs 48Mhz). At least for the F103, the HSI is unfortunately divided by 2 before it goes to the PLL. The PLL can then multiply that by 12 to create 48MHz. Both SYSCLK and USB will then be 48MHz. Unfortunately, the USB Prescaler 1.5 cannot be used, as the PLL cannot multiply by 18. Then we could have both 72MHz SYSCLK and 48MHz USB.
 
 ```cpp
 #include <USBMassStorage.h>
