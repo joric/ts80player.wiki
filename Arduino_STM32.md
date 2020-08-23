@@ -105,6 +105,18 @@ void writeDac( uint32_t sollwert )
 ```
 The only good result I could get is with [_080_dmaSigmaDelta](https://github.com/ChrisMicro/BluePillSound/tree/master/_080_dmaSigmaDelta) sample, the "fast" and "buffered" dma versions had terrible garbled sound. It heavily depends on hardware, try `DMABUFFERLENGTH 32` for the 44100 sample rate when writing directly to dma as `writeDac(amp)`. Samples should be converted to 8-bit mono.
 
+## Issues
+
+writeDac [examples](https://github.com/ChrisMicro/BluePillSound) turn off OLED, because they apparently write 0 (GND) to A15 (OLED_RST), need some kind of a mask:
+```diff
+-DmaBuffer[n] = 0;
++DmaBuffer[n] = 0xff;
+-DmaBuffer[n] = PORTA_PINMASK;
++DmaBuffer[n] = 0xff ^ PORTA_PINMASK; // this doesn't reset OLED
+```
+
+The mask 0xff somehow fixes that (maybe A15 is shorted to lower pins). Sigma-delta DMA examples apparently write all 16 pins in a bank, so it needs to be dealt with as well.
+
 ## USB Mass storage
 
 For the USB mass storage to work without the external crystal (HCE) and use internal crystal only (HCI), you may set f_cpu=48000000L, BOARD_RCC_PLLMUL RCC_PLLMUL_12 and RCC_USB_SYSCLK_DIV_1 in the `boards_setup.cpp`. At least for the F103, the HSI is unfortunately divided by 2 before it goes to the PLL. The PLL can then multiply that by 12 to create 48MHz. Both SYSCLK and USB will then be 48MHz. Unfortunately, the USB Prescaler 1.5 cannot be used, as the PLL cannot multiply by 18. Then we could have both 72MHz SYSCLK and 48MHz USB.
@@ -137,18 +149,6 @@ void loop() {
   MassStorage.loop();
 }
 ```
-
-## Issues
-
-writeDac [examples](https://github.com/ChrisMicro/BluePillSound) turn off OLED, because they apparently write 0 (GND) to A15 (OLED_RST), need some kind of a mask:
-```diff
--DmaBuffer[n] = 0;
-+DmaBuffer[n] = 0xff;
--DmaBuffer[n] = PORTA_PINMASK;
-+DmaBuffer[n] = 0xff ^ PORTA_PINMASK; // this doesn't reset OLED
-```
-
-The mask 0xff somehow fixes that (maybe A15 is shorted to lower pins). Sigma-delta DMA examples apparently write all 16 pins in a bank, so it needs to be dealt with as well.
 
 ## References
 
