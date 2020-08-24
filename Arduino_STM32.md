@@ -163,6 +163,7 @@ void loop() {
   MassStorage.loop();
 }
 ```
+There's more to do, e.g writing to flash because it's not persistent and there's almost no memory left but it works.
 
 ## References
 
