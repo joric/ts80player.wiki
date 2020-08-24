@@ -125,6 +125,7 @@ There's no external crystal (HSE) on this board, only internal one (HSI). For F1
 ```ini
 nucleo_f103rb.menu.device_variant.NucleoF103_HSI=Nucleo F103 @ 48 MHz
 nucleo_f103rb.menu.device_variant.NucleoF103_HSI.build.f_cpu=48000000L
+nucleo_f103rb.menu.device_variant.NucleoF103_HSI.build.extra_flags=-DMCU_STM32F103RB -mthumb -march=armv7-m -D__STM32F1__
 ```
 
 `STM32F1/variants/nucleo_f103rb/wirish/boards_setup.cpp`:
