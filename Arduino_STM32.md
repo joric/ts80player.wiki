@@ -119,9 +119,23 @@ The mask 0xff somehow fixes that (maybe A15 is shorted to lower pins). Sigma-del
 
 ## USB Mass storage
 
-The working configuration for the USB mass storage to work without the external crystal (HCE) and use internal crystal only (HCI) would be: f_cpu=48000000L, BOARD_RCC_PLLMUL RCC_PLLMUL_12 and RCC_USB_SYSCLK_DIV_1 (edit `boards_setup.cpp`). This is because for F103 the HSI is unfortunately divided by 2 before it goes to the PLL, the PLL can then multiply that by 12 to create 48MHz and both SYSCLK and USB will then be 48MHz. Unfortunately, the USB Prescaler 1.5 cannot be used, as the PLL cannot multiply by 18 so we can't have both 72MHz SYSCLK and 48MHz USB.
+USB mass storage have to work without the external crystal (HCE) and use internal crystal only (HCI). Unfortunately, the USB Prescaler 1.5 cannot be used, as the PLL cannot multiply by 18 so we can't have both 72MHz SYSCLK and 48MHz USB. For F103 the HSI is unfortunately divided by 2 before it goes to the PLL, the PLL can then multiply that by 12 to create 48MHz and both SYSCLK and USB will then be 48MHz. So the working configuration would be f_cpu=48000000L, BOARD_RCC_PLLMUL RCC_PLLMUL_12 and RCC_USB_SYSCLK_DIV_1.
 
-See `STM32F1\libraries\USBComposite\examples\mass`:
+`STM32F1/boards txt`:
+```ini
+nucleo_f103rb.menu.device_variant.NucleoF103_HSI=Nucleo F103 @ 48 MHz
+nucleo_f103rb.menu.device_variant.NucleoF103_HSI.build.f_cpu=48000000L
+```
+
+`STM32F1/variants/nucleo_f103rb/wirish/boards_setup.cpp`:
+
+```cpp
+#define BOARD_RCC_PLLMUL RCC_PLLMUL_12
+rcc_set_prescaler(RCC_PRESCALER_USB, RCC_USB_SYSCLK_DIV_1);
+```
+
+
+`STM32F1\libraries\USBComposite\examples\mass`:
 ```cpp
 #include <USBMassStorage.h>
 
