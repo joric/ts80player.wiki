@@ -119,7 +119,7 @@ The mask 0xff somehow fixes that (maybe A15 is shorted to lower pins). Sigma-del
 
 ## USB Mass storage
 
-As there's no external crystal (HCE) it's supposed to use internal crystal only (HCI). Unfortunately, the USB Prescaler 1.5 cannot be used, as the PLL cannot multiply by 18 so we can't have both 72MHz SYSCLK and 48MHz USB. For F103 the HSI is unfortunately divided by 2 before it goes to the PLL, the PLL can then multiply that by 12 to create 48MHz and both SYSCLK and USB will then be 48MHz. So the working configuration would be f_cpu=48000000L, BOARD_RCC_PLLMUL RCC_PLLMUL_12 and RCC_USB_SYSCLK_DIV_1.
+There's no external crystal (HCE) so it's the internal crystal only (HCI). Unfortunately, the USB Prescaler 1.5 cannot be used, as the PLL cannot multiply by 18 so we can't have both 72MHz SYSCLK and 48MHz USB. For F103 the HSI is unfortunately divided by 2 before it goes to the PLL, the PLL can then multiply that by 12 to create 48MHz and both SYSCLK and USB will then be 48MHz. So the working configuration would be f_cpu=48000000L, BOARD_RCC_PLLMUL RCC_PLLMUL_12 and RCC_USB_SYSCLK_DIV_1.
 
 `STM32F1/boards txt`:
 ```ini
