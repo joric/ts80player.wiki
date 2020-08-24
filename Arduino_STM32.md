@@ -134,7 +134,7 @@ Edit `STM32F1/variants/nucleo_f103rb/wirish/boards_setup.cpp`:
 rcc_set_prescaler(RCC_PRESCALER_USB, RCC_USB_SYSCLK_DIV_1);
 ```
 
-Taken from `STM32F1\libraries\USBComposite\examples\mass`:
+Taken from `STM32F1/libraries/USBComposite/examples/mass`:
 ```cpp
 #include <USBMassStorage.h>
 
