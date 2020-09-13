@@ -1,7 +1,5 @@
 Welcome to the ts80player wiki!
 
-## Releases
-
 See releases section: https://github.com/joric/ts80player/releases
 
 To upload to TS80, hold button A (closest to the soldering tip), plug in USB, let the button go, copy .hex file to the USB drive, wait it renames to RDY, replug the cable.
