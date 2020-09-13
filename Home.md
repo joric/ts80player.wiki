@@ -4,8 +4,6 @@ See releases section: https://github.com/joric/ts80player/releases
 
 To upload to TS80, hold button A (closest to the soldering tip), plug in USB, let the button go, copy .hex file to the USB drive, wait it renames to RDY, replug the cable.
 
-For the Bluepill, you will need to upload [TS80-Bootloader.hex](https://github.com/joric/ts80player/releases/download/0.01/TS80-Bootloader.hex) first, via SWD or UART (user firmware will start from 0x02004000). Use pin B1 for the DFU button (button A), pin A6 for the sound output.
-
 TL;DR: there's [no DAC on STM32F103T8U6](https://i.imgur.com/UG8OYIR.png), it's PWM only (maybe with software Sigma-Delta) so the sound quality would be abysmal and also the sound would be monaural, because TS80 tip (unlike [Weller RT](https://i.imgur.com/hDjbl0P.jpg)) uses only two wires with type-K thermocouple connected in series (the middle contact is not connected anywhere).
 
 ![](https://i.imgur.com/B8zMQe9.jpg)
