@@ -14,7 +14,7 @@ Display works as I2C SSD1306 128x32 OLED (with 96x16 visible area) and doesn't n
 
 TS80 still sounds pretty distorted, either performance or schematic issues (there's ~5Khz RC filter with C=10 nF and R=2.7K). Current limiting resistor (volume knob) doesn't help. Also there's no external XTAL on TS80 so frequencies might be off.
 
-## Players
+## Platforms
 
 There are multiple platforms in the repository, see corresponding articles in this wiki:
 
