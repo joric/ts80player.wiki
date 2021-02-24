@@ -100,33 +100,11 @@ See http://sim.okawa-denshi.jp/en/CRtool.php
 There's also apparently a high pass filter after the power mosfet.
 
 
-## Videos
-
-### TS80 Soldering Iron + Audio Player (Merry Xmas!)
-
-[![](http://img.youtube.com/vi/aose7zWV1fM/hqdefault.jpg)](https://youtu.be/aose7zWV1fM)
-
-
-### TS80 Soldering Iron + Audio Player (Merry Xmas!)
-
-[![](http://img.youtube.com/vi/aose7zWV1fM/hqdefault.jpg)](https://youtu.be/aose7zWV1fM)
-
-### TS80 playing one-liner synthetized music
-
-[![](http://img.youtube.com/vi/s3PXaiClfmE/hqdefault.jpg)](https://youtu.be/s3PXaiClfmE)
-
-### Bluepill with ts80player 0.02
-
-[![](http://img.youtube.com/vi/KgbBdJpSk00/hqdefault.jpg)](https://youtu.be/KgbBdJpSk00)
-
-### TS80 Soldering Iron playing AY-8912 music (ts80player 0.03)
+## Video
 
 [![](http://img.youtube.com/vi/0EphCEhBtQM/hqdefault.jpg)](https://youtu.be/0EphCEhBtQM)
 
-### TS80 Soldering Iron playing Bach Cello Suite No.1 (ts80player 0.05)
-
-[![](http://img.youtube.com/vi/273MozvD4_w/hqdefault.jpg)](https://youtu.be/273MozvD4_w)
-
+Other videos: https://www.youtube.com/results?search_query=ts80player
 
 ## Pictures
 
