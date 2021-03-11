@@ -12,7 +12,7 @@ There are multiple platforms in the repository, see corresponding articles in th
 
 Currently supported music format is PT3 (AY-8912 music), see [[PT3 player]]. See [[MIDI Player]] for MIDI files.
 
-TL;DR: there's [no DAC on STM32F103T8U6](https://i.imgur.com/UG8OYIR.png), it's PWM only (maybe with software Sigma-Delta) so the sound is abysmal and it's also monaural, because TS80 tip (unlike [Weller RT](https://i.imgur.com/hDjbl0P.jpg)) uses only two wires with type-K thermocouple connected in series (the middle leaf isn't connected to anything).
+TL;DR: there's [no DAC on STM32F103T8U6](https://i.imgur.com/UG8OYIR.png), it's PWM only (maybe with software Sigma-Delta) so it's low quality and it's also monaural, because TS80 tip (unlike [Weller RT](https://i.imgur.com/hDjbl0P.jpg)) uses only two wires with type-K thermocouple connected in series (the middle leaf isn't connected to anything).
 
 ![](https://i.imgur.com/B8zMQe9.jpg)
 
