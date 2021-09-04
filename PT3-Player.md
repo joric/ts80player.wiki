@@ -13,6 +13,10 @@ I've also started writing my own library to test out and benchmark AY emulation 
 
 * https://github.com/joric/libpt3
 
+### Video
+
+[![](http://img.youtube.com/vi/0EphCEhBtQM/hqdefault.jpg)](https://youtu.be/0EphCEhBtQM)
+
 ### Turbo Sound
 Turbo Sound (TS, Turbo-AY) utilizes two AY сoprocessors so you get 6 channels instead of 3. Players support Turbo Sound and there are a lot of 6-channel PT3 files in the wild so there's no sense in stripping this option (it doesn't cost anything when you're playing 3-channel files).
 
