@@ -22,6 +22,12 @@ Display works as I2C SSD1306 128x32 OLED (with 96x16 visible area) and doesn't n
 
 TS80 still sounds pretty distorted, either performance or schematic issues (there's ~5Khz RC filter with C=10 nF and R=2.7K). External current limiting resistor doesn't help.
 
+## Video
+
+[![](http://img.youtube.com/vi/0EphCEhBtQM/hqdefault.jpg)](https://youtu.be/0EphCEhBtQM)
+
+Other videos: https://www.youtube.com/results?search_query=ts80player
+
 ## TS80 hardware
 
 * STM32F103T8U6 (ARM Cortex M3, clock frequency 72 MHz, 20K RAM, 64K FLASH)
@@ -99,12 +105,6 @@ See http://sim.okawa-denshi.jp/en/CRtool.php
 
 There's also apparently a high pass filter after the power mosfet.
 
-
-## Video
-
-[![](http://img.youtube.com/vi/0EphCEhBtQM/hqdefault.jpg)](https://youtu.be/0EphCEhBtQM)
-
-Other videos: https://www.youtube.com/results?search_query=ts80player
 
 ## Pictures
 
