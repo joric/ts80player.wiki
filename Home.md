@@ -20,7 +20,8 @@ I am playing on the heater pin (PWM_OUT, PA6), it's probably worth to investigat
 
 Display works as I2C SSD1306 128x32 OLED (with 96x16 visible area) and doesn't need a reset pin.
 
-TS80 still sounds pretty distorted, either performance or schematic issues (there's ~5Khz RC filter with C=10 nF and R=2.7K). External current limiting resistor doesn't help.
+TS80 still sounds pretty distorted, either performance or schematic issues (there's ~5Khz RC filter with C=10 nF and R=2.7K). External current limiting 
+resistor doesn't help. Beeper music sounds fine though.
 
 ## Video
 
