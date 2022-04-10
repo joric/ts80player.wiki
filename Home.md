@@ -6,8 +6,8 @@ To upload to TS80, hold button A (closest to the soldering tip), plug in USB, le
 
 There are multiple platforms in the repository, see corresponding articles in this wiki:
 
-* [[Arduino_STM32]] - Unofficial SDK, works on TS80 with a modified Nucleo configuration (runs Sigma-Delta examples)
-* [[STM32duino]] - Official Arduino SDK, works both on TS80 and on Bluepill (in progress)
+* [[Arduino_STM32]] - Default unofficial SDK, works on TS80 with a modified Nucleo configuration (TS80 has no XTAL)
+* [[STM32duino]] - Official Arduino SDK, works both on TS80 and on Bluepill (rarely used, still in progress)
 * [[STM32Cube]] - Official STM32 SDK, works on Bluepill and TS80, but doesn't sound too well (in progress)
 
 Currently supported music format is PT3 (AY-8912 music), see [[PT3 player]]. See [[MIDI Player]] for MIDI files.
