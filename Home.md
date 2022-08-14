@@ -10,7 +10,7 @@ There are multiple platforms in the repository, see corresponding articles in th
 * [[STM32duino]] - Official Arduino SDK, works both on TS80 and on Bluepill (rarely used, still in progress)
 * [[STM32Cube]] - Official STM32 SDK, works on Bluepill and TS80, but doesn't sound too well (in progress)
 
-Currently supported music format is PT3 (AY-8912 music), see [[PT3 player]]. See [[MIDI Player]] for MIDI files.
+See [[MIDI Player]] for converted MIDI files. There's also an experimental player for PT3 (AY-8912 music), see [[PT3 player]].
 
 TL;DR: there's [no DAC on STM32F103T8U6](https://i.imgur.com/UG8OYIR.png), it's PWM only (maybe with software Sigma-Delta) so the audio is low quality and it's also monaural, because TS80 tip (unlike [Weller RT](https://i.imgur.com/hDjbl0P.jpg)) uses only two wires with type-K thermocouple connected in series (the middle leaf isn't connected to anything). Also there's no external XTAL on TS80 so you need to account for that.
 
