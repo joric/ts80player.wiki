@@ -9,6 +9,10 @@ There are a few ways to play 3 or 6-channel AY-8912 music on small MCU's. You co
 
 Modules are usually converted to .h files with `xxd -i file.pt3` (standard UNIX tool, part of vim). Add const modifier for STM32 and const with PROGMEM for AVR to avoid RAM overflow.
 
+STM32 source: 
+
+* https://github.com/joric/ts80player/tree/master/firmware/Arduino_STM32/ts80player
+
 I've also started writing my own library to test out and benchmark AY emulation code:
 
 * https://github.com/joric/libpt3
