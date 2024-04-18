@@ -12,7 +12,7 @@ There are multiple platforms in the repository, see corresponding articles in th
 
 See [[MIDI Player]] for converted MIDI files. There's also an experimental player for PT3 (AY-8912 music), see [[PT3 player]].
 
-TL;DR: there's [no DAC on STM32F103T8U6](https://i.imgur.com/UG8OYIR.png), it's PWM only (maybe with software Sigma-Delta) so the audio is low quality and it's also monaural, because TS80 tip (unlike [Weller RT](https://i.imgur.com/hDjbl0P.jpg)) uses only two wires with type-K thermocouple connected in series (the middle leaf isn't connected to anything). Also there's no external crystal so you need to account for that in firmware.
+TL;DR: there's [no DAC on STM32F103T8U6](https://i.imgur.com/UG8OYIR.png), it's PWM only (maybe with software Sigma-Delta) so the audio is low quality and it's also monaural, because TS80 tip (unlike [Weller RT](https://i.imgur.com/hDjbl0P.jpg)) uses only two wires with type-K thermocouple connected in series (the middle leaf isn't connected to anything). Also there's no external crystal (XTAL) so you need to account for that in firmware.
 
 ![](https://i.imgur.com/B8zMQe9.jpg)
 
