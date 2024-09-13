@@ -27,6 +27,8 @@ resistor doesn't help. Beeper music sounds fine though.
 
 ![17CBbJx](https://github.com/user-attachments/assets/299e9f4a-f1a2-478b-91bb-b76521624154)
 
+Also see https://www.theverge.com/2024/9/12/24242497/ifixit-fixhub-usb-soldering-iron-station-battery-toolkit-price-release-date
+
 ## Video
 
 [![](http://img.youtube.com/vi/0EphCEhBtQM/hqdefault.jpg)](https://youtu.be/0EphCEhBtQM)
