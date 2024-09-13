@@ -16,15 +16,16 @@ TL;DR: there's [no DAC on STM32F103T8U6](https://i.imgur.com/UG8OYIR.png), it's 
 
 ![](https://i.imgur.com/B8zMQe9.jpg)
 
-![17CBbJx](https://github.com/user-attachments/assets/299e9f4a-f1a2-478b-91bb-b76521624154)
-
-
 I am playing on the heater pin (PWM_OUT, PA6), it's probably worth to investigate low power output on the sensor pin (TIP_TEMP, PA3) as well, but according to the schematic it's input only (same terminal, but there's a 750K resistor and a reversed amplifier on the way), as it's supposed to measure temperature between power surges when the heater is off.
 
 Display works as I2C SSD1306 128x32 OLED (with 96x16 visible area) and doesn't need a reset pin.
 
 TS80 still sounds pretty distorted, either performance or schematic issues (there's ~5Khz RC filter with C=10 nF and R=2.7K). External current limiting 
 resistor doesn't help. Beeper music sounds fine though.
+
+## Tips
+
+![17CBbJx](https://github.com/user-attachments/assets/299e9f4a-f1a2-478b-91bb-b76521624154)
 
 ## Video
 
