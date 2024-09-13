@@ -27,7 +27,7 @@ resistor doesn't help. Beeper music sounds fine though.
 
 ![17CBbJx](https://github.com/user-attachments/assets/299e9f4a-f1a2-478b-91bb-b76521624154)
 
-Also see [iFixit made its own USB-C soldering iron, and it’s already a joy](https://www.theverge.com/2024/9/12/24242497/ifixit-fixhub-usb-soldering-iron-station-battery-toolkit-price-release-date). Looks like Weller tips to me.
+Also see [iFixit made its own USB-C soldering iron, and it’s already a joy](https://www.theverge.com/2024/9/12/24242497/ifixit-fixhub-usb-soldering-iron-station-battery-toolkit-price-release-date) (looks more like Weller tips to me).
 
 ## Video
 
