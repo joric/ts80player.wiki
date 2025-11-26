@@ -37,4 +37,6 @@ It uses some kind of LZ-based codec with backreferences to the compressed data (
 [![](http://img.youtube.com/vi/KgbBdJpSk00/hqdefault.jpg)](https://youtu.be/KgbBdJpSk00)
 
 ## References
+
 * https://github.com/joric/libpt3
+* https://joric.github.io/bmxplayjs/
